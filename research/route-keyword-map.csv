@@ -1,0 +1,37 @@
+keyword,route,targetUrl,searchIntent
+IEPL机场,IEPL,/routes/iepl/,信息+商业
+IPLC机场,IPLC,/routes/iplc/,信息+商业
+IEPL与IPLC区别,IEPL/IPLC,/routes/iepl-vs-iplc/,信息研究
+BGP线路,BGP,/routes/bgp/,信息研究
+住宅IP,住宅/家宽ISP,/routes/residential-ip/,信息研究
+企业级内网专线,内网专线,/routes/enterprise-line/,信息研究
+中转线路是什么,中转,/routes/relay/,信息研究
+直连线路是什么,直连,/routes/direct/,信息研究
+网络入口与出口区别,入口/落地,/routes/entry-exit/,信息研究
+网络路由原理,ASN/跳数,/routes/routing/,信息研究
+三网优化是什么,Gomami/DMIT/NEBURST,/routes/three-network/,信息研究
+国际网络连接路径,跨境,/routes/international/,信息研究
+机房IP是什么,商宽/机房,/routes/datacenter-ip/,信息研究
+原生IP是什么,广播vs原生,/routes/native-ip/,信息研究
+独享IP是什么,独享vs共享,/routes/dedicated-ip/,信息研究
+共享IP是什么,多人共享风控,/routes/shared-ip/,信息研究
+代理协议对比,VLESS/Trojan/SS/Hy2,/routes/protocols/,信息研究
+VLESS协议,VLESS/Reality,/routes/vless/,信息研究
+Trojan协议,Trojan,/routes/trojan/,信息研究
+Shadowsocks协议,SS,/routes/shadowsocks/,信息研究
+Hysteria 2协议,QUIC/Hy2,/routes/hysteria2/,信息研究
+Mihomo与sing-box区别,Mihomo/sing-box,/routes/cores/,信息研究
+带宽与延迟关系,Mbps/RTT,/routes/bandwidth-latency/,信息研究
+机场流量倍率怎么算,1x/2x倍率,/routes/traffic-multiplier/,信息研究
+网络拥塞原理,丢包/缓冲,/routes/congestion/,信息研究
+晚高峰网络研究,20:00-23:00,/routes/peak-hours/,信息研究
+住宅IP与机房IP区别,ASN性质,/routes/residential-ip/,科普
+原生IP与独享IP区别,归属vs并发,/routes/native-ip/,科普
+Hysteria 2机场,QUIC,/routes/hysteria2/,技术+商业
+VLESS机场,VLESS,/routes/vless/,技术+商业
+Trojan机场,Trojan,/routes/trojan/,技术+商业
+Shadowsocks机场,SS,/routes/shadowsocks/,技术+商业
+晚高峰掉速原因,拥塞/QoS,/routes/peak-hours/,科普
+Gomami三网精品,三网优化,/routes/three-network/,线路
+DMIT三网精品,三网优化,/routes/three-network/,线路
+NEBURST三网精品,三网优化,/routes/three-network/,线路

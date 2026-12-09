@@ -1,0 +1,30 @@
+{
+  "version": "1.0",
+  "items": [
+    {
+      "id": "native-ip",
+      "name": "原生 IP",
+      "summary": "IP 注册归属地与当前机房部署地一致的 IP，通常比广播 IP 更少被流媒体识别为跨区异常。"
+    },
+    {
+      "id": "residential-ip",
+      "name": "住宅 IP（家宽 ISP）",
+      "summary": "在数据库与 ASN 属性中被归类为家庭宽带运营商（ISP）的 IP；风控容忍度通常优于普通数据中心 IP，但不必然等于独享。"
+    },
+    {
+      "id": "datacenter-ip",
+      "name": "机房 IP（商宽/IDC）",
+      "summary": "归属于数据中心或云主机商（如 AS401243、AS138415）的 IP，带宽充足但更易触发部分 AI/流媒体严格验证。"
+    },
+    {
+      "id": "dedicated-ip",
+      "name": "独享 IP",
+      "summary": "仅由单一用户或定制租户使用的出口 IP，降低因他人滥用导致的连带风控风险。"
+    },
+    {
+      "id": "shared-ip",
+      "name": "共享 IP",
+      "summary": "同一节点由全部同套餐用户共用出口 IP，成本最低，但高频访问同一 AI/流媒体站点时可能共用风控额度。"
+    }
+  ]
+}

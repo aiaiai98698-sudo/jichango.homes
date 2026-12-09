@@ -1,0 +1,43 @@
+{
+  "name": "jichango-homes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "机场O (JichangO) - 全球网络连接研究、全球节点图谱、网络线路研究与机场深度评测门户",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs",
+    "typecheck": "tsc --noEmit",
+    "process:evidence": "node scripts/process-evidence.mjs",
+    "parse:sources": "node scripts/parse-sources.mjs",
+    "build:search": "npx pagefind --site docs/.vitepress/dist --output-subdir pagefind --force-language zh-cn",
+    "postbuild": "node scripts/postbuild.mjs && npm run build:search",
+    "audit:data": "node scripts/audits/audit-data.mjs",
+    "audit:regions": "node scripts/audits/audit-regions.mjs",
+    "audit:routes": "node scripts/audits/audit-routes.mjs",
+    "audit:evidence": "node scripts/audits/audit-evidence.mjs",
+    "audit:content": "node scripts/audits/audit-content.mjs",
+    "audit:seo": "node scripts/audits/audit-seo.mjs",
+    "audit:links": "node scripts/audits/audit-links.mjs",
+    "audit:search": "node scripts/audits/audit-search.mjs",
+    "audit:browser": "node scripts/audits/audit-browser.mjs",
+    "audit:prelaunch": "node scripts/audit-prelaunch-seo.mjs",
+    "test": "vitest run",
+    "indexnow": "node scripts/indexnow.mjs --dry-run",
+    "verify": "npm run typecheck && npm run audit:data && npm run audit:regions && npm run audit:routes && npm run audit:evidence && npm run audit:content && npm run audit:seo && npm run audit:links && npm run audit:search && npm run test && npm run audit:browser && npm run audit:prelaunch"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "pagefind": "^1.3.0",
+    "playwright": "^1.50.0",
+    "sharp": "^0.33.5",
+    "typescript": "^5.7.3",
+    "vitepress": "^1.6.3",
+    "vitest": "^3.0.4",
+    "vue": "^3.5.13"
+  }
+}

@@ -1,0 +1,418 @@
+{
+  "brandCount": 34,
+  "commercialCount": 15,
+  "totalPricedTableRows": 231,
+  "parsedPlanCount": 231,
+  "brands": [
+    {
+      "name": "光速云",
+      "slug": "guangsuyun",
+      "commercialRank": 1,
+      "isHistorical": false,
+      "primaryUrl": "https://sahude.gsyvipaff.com/#/?code=keqgvT5Y",
+      "allUrls": [
+        "https://sahude.gsyvipaff.com/#/?code=keqgvT5Y"
+      ],
+      "accentColor": "#164C4A",
+      "planCount": 7
+    },
+    {
+      "name": "暮光加速",
+      "slug": "twilight",
+      "commercialRank": 2,
+      "isHistorical": false,
+      "primaryUrl": "https://varnexa.twilightaff.com/#/?code=D1LHglg3",
+      "allUrls": [
+        "https://varnexa.twilightaff.com/#/?code=D1LHglg3"
+      ],
+      "accentColor": "#3B5998",
+      "planCount": 9
+    },
+    {
+      "name": "飞猫云",
+      "slug": "flycat",
+      "commercialRank": 3,
+      "isHistorical": false,
+      "primaryUrl": "https://guangs.flycataff.com/#/?code=6uq0Xe9y",
+      "allUrls": [
+        "https://guangs.flycataff.com/#/?code=6uq0Xe9y"
+      ],
+      "accentColor": "#0F766E",
+      "planCount": 7
+    },
+    {
+      "name": "微风网络",
+      "slug": "breezenet",
+      "commercialRank": 4,
+      "isHistorical": false,
+      "primaryUrl": "https://edp01.breezenetaff.com/#/?code=t3huofyI",
+      "allUrls": [
+        "https://edp01.breezenetaff.com/#/?code=t3huofyI"
+      ],
+      "accentColor": "#0369A1",
+      "planCount": 6
+    },
+    {
+      "name": "大佬云",
+      "slug": "dalaoyun",
+      "commercialRank": 5,
+      "isHistorical": false,
+      "primaryUrl": "https://qwerty.dalaoyunaff.com/#/?code=jCPLmoWN",
+      "allUrls": [
+        "https://qwerty.dalaoyunaff.com/#/?code=jCPLmoWN"
+      ],
+      "accentColor": "#7C2D12",
+      "planCount": 0
+    },
+    {
+      "name": "星岛梦",
+      "slug": "starland",
+      "commercialRank": 6,
+      "isHistorical": false,
+      "primaryUrl": "https://guangs.xingdaomeng.com/#/?code=1TynBYnR",
+      "allUrls": [
+        "https://guangs.xingdaomeng.com/#/?code=1TynBYnR"
+      ],
+      "accentColor": "#4F46E5",
+      "planCount": 9
+    },
+    {
+      "name": "速界",
+      "slug": "sujie",
+      "commercialRank": 8,
+      "isHistorical": false,
+      "primaryUrl": "https://guangs.speedworldaff.cc/#/register?code=xgXzEfZB",
+      "allUrls": [
+        "https://guangs.speedworldaff.cc/#/register?code=xgXzEfZB"
+      ],
+      "accentColor": "#1D4ED8",
+      "planCount": 0
+    },
+    {
+      "name": "隐形人",
+      "slug": "invisible",
+      "commercialRank": 9,
+      "isHistorical": false,
+      "primaryUrl": "https://yinxingren1.invisibleaff.com/#/?code=kcyEeoJT",
+      "allUrls": [
+        "https://yinxingren1.invisibleaff.com/#/?code=kcyEeoJT"
+      ],
+      "accentColor": "#374151",
+      "planCount": 9
+    },
+    {
+      "name": "U1S1",
+      "slug": "u1s1",
+      "commercialRank": 10,
+      "isHistorical": false,
+      "primaryUrl": "https://guangs.vipaff.cc/#/?code=xhX5X22f",
+      "allUrls": [
+        "https://guangs.vipaff.cc/#/?code=xhX5X22f"
+      ],
+      "accentColor": "#B45309",
+      "planCount": 5
+    },
+    {
+      "name": "唯兔云",
+      "slug": "weitu",
+      "commercialRank": 11,
+      "isHistorical": false,
+      "primaryUrl": "https://guangs.v2yunvipaff.com/#/?code=xIutqOBA",
+      "allUrls": [
+        "https://guangs.v2yunvipaff.com/#/?code=xIutqOBA"
+      ],
+      "accentColor": "#BE185D",
+      "planCount": 10
+    },
+    {
+      "name": "小明Cloud",
+      "slug": "xiaoming",
+      "commercialRank": null,
+      "isHistorical": false,
+      "primaryUrl": "https://gs.xiaomingtg.com",
+      "allUrls": [
+        "https://gs.xiaomingtg.com"
+      ],
+      "accentColor": "#2563EB",
+      "planCount": 5
+    },
+    {
+      "name": "二猫云",
+      "slug": "ermaoyun",
+      "commercialRank": 14,
+      "isHistorical": false,
+      "primaryUrl": "https://guangs.2maoyunaff.cc/#/?code=7mjvgGbW",
+      "allUrls": [
+        "https://guangs.2maoyunaff.cc/#/?code=7mjvgGbW"
+      ],
+      "accentColor": "#6D28D9",
+      "planCount": 6
+    },
+    {
+      "name": "快狸",
+      "slug": "kuaili",
+      "commercialRank": 13,
+      "isHistorical": false,
+      "primaryUrl": "https://work.kuailicloud.cc/#/?code=AiqyM8oG",
+      "allUrls": [
+        "https://work.kuailicloud.cc/#/?code=AiqyM8oG"
+      ],
+      "accentColor": "#C2410C",
+      "planCount": 6
+    },
+    {
+      "name": "无忧链接",
+      "slug": "worryfree",
+      "commercialRank": null,
+      "isHistorical": false,
+      "primaryUrl": "https://wep01.worryfreeaff.com/#/?code=4ZoSbLdL",
+      "allUrls": [
+        "https://wep01.worryfreeaff.com/#/?code=4ZoSbLdL"
+      ],
+      "accentColor": "#059669",
+      "planCount": 7
+    },
+    {
+      "name": "Firefly",
+      "slug": "firefly",
+      "commercialRank": null,
+      "isHistorical": false,
+      "primaryUrl": "https://vip02.fireflyaff.com/#/?code=2n7VURre",
+      "allUrls": [
+        "https://vip02.fireflyaff.com/#/?code=2n7VURre",
+        "https://vip02.fireflyaff.com/#/?code=jTp9wSgZ"
+      ],
+      "accentColor": "#D97706",
+      "planCount": 26
+    },
+    {
+      "name": "宇宙云",
+      "slug": "yuzhouyun",
+      "commercialRank": null,
+      "isHistorical": true,
+      "primaryUrl": "https://wzjc.yuzoucloud.cc/#/?code=yrThwMP1",
+      "allUrls": [
+        "https://wzjc.yuzoucloud.cc/#/?code=yrThwMP1"
+      ],
+      "accentColor": "#4338CA",
+      "planCount": 0
+    },
+    {
+      "name": "灵猫网络",
+      "slug": "lingmaonet",
+      "commercialRank": null,
+      "isHistorical": false,
+      "primaryUrl": "https://vip01.civetnet.com/#/?code=Xn87CtPJ",
+      "allUrls": [
+        "https://vip01.civetnet.com/#/?code=Xn87CtPJ"
+      ],
+      "accentColor": "#7E22CE",
+      "planCount": 6
+    },
+    {
+      "name": "极连云",
+      "slug": "jilianyun",
+      "commercialRank": 7,
+      "isHistorical": false,
+      "primaryUrl": "https://guangs.jlyvipaff.com/#/?code=VM1rKGUu",
+      "allUrls": [
+        "https://guangs.jlyvipaff.com/#/?code=VM1rKGUu"
+      ],
+      "accentColor": "#0D9488",
+      "planCount": 0
+    },
+    {
+      "name": "光年梯",
+      "slug": "guangnianti",
+      "commercialRank": 12,
+      "isHistorical": false,
+      "primaryUrl": "https://guangs.gntaff.com/#/?code=X1FoxjGE",
+      "allUrls": [
+        "https://guangs.gntaff.com/#/?code=X1FoxjGE"
+      ],
+      "accentColor": "#047857",
+      "planCount": 0
+    },
+    {
+      "name": "一翻云",
+      "slug": "yifanyun",
+      "commercialRank": null,
+      "isHistorical": false,
+      "primaryUrl": "https://guangs.1flyunaff.cc/#/register?code=Yr7FhB7r",
+      "allUrls": [
+        "https://guangs.1flyunaff.cc/#/register?code=Yr7FhB7r"
+      ],
+      "accentColor": "#0284C7",
+      "planCount": 8
+    },
+    {
+      "name": "SOGO云",
+      "slug": "sogoyun",
+      "commercialRank": null,
+      "isHistorical": false,
+      "primaryUrl": "https://guangs.sogoyunaff.cc/#/?code=327Vs0w7",
+      "allUrls": [
+        "https://guangs.sogoyunaff.cc/#/?code=327Vs0w7"
+      ],
+      "accentColor": "#0F766E",
+      "planCount": 9
+    },
+    {
+      "name": "可信云",
+      "slug": "kexinyun",
+      "commercialRank": null,
+      "isHistorical": false,
+      "primaryUrl": "https://guangs.kosingaff.com/#/register?code=UYDtNlCY",
+      "allUrls": [
+        "https://guangs.kosingaff.com/#/register?code=UYDtNlCY"
+      ],
+      "accentColor": "#15803D",
+      "planCount": 0
+    },
+    {
+      "name": "闪跃",
+      "slug": "shanyue",
+      "commercialRank": null,
+      "isHistorical": false,
+      "primaryUrl": "https://vip02.flashleapaff.com/#/?code=3lgzm9mm",
+      "allUrls": [
+        "https://vip02.flashleapaff.com/#/?code=3lgzm9mm"
+      ],
+      "accentColor": "#E11D48",
+      "planCount": 5
+    },
+    {
+      "name": "全球云",
+      "slug": "quanqiuyun",
+      "commercialRank": null,
+      "isHistorical": false,
+      "primaryUrl": "https://guangs.gcvipaff.com/#/?code=Ov2nvU9C",
+      "allUrls": [
+        "https://guangs.gcvipaff.com/#/?code=Ov2nvU9C"
+      ],
+      "accentColor": "#1E40AF",
+      "planCount": 9
+    },
+    {
+      "name": "闪电鼠",
+      "slug": "shandianshu",
+      "commercialRank": null,
+      "isHistorical": false,
+      "primaryUrl": "https://qwerty.shandianshuaff.com/#/?code=rUE75iYh",
+      "allUrls": [
+        "https://qwerty.shandianshuaff.com/#/?code=rUE75iYh"
+      ],
+      "accentColor": "#B45309",
+      "planCount": 0
+    },
+    {
+      "name": "云界线",
+      "slug": "yunjiexian",
+      "commercialRank": null,
+      "isHistorical": false,
+      "primaryUrl": "https://qwerty.yunjiexianaff.com/?code=aycnwNUi",
+      "allUrls": [
+        "https://qwerty.yunjiexianaff.com/?code=aycnwNUi",
+        "https://qwerty.yunjiexianaff.com/?code=HBaZ91c6"
+      ],
+      "accentColor": "#334155",
+      "planCount": 0
+    },
+    {
+      "name": "榴莲云",
+      "slug": "liulianyun",
+      "commercialRank": null,
+      "isHistorical": false,
+      "primaryUrl": "https://qwerty.liulianyunaff.com#/?code=hS5pvbfE",
+      "allUrls": [
+        "https://qwerty.liulianyunaff.com#/?code=hS5pvbfE"
+      ],
+      "accentColor": "#65A30D",
+      "planCount": 0
+    },
+    {
+      "name": "神行加速",
+      "slug": "shenxing",
+      "commercialRank": null,
+      "isHistorical": false,
+      "primaryUrl": "https://qwerty.shenxingaff.com/#/?code=gawDQqVE",
+      "allUrls": [
+        "https://qwerty.shenxingaff.com/#/?code=gawDQqVE"
+      ],
+      "accentColor": "#0891B2",
+      "planCount": 0
+    },
+    {
+      "name": "环球梯",
+      "slug": "huanqiuti",
+      "commercialRank": null,
+      "isHistorical": false,
+      "primaryUrl": "https://qwerty.huanqiutiaff.com/?code=9I4KRNPH",
+      "allUrls": [
+        "https://qwerty.huanqiutiaff.com/?code=9I4KRNPH"
+      ],
+      "accentColor": "#1E3A8A",
+      "planCount": 0
+    },
+    {
+      "name": "梯子云",
+      "slug": "tiziyun",
+      "commercialRank": null,
+      "isHistorical": false,
+      "primaryUrl": "https://tiziyun3.ladderaff.com/#/?code=7EmnpHs0",
+      "allUrls": [
+        "https://tiziyun3.ladderaff.com/#/?code=7EmnpHs0"
+      ],
+      "accentColor": "#0E7490",
+      "planCount": 0
+    },
+    {
+      "name": "灵动云",
+      "slug": "lingdongyun",
+      "commercialRank": null,
+      "isHistorical": true,
+      "primaryUrl": "https://varnexa.lingdongaff.com/#/?code=wZvEhEoI",
+      "allUrls": [
+        "https://varnexa.lingdongaff.com/#/?code=wZvEhEoI"
+      ],
+      "accentColor": "#5B21B6",
+      "planCount": 29
+    },
+    {
+      "name": "浪网",
+      "slug": "langwang",
+      "commercialRank": null,
+      "isHistorical": true,
+      "primaryUrl": "https://varnexa.wavenetaff.com/#/?code=xwAM4tTd",
+      "allUrls": [
+        "https://varnexa.wavenetaff.com/#/?code=xwAM4tTd"
+      ],
+      "accentColor": "#0369A1",
+      "planCount": 29
+    },
+    {
+      "name": "边缘节点",
+      "slug": "bianyuan",
+      "commercialRank": null,
+      "isHistorical": true,
+      "primaryUrl": "https://work.edgenovaaff.cc/#/register?code=cl3iB5YG",
+      "allUrls": [
+        "https://work.edgenovaaff.cc/#/register?code=cl3iB5YG"
+      ],
+      "accentColor": "#475569",
+      "planCount": 18
+    },
+    {
+      "name": "Roxi",
+      "slug": "roxi",
+      "commercialRank": 15,
+      "isHistorical": false,
+      "primaryUrl": "https://www.roxi123.us/leon",
+      "allUrls": [
+        "https://www.roxi123.us/leon"
+      ],
+      "accentColor": "#9A3412",
+      "planCount": 6
+    }
+  ]
+}

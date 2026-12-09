@@ -1,0 +1,24 @@
+{
+  "project": "机场O (JichangO)",
+  "domain": "https://jichango.homes",
+  "domainSource": "data/site-config.json & deployment/apache/jichango.homes.conf",
+  "stage": "local-pass",
+  "onlineStatus": "awaiting-deployment",
+  "platformStatus": {
+    "googleSearchConsole": "awaiting-deployment-and-token",
+    "bingWebmasterTools": "awaiting-deployment-and-token",
+    "indexNow": "script-ready-dry-run-verified",
+    "baiduZiyuan": "awaiting-deployment-and-token",
+    "shenmaPlatform": "awaiting-deployment-and-manual-check"
+  },
+  "metricsSnapshot": {
+    "totalHtmlFiles": 352,
+    "indexablePages": 351,
+    "sitemapUrls": 351,
+    "thinPages": 0,
+    "orphanPagesAll": 0,
+    "orphanPagesMain": 0,
+    "unreachablePages": 0
+  },
+  "updatedAt": "2026-12-09"
+}

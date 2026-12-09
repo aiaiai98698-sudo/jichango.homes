@@ -1,0 +1,55 @@
+{
+  "domain": "https://jichango.homes",
+  "framework": "VitePress v1.6.4 + Vue 3 + TypeScript + Pagefind v1.6.0",
+  "totalHtmlFiles": 352,
+  "indexableUrls": 351,
+  "sitemapUrls": 351,
+  "rssItems": 40,
+  "indexableFlag": true,
+  "headCheck": {
+    "duplicateHeadTags": 0,
+    "duplicateTitles": 0,
+    "duplicateDescriptions": 0,
+    "cjkParenTitleWarnings": 0
+  },
+  "linkGraph": {
+    "totalAnchorsVerified": 30840,
+    "totalAffiliateAnchors": 122,
+    "affiliateRelViolations": 0,
+    "brokenInternalLinks": 0,
+    "emptyAnchors": 0,
+    "unreachableFromRoot": 0,
+    "orphanPagesAll": 0,
+    "orphanPagesMainBody": 0,
+    "clickDepthDistribution": {
+      "0": 1,
+      "1": 84,
+      "2": 258,
+      "3": 8
+    }
+  },
+  "geoSchema": {
+    "totalFaqLdPages": 349,
+    "totalDetailsFaqPages": 349,
+    "faqMismatches": 0,
+    "identicalH2TemplateGroupsGe3": 0,
+    "missingImageDimensions": 0
+  },
+  "blockers": {
+    "sLevel": [],
+    "aLevel": [],
+    "bWarnings": []
+  },
+  "deploymentReadiness": {
+    "cloudflareHeadersPresent": true,
+    "apacheHtaccessPresent": true,
+    "apacheVhostPresent": true,
+    "pagefindIndexPresent": true
+  },
+  "platformVerificationState": {
+    "google": "unconfigured-awaiting-token",
+    "bing": "unconfigured-awaiting-token",
+    "baidu": "unconfigured-awaiting-token",
+    "shenma": "unconfigured-awaiting-token"
+  }
+}

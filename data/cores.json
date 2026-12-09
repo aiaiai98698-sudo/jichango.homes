@@ -1,0 +1,20 @@
+{
+  "version": "1.0",
+  "items": [
+    {
+      "id": "mihomo",
+      "name": "Mihomo (Clash Meta)",
+      "summary": "目前桌面与软路由最主流的 Clash 生态核心，支持 VLESS/Trojan/SS/Hysteria 2 与复杂规则分流。"
+    },
+    {
+      "id": "sing-box",
+      "name": "sing-box",
+      "summary": "新一代通用高性能全平台代理平台内核，内存占用控制优秀，支持原生多协议与跨端统一配置。"
+    },
+    {
+      "id": "xray",
+      "name": "Xray-core",
+      "summary": "VLESS 与 XTLS-Reality 协议的源头核心，常见于 v2rayN 与 v2rayNG。"
+    }
+  ]
+}

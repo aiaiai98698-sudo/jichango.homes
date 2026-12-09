@@ -1,0 +1,43 @@
+{
+  "version": "1.0",
+  "items": [
+    {
+      "brandId": "guangsuyun",
+      "brandName": "光速云",
+      "status": "measured",
+      "statusLabel": "实测截图 + 品牌资料",
+      "platforms": {
+        "ChatGPT": "实测62节点中JP/SG/TW/US/欧亚多地解锁，HK专线显示仅APP(HK)；70节点VLESS图中多数显示解锁",
+        "Claude": "品牌资料记载支持（未在2026-08-19截图列单列测试）",
+        "Gemini": "2026-08-19 电信/移动/联通截图中 SG01-10、TR01、MY01-02 解锁，JP/HK/TW/US 多显示失败",
+        "Netflix": "2026-08-19 62节点及70节点截图中主流地区绝大多数显示解锁（仅SS截图泰国01失败）",
+        "Disney+": "2026-08-19 SS截图中 JP/SG/HK/US/MY 解锁，TW/FR/GB/TR/TH/DE 失败；70节点VLESS中港/新/日/美/台多数解锁",
+        "YouTube": "2026-08-19 70节点VLESS图中 SG 与部分 TW 节点显示送中(CN)，HK/JP/US 正常归属",
+        "TikTok": "2026-08-19 70节点VLESS图中部分美/新/港节点解锁，部分日/港/台节点失败"
+      }
+    },
+    {
+      "brandId": "worryfree",
+      "brandName": "无忧链接",
+      "status": "measured",
+      "statusLabel": "实测截图（御三家流媒体）",
+      "platforms": {
+        "ChatGPT": "品牌资料记载支持（2026-07-18图未测AI）",
+        "Netflix": "2026-07-18 50节点VLESS截图全部50个节点均显示解锁对应地区",
+        "Disney+": "2026-07-18 50节点VLESS截图全部50个节点均显示解锁对应地区",
+        "YouTube": "2026-07-18 50节点截图49/50正常解锁，HKG-01显示送中(CN)"
+      }
+    },
+    {
+      "brandId": "roxi",
+      "brandName": "Roxi",
+      "status": "vendor_reported",
+      "statusLabel": "套餐页面资料（未实测）",
+      "platforms": {
+        "ChatGPT": "VIP/SVIP页面标注支持，免费套餐未展示，无独立实测",
+        "Netflix": "VIP/SVIP页面标注支持，免费套餐未展示，无独立实测",
+        "Gemini": "未提供逐项测试，SVIP标注全区AI（未验证）"
+      }
+    }
+  ]
+}

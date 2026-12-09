@@ -1,0 +1,439 @@
+{
+  "version": "1.0",
+  "items": [
+    {
+      "brandId": "guangsuyun",
+      "brandName": "光速云",
+      "clientMode": "dual",
+      "clientModeLabel": "自研客户端 + 第三方订阅（Clash / Shadowrocket）",
+      "supportsClash": "vendor_reported",
+      "supportsShadowrocket": "vendor_reported",
+      "compatibleThirdPartyClients": [
+        "clash-verge-rev",
+        "flclash",
+        "clash-meta-android",
+        "shadowrocket",
+        "stash",
+        "openclash"
+      ],
+      "note": "同时支持自研客户端与第三方订阅导入"
+    },
+    {
+      "brandId": "twilight",
+      "brandName": "暮光加速",
+      "clientMode": "unknown",
+      "clientModeLabel": "支持全平台客户端（具体订阅政策待核实）",
+      "supportsClash": "unknown",
+      "supportsShadowrocket": "unknown",
+      "compatibleThirdPartyClients": [],
+      "note": "第三方订阅兼容性尚待核实"
+    },
+    {
+      "brandId": "flycat",
+      "brandName": "飞猫云",
+      "clientMode": "proprietary",
+      "clientModeLabel": "专属客户端登录即用（第三方订阅政策未明确）",
+      "supportsClash": "unknown",
+      "supportsShadowrocket": "unknown",
+      "compatibleThirdPartyClients": [],
+      "note": "资料标注仅支持专属客户端登录使用（不提供第三方订阅链接）"
+    },
+    {
+      "brandId": "breezenet",
+      "brandName": "微风网络",
+      "clientMode": "unknown",
+      "clientModeLabel": "支持多平台（第三方订阅细节待核实）",
+      "supportsClash": "unknown",
+      "supportsShadowrocket": "unknown",
+      "compatibleThirdPartyClients": [],
+      "note": "第三方订阅兼容性尚待核实"
+    },
+    {
+      "brandId": "dalaoyun",
+      "brandName": "大佬云",
+      "clientMode": "dual",
+      "clientModeLabel": "自研客户端 + 第三方订阅导入",
+      "supportsClash": "vendor_reported",
+      "supportsShadowrocket": "vendor_reported",
+      "compatibleThirdPartyClients": [
+        "clash-verge-rev",
+        "flclash",
+        "clash-meta-android",
+        "shadowrocket",
+        "stash",
+        "openclash"
+      ],
+      "note": "同时支持自研客户端与第三方订阅导入"
+    },
+    {
+      "brandId": "starland",
+      "brandName": "星岛梦",
+      "clientMode": "unknown",
+      "clientModeLabel": "跨平台支持（具体客户端细节待核实）",
+      "supportsClash": "unknown",
+      "supportsShadowrocket": "unknown",
+      "compatibleThirdPartyClients": [],
+      "note": "第三方订阅兼容性尚待核实"
+    },
+    {
+      "brandId": "jilianyun",
+      "brandName": "极连云",
+      "clientMode": "dual",
+      "clientModeLabel": "自研客户端 + 第三方客户端支持",
+      "supportsClash": "vendor_reported",
+      "supportsShadowrocket": "vendor_reported",
+      "compatibleThirdPartyClients": [
+        "clash-verge-rev",
+        "flclash",
+        "clash-meta-android",
+        "shadowrocket",
+        "stash",
+        "openclash"
+      ],
+      "note": "同时支持自研客户端与第三方订阅导入"
+    },
+    {
+      "brandId": "sujie",
+      "brandName": "速界",
+      "clientMode": "dual",
+      "clientModeLabel": "自研客户端 + 第三方订阅导入",
+      "supportsClash": "vendor_reported",
+      "supportsShadowrocket": "vendor_reported",
+      "compatibleThirdPartyClients": [
+        "clash-verge-rev",
+        "flclash",
+        "clash-meta-android",
+        "shadowrocket",
+        "stash",
+        "openclash"
+      ],
+      "note": "同时支持自研客户端与第三方订阅导入"
+    },
+    {
+      "brandId": "invisible",
+      "brandName": "隐形人",
+      "clientMode": "proprietary",
+      "clientModeLabel": "仅专属客户端登录即用，明确不提供第三方订阅链接",
+      "supportsClash": "unsupported",
+      "supportsShadowrocket": "unsupported",
+      "compatibleThirdPartyClients": [],
+      "note": "资料标注仅支持专属客户端登录使用（不提供第三方订阅链接）"
+    },
+    {
+      "brandId": "u1s1",
+      "brandName": "U1S1",
+      "clientMode": "unknown",
+      "clientModeLabel": "客户端与第三方订阅政策待核实",
+      "supportsClash": "unknown",
+      "supportsShadowrocket": "unknown",
+      "compatibleThirdPartyClients": [],
+      "note": "第三方订阅兼容性尚待核实"
+    },
+    {
+      "brandId": "weitu",
+      "brandName": "唯兔云",
+      "clientMode": "unknown",
+      "clientModeLabel": "客户端政策待核实",
+      "supportsClash": "unknown",
+      "supportsShadowrocket": "unknown",
+      "compatibleThirdPartyClients": [],
+      "note": "第三方订阅兼容性尚待核实"
+    },
+    {
+      "brandId": "guangnianti",
+      "brandName": "光年梯",
+      "clientMode": "dual",
+      "clientModeLabel": "自研客户端 + 第三方订阅导入",
+      "supportsClash": "vendor_reported",
+      "supportsShadowrocket": "vendor_reported",
+      "compatibleThirdPartyClients": [
+        "clash-verge-rev",
+        "flclash",
+        "clash-meta-android",
+        "shadowrocket",
+        "stash",
+        "openclash"
+      ],
+      "note": "同时支持自研客户端与第三方订阅导入"
+    },
+    {
+      "brandId": "kuaili",
+      "brandName": "快狸",
+      "clientMode": "dual",
+      "clientModeLabel": "自研客户端（Clash / Shadowrocket 资料标注仅限一次性订阅）",
+      "supportsClash": "conditional",
+      "supportsShadowrocket": "conditional",
+      "compatibleThirdPartyClients": [
+        "clash-verge-rev",
+        "shadowrocket"
+      ],
+      "note": "同时支持自研客户端与第三方订阅导入"
+    },
+    {
+      "brandId": "ermaoyun",
+      "brandName": "二猫云",
+      "clientMode": "proprietary",
+      "clientModeLabel": "独家定制客户端（第三方订阅政策未明确）",
+      "supportsClash": "unknown",
+      "supportsShadowrocket": "unknown",
+      "compatibleThirdPartyClients": [],
+      "note": "资料标注仅支持专属客户端登录使用（不提供第三方订阅链接）"
+    },
+    {
+      "brandId": "roxi",
+      "brandName": "Roxi",
+      "clientMode": "unknown",
+      "clientModeLabel": "Windows/macOS/Android/iOS 客户端及 Clash 订阅支持情况待核实",
+      "supportsClash": "unknown",
+      "supportsShadowrocket": "unknown",
+      "compatibleThirdPartyClients": [],
+      "note": "第三方订阅兼容性尚待核实"
+    },
+    {
+      "brandId": "xiaoming",
+      "brandName": "小明Cloud",
+      "clientMode": "third_party",
+      "clientModeLabel": "支持第三方订阅导入（Clash / Shadowrocket）",
+      "supportsClash": "vendor_reported",
+      "supportsShadowrocket": "vendor_reported",
+      "compatibleThirdPartyClients": [
+        "clash-verge-rev",
+        "flclash",
+        "clash-meta-android",
+        "shadowrocket",
+        "stash",
+        "openclash"
+      ],
+      "note": "支持第三方通用客户端订阅导入"
+    },
+    {
+      "brandId": "worryfree",
+      "brandName": "无忧链接",
+      "clientMode": "proprietary",
+      "clientModeLabel": "专属客户端登录即用（旧汇总曾提及第三方订阅，保留两份记录待核实）",
+      "supportsClash": "unknown",
+      "supportsShadowrocket": "unknown",
+      "compatibleThirdPartyClients": [],
+      "note": "资料标注仅支持专属客户端登录使用（不提供第三方订阅链接）"
+    },
+    {
+      "brandId": "firefly",
+      "brandName": "Firefly",
+      "clientMode": "proprietary",
+      "clientModeLabel": "专属客户端登录即用，不提供订阅链接",
+      "supportsClash": "unsupported",
+      "supportsShadowrocket": "unsupported",
+      "compatibleThirdPartyClients": [],
+      "note": "资料标注仅支持专属客户端登录使用（不提供第三方订阅链接）"
+    },
+    {
+      "brandId": "yuzhouyun",
+      "brandName": "宇宙云",
+      "clientMode": "unknown",
+      "clientModeLabel": "客户端与使用方式未提供",
+      "supportsClash": "unknown",
+      "supportsShadowrocket": "unknown",
+      "compatibleThirdPartyClients": [],
+      "note": "第三方订阅兼容性尚待核实"
+    },
+    {
+      "brandId": "lingmaonet",
+      "brandName": "灵猫网络",
+      "clientMode": "proprietary",
+      "clientModeLabel": "专属客户端登录即用，不提供订阅链接",
+      "supportsClash": "unsupported",
+      "supportsShadowrocket": "unsupported",
+      "compatibleThirdPartyClients": [],
+      "note": "资料标注仅支持专属客户端登录使用（不提供第三方订阅链接）"
+    },
+    {
+      "brandId": "yifanyun",
+      "brandName": "一翻云",
+      "clientMode": "unknown",
+      "clientModeLabel": "支持多协议选择（具体订阅规则待核实）",
+      "supportsClash": "unknown",
+      "supportsShadowrocket": "unknown",
+      "compatibleThirdPartyClients": [],
+      "note": "第三方订阅兼容性尚待核实"
+    },
+    {
+      "brandId": "sogoyun",
+      "brandName": "SOGO云",
+      "clientMode": "proprietary",
+      "clientModeLabel": "自研客户端登录即用（明确注明不提供订阅链接）",
+      "supportsClash": "unsupported",
+      "supportsShadowrocket": "unsupported",
+      "compatibleThirdPartyClients": [],
+      "note": "资料标注仅支持专属客户端登录使用（不提供第三方订阅链接）"
+    },
+    {
+      "brandId": "kexinyun",
+      "brandName": "可信云",
+      "clientMode": "third_party",
+      "clientModeLabel": "支持第三方客户端",
+      "supportsClash": "vendor_reported",
+      "supportsShadowrocket": "vendor_reported",
+      "compatibleThirdPartyClients": [
+        "clash-verge-rev",
+        "flclash",
+        "clash-meta-android",
+        "shadowrocket",
+        "stash",
+        "openclash"
+      ],
+      "note": "支持第三方通用客户端订阅导入"
+    },
+    {
+      "brandId": "shanyue",
+      "brandName": "闪跃",
+      "clientMode": "proprietary",
+      "clientModeLabel": "专属客户端登录即用，不提供订阅链接",
+      "supportsClash": "unsupported",
+      "supportsShadowrocket": "unsupported",
+      "compatibleThirdPartyClients": [],
+      "note": "资料标注仅支持专属客户端登录使用（不提供第三方订阅链接）"
+    },
+    {
+      "brandId": "quanqiuyun",
+      "brandName": "全球云",
+      "clientMode": "proprietary",
+      "clientModeLabel": "专属客户端登录即用，不提供订阅链接",
+      "supportsClash": "unsupported",
+      "supportsShadowrocket": "unsupported",
+      "compatibleThirdPartyClients": [],
+      "note": "资料标注仅支持专属客户端登录使用（不提供第三方订阅链接）"
+    },
+    {
+      "brandId": "shandianshu",
+      "brandName": "闪电鼠",
+      "clientMode": "dual",
+      "clientModeLabel": "自研客户端 + 第三方订阅导入",
+      "supportsClash": "vendor_reported",
+      "supportsShadowrocket": "vendor_reported",
+      "compatibleThirdPartyClients": [
+        "clash-verge-rev",
+        "flclash",
+        "clash-meta-android",
+        "shadowrocket",
+        "stash",
+        "openclash"
+      ],
+      "note": "同时支持自研客户端与第三方订阅导入"
+    },
+    {
+      "brandId": "yunjiexian",
+      "brandName": "云界线",
+      "clientMode": "dual",
+      "clientModeLabel": "自研客户端 + 第三方订阅导入",
+      "supportsClash": "vendor_reported",
+      "supportsShadowrocket": "vendor_reported",
+      "compatibleThirdPartyClients": [
+        "clash-verge-rev",
+        "flclash",
+        "clash-meta-android",
+        "shadowrocket",
+        "stash",
+        "openclash"
+      ],
+      "note": "同时支持自研客户端与第三方订阅导入"
+    },
+    {
+      "brandId": "liulianyun",
+      "brandName": "榴莲云",
+      "clientMode": "dual",
+      "clientModeLabel": "自研客户端 + 第三方订阅导入",
+      "supportsClash": "vendor_reported",
+      "supportsShadowrocket": "vendor_reported",
+      "compatibleThirdPartyClients": [
+        "clash-verge-rev",
+        "flclash",
+        "clash-meta-android",
+        "shadowrocket",
+        "stash",
+        "openclash"
+      ],
+      "note": "同时支持自研客户端与第三方订阅导入"
+    },
+    {
+      "brandId": "shenxing",
+      "brandName": "神行加速",
+      "clientMode": "dual",
+      "clientModeLabel": "自研客户端 + 第三方订阅导入",
+      "supportsClash": "vendor_reported",
+      "supportsShadowrocket": "vendor_reported",
+      "compatibleThirdPartyClients": [
+        "clash-verge-rev",
+        "flclash",
+        "clash-meta-android",
+        "shadowrocket",
+        "stash",
+        "openclash"
+      ],
+      "note": "同时支持自研客户端与第三方订阅导入"
+    },
+    {
+      "brandId": "huanqiuti",
+      "brandName": "环球梯",
+      "clientMode": "dual",
+      "clientModeLabel": "自研客户端 + 第三方订阅导入",
+      "supportsClash": "vendor_reported",
+      "supportsShadowrocket": "vendor_reported",
+      "compatibleThirdPartyClients": [
+        "clash-verge-rev",
+        "flclash",
+        "clash-meta-android",
+        "shadowrocket",
+        "stash",
+        "openclash"
+      ],
+      "note": "同时支持自研客户端与第三方订阅导入"
+    },
+    {
+      "brandId": "tiziyun",
+      "brandName": "梯子云",
+      "clientMode": "dual",
+      "clientModeLabel": "全平台自研客户端 + 通用订阅双支持",
+      "supportsClash": "vendor_reported",
+      "supportsShadowrocket": "vendor_reported",
+      "compatibleThirdPartyClients": [
+        "clash-verge-rev",
+        "flclash",
+        "clash-meta-android",
+        "shadowrocket",
+        "stash",
+        "openclash"
+      ],
+      "note": "同时支持自研客户端与第三方订阅导入"
+    },
+    {
+      "brandId": "lingdongyun",
+      "brandName": "灵动云",
+      "clientMode": "unknown",
+      "clientModeLabel": "历史资料未明确第三方订阅政策",
+      "supportsClash": "unknown",
+      "supportsShadowrocket": "unknown",
+      "compatibleThirdPartyClients": [],
+      "note": "第三方订阅兼容性尚待核实"
+    },
+    {
+      "brandId": "langwang",
+      "brandName": "浪网",
+      "clientMode": "unknown",
+      "clientModeLabel": "历史档案未提供客户端及订阅政策",
+      "supportsClash": "unknown",
+      "supportsShadowrocket": "unknown",
+      "compatibleThirdPartyClients": [],
+      "note": "第三方订阅兼容性尚待核实"
+    },
+    {
+      "brandId": "bianyuan",
+      "brandName": "边缘节点",
+      "clientMode": "unknown",
+      "clientModeLabel": "历史档案未提供客户端细节",
+      "supportsClash": "unknown",
+      "supportsShadowrocket": "unknown",
+      "compatibleThirdPartyClients": [],
+      "note": "第三方订阅兼容性尚待核实"
+    }
+  ]
+}

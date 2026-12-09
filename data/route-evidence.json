@@ -1,0 +1,21 @@
+{
+  "version": "1.0",
+  "items": [
+    {
+      "id": "re-gsy-gomami",
+      "brandId": "guangsuyun",
+      "routeName": "香港/新加坡 Gomami · 美国 DMIT · 台日 NEBURST",
+      "status": "vendor_reported",
+      "statusLabel": "品牌资料",
+      "note": "来源于光速云原始档案，配套有 2026-08-19 电信/移动/联通三网 62 节点实测截图（可见 HK-LSHIY-AS32167、US-KOMI-NET-AS401243、US-Yancy-AS138415、TW-Peg Tech-AS398993 等 ASN）。"
+    },
+    {
+      "id": "re-roxi-iepl",
+      "brandId": "roxi",
+      "routeName": "IEPL 高速专线 + SVIP 独享原生住宅家宽 ISP",
+      "status": "vendor_reported",
+      "statusLabel": "品牌资料",
+      "note": "来源于 Roxi 套餐购买页面描述，尚无独立技术路由实测截图。"
+    }
+  ]
+}

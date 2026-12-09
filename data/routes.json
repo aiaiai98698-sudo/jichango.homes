@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "items": [
+    {
+      "id": "iepl",
+      "slug": "iepl",
+      "name": "IEPL 国际以太网专线",
+      "category": "传输专线",
+      "summary": "基于二层以太网透传的跨境专线，不经过公网国际出口拥塞路径，适合对延迟敏感与晚高峰使用场景。",
+      "caveats": "实际稳定性仍取决于国内入口接入质量、上游带宽超售比及落地服务器负载。"
+    },
+    {
+      "id": "iplc",
+      "slug": "iplc",
+      "name": "IPLC 国际私用出租线路",
+      "category": "传输专线",
+      "summary": "点对点跨境专用物理/通道线路，隔离公网干扰；在机场语境中常与 IEPL 并列描述专线接入。",
+      "caveats": "成本通常高于普通公网中转，单品牌是否真正全程部署需依赖独立技术披露或实测线索。"
+    },
+    {
+      "id": "bgp",
+      "slug": "bgp",
+      "name": "BGP 多线动态路由入口",
+      "category": "路由机制",
+      "summary": "在入口服务器同时接入电信、联通、移动等多家运营商 ASN，通过 BGP 协议自动选择较优回程与跨网入口。",
+      "caveats": "BGP 是路由机制而非物理跨境专线，国内三网到入口流畅度高，但跨境段仍可能走公网优化或结合专线。"
+    },
+    {
+      "id": "enterprise-line",
+      "slug": "enterprise-line",
+      "name": "企业级内网专线",
+      "category": "传输专线",
+      "summary": "服务商对冗余跨境内网传输架构的统称，强调高可用切换与多入口负载均衡。",
+      "caveats": "属于商业描述术语，具体 SLA 与底层承载方需以实测与披露为准。"
+    },
+    {
+      "id": "relay",
+      "slug": "relay",
+      "name": "中转线路（Relay / Transit）",
+      "category": "传输方式",
+      "summary": "用户先连接国内高带宽中转机，再由中转机通过优化通道转发至海外落地节点。",
+      "caveats": "相比直连抗干扰能力更强，但引入了中转节点单点维护与并发上限问题。"
+    },
+    {
+      "id": "direct",
+      "slug": "direct",
+      "name": "直连线路（Direct）",
+      "category": "传输方式",
+      "summary": "本地运营商公网直接与海外落地 VPS 建连，架构简单、成本较低。",
+      "caveats": "晚高峰国际出口拥塞与 QoS 丢包风险明显高于专线/优质中转。"
+    },
+    {
+      "id": "three-network",
+      "slug": "three-network",
+      "name": "三网精品优化（Gomami/DMIT/NEBURST等）",
+      "category": "运营商优化",
+      "summary": "针对中国电信、中国联通、中国移动分别适配优质回程或入口线路（如光速云档案记载香港/新加坡 Gomami、美国 DMIT、台日 NEBURST）。",
+      "caveats": "不同地区和省市运营商跨网表现仍存在差异，应结合分运营商测速样本验证。"
+    }
+  ]
+}

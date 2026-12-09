@@ -1,0 +1,25 @@
+Options -Indexes
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Force HTTPS & canonical apex domain
+    RewriteCond %{HTTPS} off [OR]
+    RewriteCond %{HTTP_HOST} ^www\.jichango\.homes$ [NC]
+    RewriteRule ^(.*)$ https://jichango.homes/$1 [R=301,L]
+
+    # Clean URLs: map /path to /path/index.html or /path.html only if file exists (never fall back unknown URLs to 200)
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME}.html -f
+    RewriteRule ^(.+?)/?$ $1.html [L]
+</IfModule>
+
+<IfModule mod_mime.c>
+    AddType application/javascript .js .mjs
+    AddType application/wasm .wasm
+    AddType image/webp .webp
+    AddType image/svg+xml .svg
+</IfModule>

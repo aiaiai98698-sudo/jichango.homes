@@ -1,0 +1,62 @@
+{
+  "version": "1.0",
+  "auditDate": "2026-12-09",
+  "conflicts": [
+    {
+      "id": "conflict-commercial-count",
+      "severity": "resolved",
+      "field": "commercialRank",
+      "description": "源清单顶部标题写“第一主推＋12家重点推荐”，但实际列出 1–15 共 15 家品牌。",
+      "resolution": "按明确名单执行：第 1 主推光速云 + 14 家重点商业推荐（第 7 极连云、第 12 光年梯、第 15 Roxi）。"
+    },
+    {
+      "id": "conflict-roxi-link-and-feedback",
+      "severity": "resolved",
+      "field": "roxi.affiliateUrl",
+      "description": "Roxi 为第 34 家新增档案；旧项目曾用其他推广链接；原文末尾个人体验不可改写为编辑实测；免费套餐存在 5Mbps 限速与每日限额。",
+      "resolution": "统一锁定 `https://www.roxi123.us/leon` 与邀请码 `leon`；末尾体验标注「用户反馈」；免费套餐明确标注限速与限额条件；年付不推算未标明的划线原价。"
+    },
+    {
+      "id": "conflict-kuaili-double-https",
+      "severity": "resolved",
+      "field": "kuaili.affiliateUrl",
+      "description": "源档案中快狸原始新增资料出现双前缀笔误 `https://https://work.kuailicloud.cc/#/?code=AiqyM8oG`，且“新加坡×”缺少数量。",
+      "resolution": "规范化推广链接为 `https://work.kuailicloud.cc/#/?code=AiqyM8oG`；新加坡节点数量标注为未知（null），不伪造数字；年付 30GB 重置周期标注为未注明。"
+    },
+    {
+      "id": "conflict-multi-affiliate-codes",
+      "severity": "recorded",
+      "field": "firefly / yunjiexian",
+      "description": "Firefly 记录两个推广代码（2n7VURre 与历史 jTp9wSgZ）；云界线记录两个推广代码（aycnwNUi 与 HBaZ91c6）。",
+      "resolution": "主推采用首要入口 A（2n7VURre 与 aycnwNUi），并在数据来源审计中保留候选 B 记录；云界线与环球梯保留原始无 Hash URL 格式。"
+    },
+    {
+      "id": "conflict-guangsuyun-plan-count",
+      "severity": "resolved",
+      "field": "guangsuyun.plans",
+      "description": "《主推光速云品牌信息》列 4 档套餐，而《推广机场品牌清单》完整记录 7 档套餐（含流光版 34元、量子版 68元、无界版 138元）。",
+      "resolution": "全站数据库完整收录全部 7 档套餐；首页固定仅展示 4 档（极速版→量子版→轻量版→致敬斯诺克147永久套餐）。"
+    },
+    {
+      "id": "conflict-kexinyun-screenshot-date",
+      "severity": "review-required",
+      "field": "evidence.ev-kexinyun-20260811",
+      "description": "可信云测速截图底部仅清晰显示 15:32:35，完整年月日未完全显示。",
+      "resolution": "按压缩包同批次暂记 2026-08-11，状态标为「日期待复核」，并在证据说明与审计台账中显式提示。"
+    },
+    {
+      "id": "conflict-measured-vs-text-speedtest",
+      "severity": "resolved",
+      "field": "performance",
+      "description": "源档案中部分品牌列有 2026-10-19 非晚高峰文字测速表（无原图），与 24 张实测截图（2026-07-18/19、2026-08-11、2026-08-19）及标称带宽（如 2.5Gbps、500M/1000M）属于不同证据层级；原文多处含“亲测”“独立实测”字样需重分类。",
+      "resolution": "严格分离四类口径：实测截图、历史文本记录、品牌资料/标称规格、用户反馈；飞猫云图表样式示例明确排除在真实数据外。"
+    },
+    {
+      "id": "conflict-lingdong-langwang-missing-cells",
+      "severity": "recorded",
+      "field": "plans",
+      "description": "灵动云·至尊私人定制（¥620）原表缺流量列；浪网·入门（¥30–810）原表流量栏空白（遮挡）。",
+      "resolution": "缺失流量字段保留 null 与「原文未标明/待核实」，不自行推算或补齐。"
+    }
+  ]
+}

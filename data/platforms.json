@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "items": [
+    {
+      "id": "windows",
+      "name": "Windows",
+      "slug": "windows",
+      "summary": "桌面端生态最完善，重点关注 Clash Verge Rev、v2rayN、FlClash、Hiddify、Karing 与 Clash Mi。"
+    },
+    {
+      "id": "macos",
+      "name": "macOS",
+      "slug": "macos",
+      "summary": "安装时需严格区分 Intel (x64) 与 Apple Silicon (arm64) 芯片安装包。"
+    },
+    {
+      "id": "android",
+      "name": "Android",
+      "slug": "android",
+      "summary": "重点选择 v2rayNG、FlClash、Hiddify 与 Karing；注意 NekoBox 第三方 Google Play 仿冒警告。"
+    },
+    {
+      "id": "ios",
+      "name": "iOS / iPadOS",
+      "slug": "ios",
+      "summary": "Shadowrocket、Stash、Quantumult X 等在美区 App Store 为付费应用，购买前需核对商店地区与价格。"
+    },
+    {
+      "id": "linux",
+      "name": "Linux",
+      "slug": "linux",
+      "summary": "按发行版区分 DEB、RPM 与 AppImage 格式及架构；无桌面环境服务器可选用 v2rayA WebUI。"
+    },
+    {
+      "id": "openwrt",
+      "name": "OpenWrt / 软路由",
+      "slug": "openwrt",
+      "summary": "安装前须核对固件版本、CPU 架构、包管理器及防火墙依赖（如 Nikki 要求 OpenWrt 24.10+）。"
+    }
+  ]
+}

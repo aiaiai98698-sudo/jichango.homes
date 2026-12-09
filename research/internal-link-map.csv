@@ -1,0 +1,14 @@
+from,to,anchorContext,purpose
+/recommend/,/reviews/guangsuyun/,综合机场推荐至光速云旗舰深评,决策转化
+/recommend/,/regions/,推荐页至全球节点图谱,深化地区筛选
+/regions/,/regions/coverage-matrix/,节点图谱至34品牌覆盖矩阵,核对覆盖范围
+/regions/hong-kong/,/routes/iepl/,香港节点至IEPL专线研究,理解低延迟原因
+/routes/iepl-vs-iplc/,/routes/protocols/,专线研究至协议分层,理解技术栈
+/routes/protocols/,/clients/,协议知识至六大平台客户端,落地配置
+/clients/clash-verge-rev/,/recommend/clash/,客户端指南至Clash兼容品牌,匹配兼容服务
+/brands/,/pricing/,品牌大全至232条套餐数据库,预算比较
+/observatory/,/evidence/,网络观察至24张实测截图证据中心,查验原始证据
+/scenarios/ai-office/,/scenarios/chatgpt/,AI办公总览至ChatGPT专题,场景深化
+/scenarios/video/,/tools/,流媒体耗流估算至流量计算工具,估算套餐额度
+/help/connection-failed/,/clients/,连接排障至客户端与版本说明,排查软件问题
+/intel/,/compare/,风险预警至品牌替代横向比较,规避单一订阅风险

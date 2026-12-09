@@ -1,0 +1,22 @@
+{
+  "generatedAt": "2026-12-09",
+  "thinPagesRemaining": [],
+  "unresolvedExternalFactsRequiringManualCheck": [
+    {
+      "id": "kexinyun-evidence-year",
+      "summary": "可信云截屏缺少年份印记（15:32:35），保持 review-required 待人工核实原记录"
+    },
+    {
+      "id": "roxi-unverified-claims",
+      "summary": "Roxi 完整覆盖国家清单、Clash 通用导出与 48 小时退款全文条件保持待核实"
+    },
+    {
+      "id": "kuaili-yearly-reset",
+      "summary": "快狸 ¥120/年 30GB 流量重置周期与新加坡节点数保持待核实"
+    },
+    {
+      "id": "historical-4-brands",
+      "summary": "宇宙云、灵动云、浪网、边缘节点属 2026-08-09 历史归档，维持历史隔离警示"
+    }
+  ]
+}

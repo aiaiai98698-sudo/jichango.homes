@@ -1,0 +1,1820 @@
+{
+  "version": "1.0",
+  "totalCount": 34,
+  "items": [
+    {
+      "id": "guangsuyun",
+      "slug": "guangsuyun",
+      "name": "光速云",
+      "archiveOrder": 1,
+      "commercialRank": 1,
+      "isPrimaryRecommended": true,
+      "isRecommended": true,
+      "recommendationLabel": "第一商业主推",
+      "accentColor": "#164C4A",
+      "operatingStatus": "vendor_reported",
+      "operatingStatusLabel": "资料收录",
+      "operatingSince": "2020",
+      "tagline": "老牌综合专线机场 · 双客户端架构与全周期覆盖",
+      "entrySummary": "轻量版 99元/年（折合 8.25元/月，69GB/月）；极速版 25元/月（168GB/月）；147元/次（247GB 总流量）",
+      "hasCompletePlanTable": true,
+      "planCount": 7,
+      "routes": [
+        "IEPL专线",
+        "企业级内网专线",
+        "IPLC（部分套餐）",
+        "Gomami/DMIT/NEBURST三网精品"
+      ],
+      "protocols": [
+        "VLESS",
+        "Shadowsocks",
+        "AnyTLS"
+      ],
+      "clientMode": "dual",
+      "clientModeLabel": "自研客户端 + 第三方订阅（Clash / Shadowrocket）",
+      "supportsClash": "vendor_reported",
+      "supportsShadowrocket": "vendor_reported",
+      "deviceLimit": "部分套餐标注不限设备同时在线",
+      "multiplier": "全节点 1x 倍率（资料记载）",
+      "bandwidthClaim": "单节点最高 2.5Gbps（品牌资料）",
+      "payments": [
+        "支付宝",
+        "微信支付",
+        "USDT"
+      ],
+      "coupons": [
+        {
+          "code": "AMM",
+          "kind": "discount_coupon",
+          "kindLabel": "新人优惠码",
+          "note": "具体折扣与适用套餐以官方结算页为准；轻量版及147永久套餐资料记载不打折；极速版及定制套餐资料记载半年9折/年付8折/两年75折/三年7折。"
+        }
+      ],
+      "affiliateUrl": "https://sahude.gsyvipaff.com/#/?code=keqgvT5Y",
+      "alternateUrls": [],
+      "evidenceIds": [
+        "ev-guangsuyun-20260811",
+        "ev-guangsuyun-ct-20260819",
+        "ev-guangsuyun-cm-20260819",
+        "ev-guangsuyun-cu-20260819",
+        "ev-guangsuyun-unlock-vless-20260819",
+        "ev-guangsuyun-speed-vless-20260819"
+      ],
+      "evidenceCount": 6,
+      "hasHistoricalTextPerf": true,
+      "userFeedback": null,
+      "verifiedDate": "2026-12-09",
+      "sourceIds": [
+        "src-brand-list-v2",
+        "src-speedtest-v2"
+      ]
+    },
+    {
+      "id": "twilight",
+      "slug": "twilight",
+      "name": "暮光加速",
+      "archiveOrder": 2,
+      "commercialRank": 2,
+      "isPrimaryRecommended": false,
+      "isRecommended": true,
+      "recommendationLabel": "重点商业推荐 #02",
+      "accentColor": "#2E5984",
+      "operatingStatus": "vendor_reported",
+      "operatingStatusLabel": "资料收录",
+      "operatingSince": "2023",
+      "tagline": "BGP智能调度与全平台多设备兼容",
+      "entrySummary": "年付轻量版 109元/年（约9.08元/月，70GB/月）；基础版 20元/月（120GB/月）",
+      "hasCompletePlanTable": true,
+      "planCount": 9,
+      "routes": [
+        "BGP智能调度",
+        "专线级出口"
+      ],
+      "protocols": [],
+      "clientMode": "unknown",
+      "clientModeLabel": "支持全平台客户端（具体订阅政策待核实）",
+      "supportsClash": "unknown",
+      "supportsShadowrocket": "unknown",
+      "deviceLimit": "支持多设备同时在线（具体上限未明确）",
+      "multiplier": "未提供说明",
+      "bandwidthClaim": "未明确标称",
+      "payments": [],
+      "coupons": [
+        {
+          "code": "muguang5555",
+          "kind": "discount_coupon",
+          "kindLabel": "优惠码",
+          "note": "具体折扣与适用范围以结账时显示为准"
+        }
+      ],
+      "affiliateUrl": "https://varnexa.twilightaff.com/#/?code=D1LHglg3",
+      "alternateUrls": [],
+      "evidenceIds": [],
+      "evidenceCount": 0,
+      "hasHistoricalTextPerf": true,
+      "userFeedback": null,
+      "verifiedDate": "2026-12-09",
+      "sourceIds": [
+        "src-brand-list-v2"
+      ]
+    },
+    {
+      "id": "flycat",
+      "slug": "flycat",
+      "name": "飞猫云",
+      "archiveOrder": 3,
+      "commercialRank": 3,
+      "isPrimaryRecommended": false,
+      "isRecommended": true,
+      "recommendationLabel": "重点商业推荐 #03",
+      "accentColor": "#0F766E",
+      "operatingStatus": "vendor_reported",
+      "operatingStatusLabel": "资料收录",
+      "operatingSince": "2023",
+      "tagline": "专属客户端免配订阅 · 亚太欧美覆盖",
+      "entrySummary": "学生版 84元/年（折合7元/月，50GB/月）；星耀版 25元/月（150GB/月）",
+      "hasCompletePlanTable": true,
+      "planCount": 7,
+      "routes": [
+        "品牌资料标注轻量高速连接（具体专线类型待核实）"
+      ],
+      "protocols": [
+        "Shadowsocks（2026-08-11实测截图）"
+      ],
+      "clientMode": "proprietary",
+      "clientModeLabel": "专属客户端登录即用（第三方订阅政策未明确）",
+      "supportsClash": "unknown",
+      "supportsShadowrocket": "unknown",
+      "deviceLimit": "未提供明确数字",
+      "multiplier": "未提供说明",
+      "bandwidthClaim": "未明确标称",
+      "payments": [],
+      "coupons": [
+        {
+          "code": "flycat888",
+          "kind": "discount_coupon",
+          "kindLabel": "优惠码",
+          "note": "具体折扣与适用范围以官方页面为准"
+        }
+      ],
+      "affiliateUrl": "https://guangs.flycataff.com/#/?code=6uq0Xe9y",
+      "alternateUrls": [],
+      "evidenceIds": [
+        "ev-flycat-20260811"
+      ],
+      "evidenceCount": 1,
+      "hasHistoricalTextPerf": true,
+      "userFeedback": null,
+      "verifiedDate": "2026-12-09",
+      "sourceIds": [
+        "src-brand-list-v2",
+        "src-speedtest-v2"
+      ]
+    },
+    {
+      "id": "breezenet",
+      "slug": "breezenet",
+      "name": "微风网络",
+      "archiveOrder": 4,
+      "commercialRank": 4,
+      "isPrimaryRecommended": false,
+      "isRecommended": true,
+      "recommendationLabel": "重点商业推荐 #04",
+      "accentColor": "#0369A1",
+      "operatingStatus": "vendor_reported",
+      "operatingStatusLabel": "资料收录",
+      "operatingSince": "2023",
+      "tagline": "IEPL专线与VLESS协议 · 阶梯式大流量套餐",
+      "entrySummary": "清风年付 137元/年（约11.42元/月，100GB/月）；乘风月付 27元/月（200GB/月）",
+      "hasCompletePlanTable": true,
+      "planCount": 6,
+      "routes": [
+        "IEPL专线",
+        "原生IP资料"
+      ],
+      "protocols": [
+        "VLESS"
+      ],
+      "clientMode": "unknown",
+      "clientModeLabel": "支持多平台（第三方订阅细节待核实）",
+      "supportsClash": "unknown",
+      "supportsShadowrocket": "unknown",
+      "deviceLimit": "未明确标明上限",
+      "multiplier": "未提供说明",
+      "bandwidthClaim": "未明确标称",
+      "payments": [],
+      "coupons": [
+        {
+          "code": "flat888",
+          "kind": "discount_coupon",
+          "kindLabel": "优惠码",
+          "note": "历史摘要曾记录7元/月50GB旧套餐，现以详细表清风137元/年为准"
+        }
+      ],
+      "affiliateUrl": "https://edp01.breezenetaff.com/#/?code=t3huofyI",
+      "alternateUrls": [],
+      "evidenceIds": [
+        "ev-breezenet-20260719"
+      ],
+      "evidenceCount": 1,
+      "hasHistoricalTextPerf": true,
+      "userFeedback": null,
+      "verifiedDate": "2026-12-09",
+      "sourceIds": [
+        "src-brand-list-v2",
+        "src-speedtest-v2"
+      ]
+    },
+    {
+      "id": "dalaoyun",
+      "slug": "dalaoyun",
+      "name": "大佬云",
+      "archiveOrder": 5,
+      "commercialRank": 5,
+      "isPrimaryRecommended": false,
+      "isRecommended": true,
+      "recommendationLabel": "重点商业推荐 #05",
+      "accentColor": "#7C2D12",
+      "operatingStatus": "vendor_reported",
+      "operatingStatusLabel": "资料收录",
+      "operatingSince": "2024",
+      "tagline": "年付低预算入门档 · IEPL与VLESS双端兼容",
+      "entrySummary": "年付折合约 5.6元/月（60GB/月），完整套餐表待补充",
+      "hasCompletePlanTable": false,
+      "planCount": 0,
+      "routes": [
+        "IEPL专线"
+      ],
+      "protocols": [
+        "VLESS"
+      ],
+      "clientMode": "dual",
+      "clientModeLabel": "自研客户端 + 第三方订阅导入",
+      "supportsClash": "vendor_reported",
+      "supportsShadowrocket": "vendor_reported",
+      "deviceLimit": "未明确标明",
+      "multiplier": "未提供说明",
+      "bandwidthClaim": "未明确标称",
+      "payments": [],
+      "coupons": [
+        {
+          "code": "dly888",
+          "kind": "discount_coupon",
+          "kindLabel": "优惠码",
+          "note": "资料记载季付及以上7折（适用条件待核实）"
+        }
+      ],
+      "affiliateUrl": "https://qwerty.dalaoyunaff.com/#/?code=jCPLmoWN",
+      "alternateUrls": [],
+      "evidenceIds": [],
+      "evidenceCount": 0,
+      "hasHistoricalTextPerf": false,
+      "userFeedback": null,
+      "verifiedDate": "2026-12-09",
+      "sourceIds": [
+        "src-brand-list-v2"
+      ]
+    },
+    {
+      "id": "starland",
+      "slug": "starland",
+      "name": "星岛梦",
+      "archiveOrder": 6,
+      "commercialRank": 6,
+      "isPrimaryRecommended": false,
+      "isRecommended": true,
+      "recommendationLabel": "重点商业推荐 #06",
+      "accentColor": "#4F46E5",
+      "operatingStatus": "vendor_reported",
+      "operatingStatusLabel": "资料收录",
+      "operatingSince": "2020",
+      "tagline": "IEPL专线与1倍流量不限设备 · 多周期及一次性包",
+      "entrySummary": "贴心小包 96元/年（折合8元/月，60GB/月）；超量150G 25元/月",
+      "hasCompletePlanTable": true,
+      "planCount": 9,
+      "routes": [
+        "IEPL专线"
+      ],
+      "protocols": [
+        "Shadowsocks（2026-08-11实测截图）"
+      ],
+      "clientMode": "unknown",
+      "clientModeLabel": "跨平台支持（具体客户端细节待核实）",
+      "supportsClash": "unknown",
+      "supportsShadowrocket": "unknown",
+      "deviceLimit": "资料记载不限设备使用",
+      "multiplier": "资料记载 1 倍流量",
+      "bandwidthClaim": "未明确标称",
+      "payments": [],
+      "coupons": [
+        {
+          "code": "nmw888",
+          "kind": "discount_coupon",
+          "kindLabel": "优惠码",
+          "note": "具体折扣以官方说明为准"
+        }
+      ],
+      "affiliateUrl": "https://guangs.xingdaomeng.com/#/?code=1TynBYnR",
+      "alternateUrls": [],
+      "evidenceIds": [
+        "ev-starland-20260811"
+      ],
+      "evidenceCount": 1,
+      "hasHistoricalTextPerf": true,
+      "userFeedback": null,
+      "verifiedDate": "2026-12-09",
+      "sourceIds": [
+        "src-brand-list-v2",
+        "src-speedtest-v2"
+      ]
+    },
+    {
+      "id": "jilianyun",
+      "slug": "jilianyun",
+      "name": "极连云",
+      "archiveOrder": 7,
+      "commercialRank": 7,
+      "isPrimaryRecommended": false,
+      "isRecommended": true,
+      "recommendationLabel": "重点商业推荐 #07",
+      "accentColor": "#0D9488",
+      "operatingStatus": "vendor_reported",
+      "operatingStatusLabel": "资料收录",
+      "operatingSince": "2024",
+      "tagline": "18元月付入门100GB · IEPL专线与双端支持",
+      "entrySummary": "18元/月（100GB/月），完整套餐表待补充",
+      "hasCompletePlanTable": false,
+      "planCount": 0,
+      "routes": [
+        "IEPL专线"
+      ],
+      "protocols": [],
+      "clientMode": "dual",
+      "clientModeLabel": "自研客户端 + 第三方客户端支持",
+      "supportsClash": "vendor_reported",
+      "supportsShadowrocket": "vendor_reported",
+      "deviceLimit": "未提供说明",
+      "multiplier": "未提供说明",
+      "bandwidthClaim": "未明确标称",
+      "payments": [],
+      "coupons": [
+        {
+          "code": "ji8888",
+          "kind": "discount_coupon",
+          "kindLabel": "优惠码",
+          "note": "具体折扣与适用范围待核实"
+        }
+      ],
+      "affiliateUrl": "https://guangs.jlyvipaff.com/#/?code=VM1rKGUu",
+      "alternateUrls": [],
+      "evidenceIds": [
+        "ev-jilianyun-20260811"
+      ],
+      "evidenceCount": 1,
+      "hasHistoricalTextPerf": false,
+      "userFeedback": null,
+      "verifiedDate": "2026-12-09",
+      "sourceIds": [
+        "src-brand-list-v2",
+        "src-speedtest-v2"
+      ]
+    },
+    {
+      "id": "sujie",
+      "slug": "sujie",
+      "name": "速界",
+      "archiveOrder": 8,
+      "commercialRank": 8,
+      "isPrimaryRecommended": false,
+      "isRecommended": true,
+      "recommendationLabel": "重点商业推荐 #08",
+      "accentColor": "#1D4ED8",
+      "operatingStatus": "vendor_reported",
+      "operatingStatusLabel": "资料收录",
+      "operatingSince": "2024",
+      "tagline": "强调AI工具访问场景 · IEPL与VLESS",
+      "entrySummary": "25元/月（150GB/月），完整套餐表待补充",
+      "hasCompletePlanTable": false,
+      "planCount": 0,
+      "routes": [
+        "IEPL专线"
+      ],
+      "protocols": [
+        "VLESS",
+        "Shadowsocks（2026-08-11实测截图）"
+      ],
+      "clientMode": "dual",
+      "clientModeLabel": "自研客户端 + 第三方订阅导入",
+      "supportsClash": "vendor_reported",
+      "supportsShadowrocket": "vendor_reported",
+      "deviceLimit": "未提供说明",
+      "multiplier": "未提供说明",
+      "bandwidthClaim": "未明确标称",
+      "payments": [],
+      "coupons": [
+        {
+          "code": "sss1111",
+          "kind": "discount_coupon",
+          "kindLabel": "优惠码",
+          "note": "具体折扣与适用范围待核实"
+        }
+      ],
+      "affiliateUrl": "https://guangs.speedworldaff.cc/#/register?code=xgXzEfZB",
+      "alternateUrls": [],
+      "evidenceIds": [
+        "ev-sujie-20260811"
+      ],
+      "evidenceCount": 1,
+      "hasHistoricalTextPerf": false,
+      "userFeedback": null,
+      "verifiedDate": "2026-12-09",
+      "sourceIds": [
+        "src-brand-list-v2",
+        "src-speedtest-v2"
+      ]
+    },
+    {
+      "id": "invisible",
+      "slug": "invisible",
+      "name": "隐形人",
+      "archiveOrder": 9,
+      "commercialRank": 9,
+      "isPrimaryRecommended": false,
+      "isRecommended": true,
+      "recommendationLabel": "重点商业推荐 #09",
+      "accentColor": "#374151",
+      "operatingStatus": "vendor_reported",
+      "operatingStatusLabel": "资料收录",
+      "operatingSince": "2024",
+      "tagline": "企业级IPLC宣传 · 专属客户端不提供订阅链接",
+      "entrySummary": "星耀风暴年付 109元/年（约9.08元/月，80GB/月）；白银纪元 24元/月（144GB/月）",
+      "hasCompletePlanTable": true,
+      "planCount": 9,
+      "routes": [
+        "企业级IPLC专线（品牌资料，非独立验证）"
+      ],
+      "protocols": [],
+      "clientMode": "proprietary",
+      "clientModeLabel": "仅专属客户端登录即用，明确不提供第三方订阅链接",
+      "supportsClash": "unsupported",
+      "supportsShadowrocket": "unsupported",
+      "deviceLimit": "资料记载支持多设备同时在线",
+      "multiplier": "未提供说明",
+      "bandwidthClaim": "未明确标称",
+      "payments": [],
+      "coupons": [
+        {
+          "code": "yxr888",
+          "kind": "discount_coupon",
+          "kindLabel": "候选优惠码",
+          "note": "旧摘要与详细表存在差异待核实"
+        },
+        {
+          "code": "moon80",
+          "kind": "discount_coupon",
+          "kindLabel": "候选优惠码",
+          "note": "资料称8折，适用范围未标注"
+        }
+      ],
+      "affiliateUrl": "https://yinxingren1.invisibleaff.com/#/?code=kcyEeoJT",
+      "alternateUrls": [],
+      "evidenceIds": [],
+      "evidenceCount": 0,
+      "hasHistoricalTextPerf": false,
+      "userFeedback": null,
+      "verifiedDate": "2026-12-09",
+      "sourceIds": [
+        "src-brand-list-v2"
+      ]
+    },
+    {
+      "id": "u1s1",
+      "slug": "u1s1",
+      "name": "U1S1",
+      "archiveOrder": 10,
+      "commercialRank": 10,
+      "isPrimaryRecommended": false,
+      "isRecommended": true,
+      "recommendationLabel": "重点商业推荐 #10",
+      "accentColor": "#B45309",
+      "operatingStatus": "vendor_reported",
+      "operatingStatusLabel": "资料收录",
+      "operatingSince": "2025",
+      "tagline": "IPLC专线定位 · 高配月付最高1500GB",
+      "entrySummary": "就是好用包 96元/年（折合8元/月，60GB/月）；普通人真够了包 20元/月（120GB/月）",
+      "hasCompletePlanTable": true,
+      "planCount": 5,
+      "routes": [
+        "IPLC专线"
+      ],
+      "protocols": [
+        "Shadowsocks（2026-08-11实测截图）"
+      ],
+      "clientMode": "unknown",
+      "clientModeLabel": "客户端与第三方订阅政策待核实",
+      "supportsClash": "unknown",
+      "supportsShadowrocket": "unknown",
+      "deviceLimit": "资料记载不限设备同时连接",
+      "multiplier": "未提供说明",
+      "bandwidthClaim": "2000Mbps 标称带宽（非实测）",
+      "payments": [],
+      "coupons": [
+        {
+          "code": "akaka",
+          "kind": "discount_coupon",
+          "kindLabel": "优惠码",
+          "note": "具体折扣待核实；旧文1000GB一次性包未入详细表暂不列为在售"
+        }
+      ],
+      "affiliateUrl": "https://guangs.vipaff.cc/#/?code=xhX5X22f",
+      "alternateUrls": [],
+      "evidenceIds": [
+        "ev-u1s1-20260811"
+      ],
+      "evidenceCount": 1,
+      "hasHistoricalTextPerf": true,
+      "userFeedback": null,
+      "verifiedDate": "2026-12-09",
+      "sourceIds": [
+        "src-brand-list-v2",
+        "src-speedtest-v2"
+      ]
+    },
+    {
+      "id": "weitu",
+      "slug": "weitu",
+      "name": "唯兔云",
+      "archiveOrder": 11,
+      "commercialRank": 11,
+      "isPrimaryRecommended": false,
+      "isRecommended": true,
+      "recommendationLabel": "重点商业推荐 #11",
+      "accentColor": "#BE185D",
+      "operatingStatus": "vendor_reported",
+      "operatingStatusLabel": "资料收录",
+      "operatingSince": "2023",
+      "tagline": "IPLC与Trojan协议 · 含节假日限时及一次性多档",
+      "entrySummary": "年付限量款 79.90元/年（45GB/月）；普通版 19.90元/月（150GB/月）；节假日限时 14.9元/月（100GB/月）",
+      "hasCompletePlanTable": true,
+      "planCount": 10,
+      "routes": [
+        "IPLC专线"
+      ],
+      "protocols": [
+        "Trojan",
+        "Shadowsocks（2026-08-11实测截图）"
+      ],
+      "clientMode": "unknown",
+      "clientModeLabel": "客户端政策待核实",
+      "supportsClash": "unknown",
+      "supportsShadowrocket": "unknown",
+      "deviceLimit": "资料记载不限速及不限设备连接",
+      "multiplier": "资料记载 1 倍流量",
+      "bandwidthClaim": "未明确标称",
+      "payments": [],
+      "coupons": [
+        {
+          "code": "weitu666",
+          "kind": "discount_coupon",
+          "kindLabel": "优惠码",
+          "note": "限量款与节假日档不可默认长期在售"
+        }
+      ],
+      "affiliateUrl": "https://guangs.v2yunvipaff.com/#/?code=xIutqOBA",
+      "alternateUrls": [],
+      "evidenceIds": [
+        "ev-weitu-20260811"
+      ],
+      "evidenceCount": 1,
+      "hasHistoricalTextPerf": true,
+      "userFeedback": null,
+      "verifiedDate": "2026-12-09",
+      "sourceIds": [
+        "src-brand-list-v2",
+        "src-speedtest-v2"
+      ]
+    },
+    {
+      "id": "guangnianti",
+      "slug": "guangnianti",
+      "name": "光年梯",
+      "archiveOrder": 12,
+      "commercialRank": 12,
+      "isPrimaryRecommended": false,
+      "isRecommended": true,
+      "recommendationLabel": "重点商业推荐 #12",
+      "accentColor": "#047857",
+      "operatingStatus": "vendor_reported",
+      "operatingStatusLabel": "资料收录",
+      "operatingSince": "2025",
+      "tagline": "18元月付110GB · IEPL与VLESS双端兼容",
+      "entrySummary": "18元/月（110GB/月），完整套餐表待补充",
+      "hasCompletePlanTable": false,
+      "planCount": 0,
+      "routes": [
+        "IEPL专线"
+      ],
+      "protocols": [
+        "VLESS",
+        "Shadowsocks（2026-08-11实测截图）"
+      ],
+      "clientMode": "dual",
+      "clientModeLabel": "自研客户端 + 第三方订阅导入",
+      "supportsClash": "vendor_reported",
+      "supportsShadowrocket": "vendor_reported",
+      "deviceLimit": "未提供说明",
+      "multiplier": "未提供说明",
+      "bandwidthClaim": "未明确标称",
+      "payments": [],
+      "coupons": [
+        {
+          "code": "gnt6666",
+          "kind": "discount_coupon",
+          "kindLabel": "优惠码",
+          "note": "具体折扣与适用范围待核实"
+        }
+      ],
+      "affiliateUrl": "https://guangs.gntaff.com/#/?code=X1FoxjGE",
+      "alternateUrls": [],
+      "evidenceIds": [
+        "ev-guangnianti-20260811"
+      ],
+      "evidenceCount": 1,
+      "hasHistoricalTextPerf": false,
+      "userFeedback": null,
+      "verifiedDate": "2026-12-09",
+      "sourceIds": [
+        "src-brand-list-v2",
+        "src-speedtest-v2"
+      ]
+    },
+    {
+      "id": "kuaili",
+      "slug": "kuaili",
+      "name": "快狸",
+      "archiveOrder": 13,
+      "commercialRank": 13,
+      "isPrimaryRecommended": false,
+      "isRecommended": true,
+      "recommendationLabel": "重点商业推荐 #13",
+      "accentColor": "#C2410C",
+      "operatingStatus": "vendor_reported",
+      "operatingStatusLabel": "资料收录",
+      "operatingSince": "待核实",
+      "tagline": "内网穿透专线与VLESS · 一次性订阅可导Clash",
+      "entrySummary": "月付15元/50GB起；年付120元/30GB（重置周期原文未注明）",
+      "hasCompletePlanTable": true,
+      "planCount": 6,
+      "routes": [
+        "内网穿透专线",
+        "三网优化"
+      ],
+      "protocols": [
+        "VLESS"
+      ],
+      "clientMode": "dual",
+      "clientModeLabel": "自研客户端（Clash / Shadowrocket 资料标注仅限一次性订阅）",
+      "supportsClash": "conditional",
+      "supportsShadowrocket": "conditional",
+      "deviceLimit": "未提供明确数字",
+      "multiplier": "未提供说明",
+      "bandwidthClaim": "未明确标称",
+      "payments": [],
+      "coupons": [
+        {
+          "code": "kl888",
+          "kind": "discount_coupon",
+          "kindLabel": "优惠码",
+          "note": "资料标注 8 折"
+        },
+        {
+          "code": "kuaili101",
+          "kind": "discount_coupon",
+          "kindLabel": "三年付优惠码",
+          "note": "资料标注三年付 6 折"
+        }
+      ],
+      "affiliateUrl": "https://work.kuailicloud.cc/#/?code=AiqyM8oG",
+      "alternateUrls": [
+        "https://work.kuailicloud.cc/#/?code=AiqyM8oG"
+      ],
+      "evidenceIds": [
+        "ev-kuaili-20260811"
+      ],
+      "evidenceCount": 1,
+      "hasHistoricalTextPerf": false,
+      "userFeedback": null,
+      "verifiedDate": "2026-12-09",
+      "sourceIds": [
+        "src-brand-list-v2",
+        "src-speedtest-v2"
+      ]
+    },
+    {
+      "id": "ermaoyun",
+      "slug": "ermaoyun",
+      "name": "二猫云",
+      "archiveOrder": 14,
+      "commercialRank": 14,
+      "isPrimaryRecommended": false,
+      "isRecommended": true,
+      "recommendationLabel": "重点商业推荐 #14",
+      "accentColor": "#6D28D9",
+      "operatingStatus": "vendor_reported",
+      "operatingStatusLabel": "资料收录",
+      "operatingSince": "2023",
+      "tagline": "全线IEPL专线与独家客户端 · 不限设备数量",
+      "entrySummary": "二猫年付小包 89元/年（折合7.42元/月，60GB/月）；白猫套餐 20元/月（130GB/月）",
+      "hasCompletePlanTable": true,
+      "planCount": 6,
+      "routes": [
+        "IEPL专线"
+      ],
+      "protocols": [
+        "VLESS",
+        "Shadowsocks（2026-08-11实测截图）"
+      ],
+      "clientMode": "proprietary",
+      "clientModeLabel": "独家定制客户端（第三方订阅政策未明确）",
+      "supportsClash": "unknown",
+      "supportsShadowrocket": "unknown",
+      "deviceLimit": "资料记载账号不限设备连接数",
+      "multiplier": "未提供说明",
+      "bandwidthClaim": "未明确标称",
+      "payments": [],
+      "coupons": [
+        {
+          "code": "ermao5555",
+          "kind": "discount_coupon",
+          "kindLabel": "优惠码",
+          "note": "具体折扣与适用范围待核实"
+        }
+      ],
+      "affiliateUrl": "https://guangs.2maoyunaff.cc/#/?code=7mjvgGbW",
+      "alternateUrls": [],
+      "evidenceIds": [
+        "ev-ermaoyun-20260811"
+      ],
+      "evidenceCount": 1,
+      "hasHistoricalTextPerf": true,
+      "userFeedback": null,
+      "verifiedDate": "2026-12-09",
+      "sourceIds": [
+        "src-brand-list-v2",
+        "src-speedtest-v2"
+      ]
+    },
+    {
+      "id": "roxi",
+      "slug": "roxi",
+      "name": "Roxi",
+      "archiveOrder": 15,
+      "commercialRank": 15,
+      "isPrimaryRecommended": false,
+      "isRecommended": true,
+      "recommendationLabel": "重点商业推荐 #15",
+      "accentColor": "#9A3412",
+      "operatingStatus": "vendor_reported",
+      "operatingStatusLabel": "资料收录",
+      "operatingSince": "2026",
+      "tagline": "VIP/SVIP分级专线与免费限速档 · 支持多链稳定币支付",
+      "entrySummary": "VIP月付优惠 18.75元（原价25元，300GB）；SVIP月付优惠 37.50元（原价50元，800GB）；另设免费限速5Mbps档",
+      "hasCompletePlanTable": true,
+      "planCount": 7,
+      "routes": [
+        "IEPL高速专线（VIP/SVIP页面资料）",
+        "独享原生住宅家宽ISP（仅SVIP页面资料）"
+      ],
+      "protocols": [],
+      "clientMode": "unknown",
+      "clientModeLabel": "Windows/macOS/Android/iOS 客户端及 Clash 订阅支持情况待核实",
+      "supportsClash": "unknown",
+      "supportsShadowrocket": "unknown",
+      "deviceLimit": "VIP 3台 / SVIP 5台（均含路由器）/ 免费套餐 1台",
+      "multiplier": "未提供说明",
+      "bandwidthClaim": "VIP 标称 500M / SVIP 标称 1000M / 免费套餐限速 5Mbps",
+      "payments": [
+        "支付宝（3-10秒自动开通资料）",
+        "微信支付（3-10秒自动开通资料）",
+        "USDT",
+        "USDC"
+      ],
+      "coupons": [
+        {
+          "code": "leon",
+          "kind": "invite_code",
+          "kindLabel": "注册邀请码",
+          "note": "邀请码 leon 仅作注册归因与官方活动邀请福利，不等同于折扣优惠码；具体福利以官方当前规则为准。"
+        }
+      ],
+      "affiliateUrl": "https://www.roxi123.us/leon",
+      "alternateUrls": [],
+      "evidenceIds": [],
+      "evidenceCount": 0,
+      "hasHistoricalTextPerf": false,
+      "userFeedback": {
+        "status": "user_supplied",
+        "statusLabel": "用户反馈（非编辑实测）",
+        "content": "用户反馈称长期使用 Roxi 自带免费节点，晚高峰可连，注册填写邀请码 leon 双方有活动福利。该内容属于个人使用体验记录，不代表本站在所有网络环境下均可复现，亦不构成长期稳定性承诺。"
+      },
+      "verifiedDate": "2026-12-09",
+      "sourceIds": [
+        "src-brand-list-v2"
+      ]
+    },
+    {
+      "id": "xiaoming",
+      "slug": "xiaoming",
+      "name": "小明Cloud",
+      "archiveOrder": 16,
+      "commercialRank": null,
+      "isPrimaryRecommended": false,
+      "isRecommended": false,
+      "recommendationLabel": "收录品牌档案",
+      "accentColor": "#2563EB",
+      "operatingStatus": "vendor_reported",
+      "operatingStatusLabel": "资料收录",
+      "operatingSince": "2024",
+      "tagline": "低价大流量月付5元起 · 365天全年总量包",
+      "entrySummary": "月付 5元/600GB 起；365天全年总量包 20元/600GB、40元/2000GB（非每月重置）",
+      "hasCompletePlanTable": true,
+      "planCount": 5,
+      "routes": [
+        "内网穿透专线（原文用语）",
+        "Gomami三网精品（香港/新加坡补充资料）"
+      ],
+      "protocols": [
+        "VLESS"
+      ],
+      "clientMode": "third_party",
+      "clientModeLabel": "支持第三方订阅导入（Clash / Shadowrocket）",
+      "supportsClash": "vendor_reported",
+      "supportsShadowrocket": "vendor_reported",
+      "deviceLimit": "未提供说明",
+      "multiplier": "未提供说明",
+      "bandwidthClaim": "未明确标称",
+      "payments": [],
+      "coupons": [
+        {
+          "code": "xm688",
+          "kind": "discount_coupon",
+          "kindLabel": "优惠码",
+          "note": "具体折扣待核实"
+        }
+      ],
+      "affiliateUrl": "https://gs.xiaomingtg.com",
+      "alternateUrls": [],
+      "evidenceIds": [],
+      "evidenceCount": 0,
+      "hasHistoricalTextPerf": true,
+      "userFeedback": null,
+      "verifiedDate": "2026-12-09",
+      "sourceIds": [
+        "src-brand-list-v2"
+      ]
+    },
+    {
+      "id": "worryfree",
+      "slug": "worryfree",
+      "name": "无忧链接",
+      "archiveOrder": 17,
+      "commercialRank": null,
+      "isPrimaryRecommended": false,
+      "isRecommended": false,
+      "recommendationLabel": "收录品牌档案",
+      "accentColor": "#059669",
+      "operatingStatus": "vendor_reported",
+      "operatingStatusLabel": "资料收录",
+      "operatingSince": "2025",
+      "tagline": "轻度及跨境小包 · 专属端免配订阅与7月实测解锁记录",
+      "entrySummary": "MINI链接 79元/年（约6.58元/月，40GB/月）；舒心链接 19元/月（100GB/月）",
+      "hasCompletePlanTable": true,
+      "planCount": 7,
+      "routes": [
+        "专线及无倍率宣传（资料记载）"
+      ],
+      "protocols": [
+        "VLESS（2026-07-18实测截图）"
+      ],
+      "clientMode": "proprietary",
+      "clientModeLabel": "专属客户端登录即用（旧汇总曾提及第三方订阅，保留两份记录待核实）",
+      "supportsClash": "unknown",
+      "supportsShadowrocket": "unknown",
+      "deviceLimit": "资料记载不限设备数量",
+      "multiplier": "资料记载无倍率",
+      "bandwidthClaim": "资料记载不限速",
+      "payments": [],
+      "coupons": [
+        {
+          "code": "wuyou666",
+          "kind": "discount_coupon",
+          "kindLabel": "优惠码",
+          "note": "具体折扣与适用范围待核实"
+        }
+      ],
+      "affiliateUrl": "https://wep01.worryfreeaff.com/#/?code=4ZoSbLdL",
+      "alternateUrls": [],
+      "evidenceIds": [
+        "ev-worryfree-speed-20260718",
+        "ev-worryfree-unlock-20260718"
+      ],
+      "evidenceCount": 2,
+      "hasHistoricalTextPerf": true,
+      "userFeedback": null,
+      "verifiedDate": "2026-12-09",
+      "sourceIds": [
+        "src-brand-list-v2",
+        "src-speedtest-v2"
+      ]
+    },
+    {
+      "id": "firefly",
+      "slug": "firefly",
+      "name": "Firefly",
+      "archiveOrder": 18,
+      "commercialRank": null,
+      "isPrimaryRecommended": false,
+      "isRecommended": false,
+      "recommendationLabel": "收录品牌档案",
+      "accentColor": "#D97706",
+      "operatingStatus": "vendor_reported",
+      "operatingStatusLabel": "资料收录",
+      "operatingSince": "待核实",
+      "tagline": "IPLC专线与原生IP定位 · 含8月历史多周期对照记录",
+      "entrySummary": "年付版 96元/年（折合8元/月，60GB/月）；Firefly Lite 25元/月（150GB/月）",
+      "hasCompletePlanTable": true,
+      "planCount": 26,
+      "routes": [
+        "IPLC专线",
+        "原生IP资料"
+      ],
+      "protocols": [
+        "VLESS"
+      ],
+      "clientMode": "proprietary",
+      "clientModeLabel": "专属客户端登录即用，不提供订阅链接",
+      "supportsClash": "unsupported",
+      "supportsShadowrocket": "unsupported",
+      "deviceLimit": "资料记载不限客户端及设备数量",
+      "multiplier": "未提供说明",
+      "bandwidthClaim": "未明确标称",
+      "payments": [
+        "支付宝（历史资料）",
+        "USDT（历史资料）"
+      ],
+      "coupons": [
+        {
+          "code": "firefly",
+          "kind": "discount_coupon",
+          "kindLabel": "优惠码",
+          "note": "资料标注 8 折（年付版不适用）"
+        }
+      ],
+      "affiliateUrl": "https://vip02.fireflyaff.com/#/?code=2n7VURre",
+      "alternateUrls": [
+        "https://vip02.fireflyaff.com/#/?code=jTp9wSgZ"
+      ],
+      "evidenceIds": [],
+      "evidenceCount": 0,
+      "hasHistoricalTextPerf": true,
+      "userFeedback": null,
+      "verifiedDate": "2026-12-09",
+      "sourceIds": [
+        "src-brand-list-v2"
+      ]
+    },
+    {
+      "id": "yuzhouyun",
+      "slug": "yuzhouyun",
+      "name": "宇宙云",
+      "archiveOrder": 19,
+      "commercialRank": null,
+      "isPrimaryRecommended": false,
+      "isRecommended": false,
+      "recommendationLabel": "历史收录档案",
+      "accentColor": "#4338CA",
+      "operatingStatus": "historical",
+      "operatingStatusLabel": "历史档案（待核验）",
+      "operatingSince": "历史档案",
+      "tagline": "历史品牌档案 · 96元/年起与VLESS（多字段待核实）",
+      "entrySummary": "历史起价 96元/年（月流量、完整套餐及现行客户端政策待核实）",
+      "hasCompletePlanTable": false,
+      "planCount": 0,
+      "routes": [
+        "三网优化",
+        "智能负载均衡（历史品牌资料）"
+      ],
+      "protocols": [
+        "VLESS"
+      ],
+      "clientMode": "unknown",
+      "clientModeLabel": "客户端与使用方式未提供",
+      "supportsClash": "unknown",
+      "supportsShadowrocket": "unknown",
+      "deviceLimit": "待核实",
+      "multiplier": "待核实",
+      "bandwidthClaim": "资料标注 60+ 节点（历史）",
+      "payments": [],
+      "coupons": [
+        {
+          "code": "YUZHOU553",
+          "kind": "discount_coupon",
+          "kindLabel": "历史优惠码",
+          "note": "历史资料称新用户8折，当前有效性未验证"
+        }
+      ],
+      "affiliateUrl": "https://wzjc.yuzoucloud.cc/#/?code=yrThwMP1",
+      "alternateUrls": [],
+      "evidenceIds": [
+        "ev-yuzhouyun-20260811"
+      ],
+      "evidenceCount": 1,
+      "hasHistoricalTextPerf": false,
+      "userFeedback": null,
+      "verifiedDate": "2026-12-09",
+      "sourceIds": [
+        "src-brand-list-v2",
+        "src-speedtest-v2"
+      ]
+    },
+    {
+      "id": "lingmaonet",
+      "slug": "lingmaonet",
+      "name": "灵猫网络",
+      "archiveOrder": 20,
+      "commercialRank": null,
+      "isPrimaryRecommended": false,
+      "isRecommended": false,
+      "recommendationLabel": "收录品牌档案",
+      "accentColor": "#7E22CE",
+      "operatingStatus": "vendor_reported",
+      "operatingStatusLabel": "资料收录",
+      "operatingSince": "2025",
+      "tagline": "专属客户端与1倍流量 · 年付小包85元至大流量年付",
+      "entrySummary": "年付小包 85元/年（约7.08元/月，45GB/月）；月付Small 25元/月（150GB/月）",
+      "hasCompletePlanTable": true,
+      "planCount": 6,
+      "routes": [
+        "专线宣传（具体类型待核实）"
+      ],
+      "protocols": [
+        "Shadowsocks（2026-08-11实测截图）"
+      ],
+      "clientMode": "proprietary",
+      "clientModeLabel": "专属客户端登录即用，不提供订阅链接",
+      "supportsClash": "unsupported",
+      "supportsShadowrocket": "unsupported",
+      "deviceLimit": "资料记载不限设备使用",
+      "multiplier": "资料记载 1 倍流量",
+      "bandwidthClaim": "资料记载不限速",
+      "payments": [],
+      "coupons": [
+        {
+          "code": "lmao888",
+          "kind": "discount_coupon",
+          "kindLabel": "候选优惠码",
+          "note": "历史摘要存在差异"
+        },
+        {
+          "code": "lingmao",
+          "kind": "discount_coupon",
+          "kindLabel": "候选优惠码",
+          "note": "资料称8折，年付小包不适用"
+        }
+      ],
+      "affiliateUrl": "https://vip01.civetnet.com/#/?code=Xn87CtPJ",
+      "alternateUrls": [],
+      "evidenceIds": [
+        "ev-lingmaonet-20260811"
+      ],
+      "evidenceCount": 1,
+      "hasHistoricalTextPerf": true,
+      "userFeedback": null,
+      "verifiedDate": "2026-12-09",
+      "sourceIds": [
+        "src-brand-list-v2",
+        "src-speedtest-v2"
+      ]
+    },
+    {
+      "id": "yifanyun",
+      "slug": "yifanyun",
+      "name": "一翻云",
+      "archiveOrder": 21,
+      "commercialRank": null,
+      "isPrimaryRecommended": false,
+      "isRecommended": false,
+      "recommendationLabel": "收录品牌档案",
+      "accentColor": "#0284C7",
+      "operatingStatus": "vendor_reported",
+      "operatingStatusLabel": "资料收录",
+      "operatingSince": "2025",
+      "tagline": "IEPL物理专线 + Hysteria 2/VLESS-Reality/SS三协议",
+      "entrySummary": "年付小包 98元/年（60GB/月）；轻享版 20元/月（150GB/月）",
+      "hasCompletePlanTable": true,
+      "planCount": 8,
+      "routes": [
+        "IEPL物理专线",
+        "原生住宅IP资料"
+      ],
+      "protocols": [
+        "Hysteria 2",
+        "VLESS-Reality",
+        "Shadowsocks"
+      ],
+      "clientMode": "unknown",
+      "clientModeLabel": "支持多协议选择（具体订阅规则待核实）",
+      "supportsClash": "unknown",
+      "supportsShadowrocket": "unknown",
+      "deviceLimit": "资料记载不限设备数量",
+      "multiplier": "未提供说明",
+      "bandwidthClaim": "单节点 2Gbps（品牌资料）",
+      "payments": [],
+      "coupons": [
+        {
+          "code": "1FLYYUN",
+          "kind": "discount_coupon",
+          "kindLabel": "优惠码",
+          "note": "资料记载 9 折"
+        }
+      ],
+      "affiliateUrl": "https://guangs.1flyunaff.cc/#/register?code=Yr7FhB7r",
+      "alternateUrls": [],
+      "evidenceIds": [
+        "ev-yifanyun-20260811"
+      ],
+      "evidenceCount": 1,
+      "hasHistoricalTextPerf": true,
+      "userFeedback": null,
+      "verifiedDate": "2026-12-09",
+      "sourceIds": [
+        "src-brand-list-v2",
+        "src-speedtest-v2"
+      ]
+    },
+    {
+      "id": "sogoyun",
+      "slug": "sogoyun",
+      "name": "SOGO云",
+      "archiveOrder": 22,
+      "commercialRank": null,
+      "isPrimaryRecommended": false,
+      "isRecommended": false,
+      "recommendationLabel": "收录品牌档案",
+      "accentColor": "#0F766E",
+      "operatingStatus": "vendor_reported",
+      "operatingStatusLabel": "资料收录",
+      "operatingSince": "待核实",
+      "tagline": "全线IEPL+三网BGP · 专属客户端覆盖含软路由",
+      "entrySummary": "小包年付版 98元/年（约8.17元/月，60GB/月）；基础版 25元/月（150GB/月）",
+      "hasCompletePlanTable": true,
+      "planCount": 9,
+      "routes": [
+        "IEPL专线",
+        "三网BGP优化"
+      ],
+      "protocols": [
+        "VLESS",
+        "Shadowsocks（2026-08-11实测截图）"
+      ],
+      "clientMode": "proprietary",
+      "clientModeLabel": "自研客户端登录即用（明确注明不提供订阅链接）",
+      "supportsClash": "unsupported",
+      "supportsShadowrocket": "unsupported",
+      "deviceLimit": "资料记载不限设备数量",
+      "multiplier": "未提供说明",
+      "bandwidthClaim": "资料记载覆盖15个国家和地区（未列完整名单）",
+      "payments": [],
+      "coupons": [
+        {
+          "code": "SOGO10000",
+          "kind": "discount_coupon",
+          "kindLabel": "候选优惠码",
+          "note": "资料称9折，限制未标注"
+        },
+        {
+          "code": "sss777",
+          "kind": "discount_coupon",
+          "kindLabel": "候选优惠码",
+          "note": "候选备用代码"
+        }
+      ],
+      "affiliateUrl": "https://guangs.sogoyunaff.cc/#/?code=327Vs0w7",
+      "alternateUrls": [],
+      "evidenceIds": [
+        "ev-sogoyun-20260811"
+      ],
+      "evidenceCount": 1,
+      "hasHistoricalTextPerf": true,
+      "userFeedback": null,
+      "verifiedDate": "2026-12-09",
+      "sourceIds": [
+        "src-brand-list-v2",
+        "src-speedtest-v2"
+      ]
+    },
+    {
+      "id": "kexinyun",
+      "slug": "kexinyun",
+      "name": "可信云",
+      "archiveOrder": 23,
+      "commercialRank": null,
+      "isPrimaryRecommended": false,
+      "isRecommended": false,
+      "recommendationLabel": "收录品牌档案",
+      "accentColor": "#15803D",
+      "operatingStatus": "vendor_reported",
+      "operatingStatusLabel": "资料收录",
+      "operatingSince": "2024",
+      "tagline": "IEPL与VLESS · 25元/150GB与第三方客户端支持",
+      "entrySummary": "25元/月（150GB/月），完整套餐表待补充",
+      "hasCompletePlanTable": false,
+      "planCount": 0,
+      "routes": [
+        "IEPL专线"
+      ],
+      "protocols": [
+        "VLESS",
+        "Shadowsocks（测速截图）"
+      ],
+      "clientMode": "third_party",
+      "clientModeLabel": "支持第三方客户端",
+      "supportsClash": "vendor_reported",
+      "supportsShadowrocket": "vendor_reported",
+      "deviceLimit": "未提供说明",
+      "multiplier": "未提供说明",
+      "bandwidthClaim": "未明确标称",
+      "payments": [],
+      "coupons": [
+        {
+          "code": "kkk333",
+          "kind": "discount_coupon",
+          "kindLabel": "优惠码",
+          "note": "具体折扣与适用范围待核实"
+        }
+      ],
+      "affiliateUrl": "https://guangs.kosingaff.com/#/register?code=UYDtNlCY",
+      "alternateUrls": [],
+      "evidenceIds": [
+        "ev-kexinyun-20260811"
+      ],
+      "evidenceCount": 1,
+      "hasHistoricalTextPerf": false,
+      "userFeedback": null,
+      "verifiedDate": "2026-12-09",
+      "sourceIds": [
+        "src-brand-list-v2",
+        "src-speedtest-v2"
+      ]
+    },
+    {
+      "id": "shanyue",
+      "slug": "shanyue",
+      "name": "闪跃",
+      "archiveOrder": 24,
+      "commercialRank": null,
+      "isPrimaryRecommended": false,
+      "isRecommended": false,
+      "recommendationLabel": "收录品牌档案",
+      "accentColor": "#E11D48",
+      "operatingStatus": "vendor_reported",
+      "operatingStatusLabel": "资料收录",
+      "operatingSince": "待核实",
+      "tagline": "IPLC纯专线定位 · 专属客户端四档月付与年付",
+      "entrySummary": "闪跃年付版 96元/年（折合8元/月，60GB/月）；闪动 24元/月（150GB/月）",
+      "hasCompletePlanTable": true,
+      "planCount": 5,
+      "routes": [
+        "IPLC纯专线（品牌资料）",
+        "原生IP资料"
+      ],
+      "protocols": [],
+      "clientMode": "proprietary",
+      "clientModeLabel": "专属客户端登录即用，不提供订阅链接",
+      "supportsClash": "unsupported",
+      "supportsShadowrocket": "unsupported",
+      "deviceLimit": "未提供说明",
+      "multiplier": "未提供说明",
+      "bandwidthClaim": "未明确标称",
+      "payments": [],
+      "coupons": [
+        {
+          "code": "shanyue",
+          "kind": "discount_coupon",
+          "kindLabel": "优惠码",
+          "note": "资料标注8折（仅限闪动/飞跃/瞬移/跃迁，年付版不适用）"
+        }
+      ],
+      "affiliateUrl": "https://vip02.flashleapaff.com/#/?code=3lgzm9mm",
+      "alternateUrls": [],
+      "evidenceIds": [],
+      "evidenceCount": 0,
+      "hasHistoricalTextPerf": true,
+      "userFeedback": null,
+      "verifiedDate": "2026-12-09",
+      "sourceIds": [
+        "src-brand-list-v2"
+      ]
+    },
+    {
+      "id": "quanqiuyun",
+      "slug": "quanqiuyun",
+      "name": "全球云",
+      "archiveOrder": 25,
+      "commercialRank": null,
+      "isPrimaryRecommended": false,
+      "isRecommended": false,
+      "recommendationLabel": "收录品牌档案",
+      "accentColor": "#1E40AF",
+      "operatingStatus": "vendor_reported",
+      "operatingStatusLabel": "资料收录",
+      "operatingSince": "待核实",
+      "tagline": "Trojan/Shadowsocks双协议 · BGP与IPLC/IEPL中转",
+      "entrySummary": "轻量版 99元/年（约8.25元/月，59GB/月）；BGP入门方案 20元/月（120GB/月）",
+      "hasCompletePlanTable": true,
+      "planCount": 9,
+      "routes": [
+        "IPLC/IEPL专线中转",
+        "BGP智能优化"
+      ],
+      "protocols": [
+        "Trojan",
+        "Shadowsocks"
+      ],
+      "clientMode": "proprietary",
+      "clientModeLabel": "专属客户端登录即用，不提供订阅链接",
+      "supportsClash": "unsupported",
+      "supportsShadowrocket": "unsupported",
+      "deviceLimit": "未提供说明",
+      "multiplier": "未提供说明",
+      "bandwidthClaim": "2Gbps+ 带宽资源与 60+ 节点（品牌资料）",
+      "payments": [],
+      "coupons": [
+        {
+          "code": "qq88",
+          "kind": "discount_coupon",
+          "kindLabel": "候选优惠码",
+          "note": "资料称8折，限制未标注"
+        },
+        {
+          "code": "qqy7777",
+          "kind": "discount_coupon",
+          "kindLabel": "候选优惠码",
+          "note": "候选备用代码"
+        }
+      ],
+      "affiliateUrl": "https://guangs.gcvipaff.com/#/?code=Ov2nvU9C",
+      "alternateUrls": [],
+      "evidenceIds": [
+        "ev-quanqiuyun-20260811"
+      ],
+      "evidenceCount": 1,
+      "hasHistoricalTextPerf": true,
+      "userFeedback": null,
+      "verifiedDate": "2026-12-09",
+      "sourceIds": [
+        "src-brand-list-v2",
+        "src-speedtest-v2"
+      ]
+    },
+    {
+      "id": "shandianshu",
+      "slug": "shandianshu",
+      "name": "闪电鼠",
+      "archiveOrder": 26,
+      "commercialRank": null,
+      "isPrimaryRecommended": false,
+      "isRecommended": false,
+      "recommendationLabel": "收录品牌档案",
+      "accentColor": "#B45309",
+      "operatingStatus": "vendor_reported",
+      "operatingStatusLabel": "资料收录",
+      "operatingSince": "2024",
+      "tagline": "低预算年付约5.6元/月档 · IEPL与VLESS",
+      "entrySummary": "年付折合约 5.6元/月（60GB/月），完整套餐表待补充",
+      "hasCompletePlanTable": false,
+      "planCount": 0,
+      "routes": [
+        "IEPL专线"
+      ],
+      "protocols": [
+        "VLESS"
+      ],
+      "clientMode": "dual",
+      "clientModeLabel": "自研客户端 + 第三方订阅导入",
+      "supportsClash": "vendor_reported",
+      "supportsShadowrocket": "vendor_reported",
+      "deviceLimit": "未提供说明",
+      "multiplier": "未提供说明",
+      "bandwidthClaim": "未明确标称",
+      "payments": [],
+      "coupons": [
+        {
+          "code": "sd88",
+          "kind": "discount_coupon",
+          "kindLabel": "优惠码",
+          "note": "资料记载季付及以上7折"
+        }
+      ],
+      "affiliateUrl": "https://qwerty.shandianshuaff.com/#/?code=rUE75iYh",
+      "alternateUrls": [],
+      "evidenceIds": [],
+      "evidenceCount": 0,
+      "hasHistoricalTextPerf": false,
+      "userFeedback": null,
+      "verifiedDate": "2026-12-09",
+      "sourceIds": [
+        "src-brand-list-v2"
+      ]
+    },
+    {
+      "id": "yunjiexian",
+      "slug": "yunjiexian",
+      "name": "云界线",
+      "archiveOrder": 27,
+      "commercialRank": null,
+      "isPrimaryRecommended": false,
+      "isRecommended": false,
+      "recommendationLabel": "收录品牌档案",
+      "accentColor": "#334155",
+      "operatingStatus": "vendor_reported",
+      "operatingStatusLabel": "资料收录",
+      "operatingSince": "2024",
+      "tagline": "低预算年付约5.6元/月档 · IEPL与VLESS双推广记录",
+      "entrySummary": "年付折合约 5.6元/月（60GB/月），完整套餐表待补充",
+      "hasCompletePlanTable": false,
+      "planCount": 0,
+      "routes": [
+        "IEPL专线"
+      ],
+      "protocols": [
+        "VLESS"
+      ],
+      "clientMode": "dual",
+      "clientModeLabel": "自研客户端 + 第三方订阅导入",
+      "supportsClash": "vendor_reported",
+      "supportsShadowrocket": "vendor_reported",
+      "deviceLimit": "未提供说明",
+      "multiplier": "未提供说明",
+      "bandwidthClaim": "未明确标称",
+      "payments": [],
+      "coupons": [
+        {
+          "code": "yjx888",
+          "kind": "discount_coupon",
+          "kindLabel": "优惠码",
+          "note": "资料记载季付及以上7折；另有备用推广代码 HBaZ91c6 归档"
+        }
+      ],
+      "affiliateUrl": "https://qwerty.yunjiexianaff.com/?code=aycnwNUi",
+      "alternateUrls": [
+        "https://qwerty.yunjiexianaff.com/?code=HBaZ91c6"
+      ],
+      "evidenceIds": [],
+      "evidenceCount": 0,
+      "hasHistoricalTextPerf": false,
+      "userFeedback": null,
+      "verifiedDate": "2026-12-09",
+      "sourceIds": [
+        "src-brand-list-v2"
+      ]
+    },
+    {
+      "id": "liulianyun",
+      "slug": "liulianyun",
+      "name": "榴莲云",
+      "archiveOrder": 28,
+      "commercialRank": null,
+      "isPrimaryRecommended": false,
+      "isRecommended": false,
+      "recommendationLabel": "收录品牌档案",
+      "accentColor": "#65A30D",
+      "operatingStatus": "vendor_reported",
+      "operatingStatusLabel": "资料收录",
+      "operatingSince": "2024",
+      "tagline": "低预算年付约5.6元/月档 · 协议未统一披露",
+      "entrySummary": "年付折合约 5.6元/月（60GB/月），协议类型待补充",
+      "hasCompletePlanTable": false,
+      "planCount": 0,
+      "routes": [
+        "IEPL专线"
+      ],
+      "protocols": [],
+      "clientMode": "dual",
+      "clientModeLabel": "自研客户端 + 第三方订阅导入",
+      "supportsClash": "vendor_reported",
+      "supportsShadowrocket": "vendor_reported",
+      "deviceLimit": "未提供说明",
+      "multiplier": "未提供说明",
+      "bandwidthClaim": "未明确标称",
+      "payments": [],
+      "coupons": [
+        {
+          "code": "ll88",
+          "kind": "discount_coupon",
+          "kindLabel": "优惠码",
+          "note": "资料记载季付及以上7折"
+        }
+      ],
+      "affiliateUrl": "https://qwerty.liulianyunaff.com#/?code=hS5pvbfE",
+      "alternateUrls": [],
+      "evidenceIds": [],
+      "evidenceCount": 0,
+      "hasHistoricalTextPerf": false,
+      "userFeedback": null,
+      "verifiedDate": "2026-12-09",
+      "sourceIds": [
+        "src-brand-list-v2"
+      ]
+    },
+    {
+      "id": "shenxing",
+      "slug": "shenxing",
+      "name": "神行加速",
+      "archiveOrder": 29,
+      "commercialRank": null,
+      "isPrimaryRecommended": false,
+      "isRecommended": false,
+      "recommendationLabel": "收录品牌档案",
+      "accentColor": "#0891B2",
+      "operatingStatus": "vendor_reported",
+      "operatingStatusLabel": "资料收录",
+      "operatingSince": "2024",
+      "tagline": "14元/月折算中端年付档 · 120GB/月双倍入门流量",
+      "entrySummary": "年付折合约 14元/月（120GB/月），完整套餐表待补充",
+      "hasCompletePlanTable": false,
+      "planCount": 0,
+      "routes": [
+        "IEPL专线"
+      ],
+      "protocols": [
+        "VLESS"
+      ],
+      "clientMode": "dual",
+      "clientModeLabel": "自研客户端 + 第三方订阅导入",
+      "supportsClash": "vendor_reported",
+      "supportsShadowrocket": "vendor_reported",
+      "deviceLimit": "未提供说明",
+      "multiplier": "未提供说明",
+      "bandwidthClaim": "未明确标称",
+      "payments": [],
+      "coupons": [
+        {
+          "code": "xs0077",
+          "kind": "discount_coupon",
+          "kindLabel": "优惠码",
+          "note": "资料记载新用户7折"
+        }
+      ],
+      "affiliateUrl": "https://qwerty.shenxingaff.com/#/?code=gawDQqVE",
+      "alternateUrls": [],
+      "evidenceIds": [],
+      "evidenceCount": 0,
+      "hasHistoricalTextPerf": false,
+      "userFeedback": null,
+      "verifiedDate": "2026-12-09",
+      "sourceIds": [
+        "src-brand-list-v2"
+      ]
+    },
+    {
+      "id": "huanqiuti",
+      "slug": "huanqiuti",
+      "name": "环球梯",
+      "archiveOrder": 30,
+      "commercialRank": null,
+      "isPrimaryRecommended": false,
+      "isRecommended": false,
+      "recommendationLabel": "收录品牌档案",
+      "accentColor": "#1E3A8A",
+      "operatingStatus": "vendor_reported",
+      "operatingStatusLabel": "资料收录",
+      "operatingSince": "2024",
+      "tagline": "低预算年付约5.6元/月档 · 保留原始无Hash推广结构",
+      "entrySummary": "年付折合约 5.6元/月（60GB/月），完整套餐表待补充",
+      "hasCompletePlanTable": false,
+      "planCount": 0,
+      "routes": [
+        "IEPL专线"
+      ],
+      "protocols": [
+        "VLESS"
+      ],
+      "clientMode": "dual",
+      "clientModeLabel": "自研客户端 + 第三方订阅导入",
+      "supportsClash": "vendor_reported",
+      "supportsShadowrocket": "vendor_reported",
+      "deviceLimit": "未提供说明",
+      "multiplier": "未提供说明",
+      "bandwidthClaim": "未明确标称",
+      "payments": [],
+      "coupons": [
+        {
+          "code": "HQ66",
+          "kind": "discount_coupon",
+          "kindLabel": "优惠码",
+          "note": "资料记载季付及以上7折"
+        }
+      ],
+      "affiliateUrl": "https://qwerty.huanqiutiaff.com/?code=9I4KRNPH",
+      "alternateUrls": [],
+      "evidenceIds": [],
+      "evidenceCount": 0,
+      "hasHistoricalTextPerf": false,
+      "userFeedback": null,
+      "verifiedDate": "2026-12-09",
+      "sourceIds": [
+        "src-brand-list-v2"
+      ]
+    },
+    {
+      "id": "tiziyun",
+      "slug": "tiziyun",
+      "name": "梯子云",
+      "archiveOrder": 31,
+      "commercialRank": null,
+      "isPrimaryRecommended": false,
+      "isRecommended": false,
+      "recommendationLabel": "收录品牌档案",
+      "accentColor": "#0E7490",
+      "operatingStatus": "vendor_reported",
+      "operatingStatusLabel": "资料收录",
+      "operatingSince": "2025",
+      "tagline": "约7.4元/月折算档 · 自研全平台与通用订阅双支持",
+      "entrySummary": "年付折合约 7.4元/月（60GB/月），完整套餐表待补充",
+      "hasCompletePlanTable": false,
+      "planCount": 0,
+      "routes": [
+        "IEPL专线"
+      ],
+      "protocols": [
+        "VLESS"
+      ],
+      "clientMode": "dual",
+      "clientModeLabel": "全平台自研客户端 + 通用订阅双支持",
+      "supportsClash": "vendor_reported",
+      "supportsShadowrocket": "vendor_reported",
+      "deviceLimit": "未提供说明",
+      "multiplier": "未提供说明",
+      "bandwidthClaim": "60+节点、2Gbps+独立带宽与500Mbps高峰冗余（品牌资料）",
+      "payments": [],
+      "coupons": [
+        {
+          "code": "tiziyun",
+          "kind": "discount_coupon",
+          "kindLabel": "优惠码",
+          "note": "具体折扣与适用范围待核实"
+        }
+      ],
+      "affiliateUrl": "https://tiziyun3.ladderaff.com/#/?code=7EmnpHs0",
+      "alternateUrls": [],
+      "evidenceIds": [],
+      "evidenceCount": 0,
+      "hasHistoricalTextPerf": false,
+      "userFeedback": null,
+      "verifiedDate": "2026-12-09",
+      "sourceIds": [
+        "src-brand-list-v2"
+      ]
+    },
+    {
+      "id": "lingdongyun",
+      "slug": "lingdongyun",
+      "name": "灵动云",
+      "archiveOrder": 32,
+      "commercialRank": null,
+      "isPrimaryRecommended": false,
+      "isRecommended": false,
+      "recommendationLabel": "历史收录档案",
+      "accentColor": "#5B21B6",
+      "operatingStatus": "historical",
+      "operatingStatusLabel": "历史档案（待核验）",
+      "operatingSince": "2025（历史档案）",
+      "tagline": "2026-08-09历史档案 · 多周期大流量与7月第三方测试摘要",
+      "entrySummary": "历史记录：穿云年付 99元/年（70GB/月）；拂风月付 20元/月（100GB/月）— 历史档不默认在售",
+      "hasCompletePlanTable": true,
+      "planCount": 29,
+      "routes": [
+        "IEPL专线（历史档案）"
+      ],
+      "protocols": [
+        "VLESS"
+      ],
+      "clientMode": "unknown",
+      "clientModeLabel": "历史资料未明确第三方订阅政策",
+      "supportsClash": "unknown",
+      "supportsShadowrocket": "unknown",
+      "deviceLimit": "历史资料标注不限速不限设备",
+      "multiplier": "未提供说明",
+      "bandwidthClaim": "未明确标称",
+      "payments": [
+        "支付宝（历史资料）",
+        "USDT（历史资料）"
+      ],
+      "coupons": [],
+      "affiliateUrl": "https://varnexa.lingdongaff.com/#/?code=wZvEhEoI",
+      "alternateUrls": [],
+      "evidenceIds": [],
+      "evidenceCount": 0,
+      "hasHistoricalTextPerf": false,
+      "userFeedback": null,
+      "verifiedDate": "2026-12-09",
+      "sourceIds": [
+        "src-brand-list-v2"
+      ]
+    },
+    {
+      "id": "langwang",
+      "slug": "langwang",
+      "name": "浪网",
+      "archiveOrder": 33,
+      "commercialRank": null,
+      "isPrimaryRecommended": false,
+      "isRecommended": false,
+      "recommendationLabel": "历史收录档案",
+      "accentColor": "#0369A1",
+      "operatingStatus": "historical",
+      "operatingStatusLabel": "历史档案（待核验）",
+      "operatingSince": "历史档案",
+      "tagline": "2026-08-09历史档案 · IEPL多价格层级（入门流量缺字段）",
+      "entrySummary": "历史记录：年付标准 119元/年（80GB/月）；入门月付 30元（流量带遮挡未提供）— 历史档不默认在售",
+      "hasCompletePlanTable": true,
+      "planCount": 29,
+      "routes": [
+        "IEPL专线（历史档案）"
+      ],
+      "protocols": [],
+      "clientMode": "unknown",
+      "clientModeLabel": "历史档案未提供客户端及订阅政策",
+      "supportsClash": "unknown",
+      "supportsShadowrocket": "unknown",
+      "deviceLimit": "待核实",
+      "multiplier": "待核实",
+      "bandwidthClaim": "待核实",
+      "payments": [],
+      "coupons": [],
+      "affiliateUrl": "https://varnexa.wavenetaff.com/#/?code=xwAM4tTd",
+      "alternateUrls": [],
+      "evidenceIds": [],
+      "evidenceCount": 0,
+      "hasHistoricalTextPerf": false,
+      "userFeedback": null,
+      "verifiedDate": "2026-12-09",
+      "sourceIds": [
+        "src-brand-list-v2"
+      ]
+    },
+    {
+      "id": "bianyuan",
+      "slug": "bianyuan",
+      "name": "边缘节点",
+      "archiveOrder": 34,
+      "commercialRank": null,
+      "isPrimaryRecommended": false,
+      "isRecommended": false,
+      "recommendationLabel": "历史收录档案",
+      "accentColor": "#475569",
+      "operatingStatus": "historical",
+      "operatingStatusLabel": "历史档案（待核验）",
+      "operatingSince": "历史档案",
+      "tagline": "2026-08-09历史档案 · 高速直连/IPLC多线路自动分配",
+      "entrySummary": "历史记录：限时月付 15元/72GB；限时年付 108元/45GB每月 — 历史档不默认在售",
+      "hasCompletePlanTable": true,
+      "planCount": 18,
+      "routes": [
+        "高速直连 / IPLC多线路自动分配（历史档案）"
+      ],
+      "protocols": [],
+      "clientMode": "unknown",
+      "clientModeLabel": "历史档案未提供客户端细节",
+      "supportsClash": "unknown",
+      "supportsShadowrocket": "unknown",
+      "deviceLimit": "待核实",
+      "multiplier": "待核实",
+      "bandwidthClaim": "待核实",
+      "payments": [
+        "支付宝（历史资料）",
+        "微信支付（历史资料）",
+        "USDT（历史资料）"
+      ],
+      "coupons": [
+        {
+          "code": "TH888",
+          "kind": "discount_coupon",
+          "kindLabel": "历史优惠码",
+          "note": "历史档案标注8折，当前有效性未知"
+        }
+      ],
+      "affiliateUrl": "https://work.edgenovaaff.cc/#/register?code=cl3iB5YG",
+      "alternateUrls": [],
+      "evidenceIds": [],
+      "evidenceCount": 0,
+      "hasHistoricalTextPerf": false,
+      "userFeedback": null,
+      "verifiedDate": "2026-12-09",
+      "sourceIds": [
+        "src-brand-list-v2"
+      ]
+    }
+  ]
+}

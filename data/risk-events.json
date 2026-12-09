@@ -1,0 +1,35 @@
+{
+  "version": "1.0",
+  "items": [
+    {
+      "id": "risk-nekobox-gp",
+      "brandId": "client-nekobox",
+      "eventType": "客户端安全警示",
+      "eventDate": "2026-12-09",
+      "observedDate": "2026-12-09",
+      "summary": "NekoBox 官方项目声明维护资源有限，并警告切勿安装 Google Play 商店中由第三方控制的同名应用。",
+      "status": "verified",
+      "statusLabel": "官方警示"
+    },
+    {
+      "id": "risk-historical-4",
+      "brandId": "lingdongyun / langwang / bianyuan / yuzhouyun",
+      "eventType": "历史档案提示",
+      "eventDate": "2026-08-09",
+      "observedDate": "2026-12-09",
+      "summary": "灵动云、浪网、边缘节点与宇宙云属于历史品牌档案记录，其旧推广入口与价格不能默认当前仍然有效或正常运营。",
+      "status": "historical",
+      "statusLabel": "历史记录"
+    },
+    {
+      "id": "risk-kexinyun-date",
+      "brandId": "kexinyun",
+      "eventType": "证据日期待复核",
+      "eventDate": "2026-08-11",
+      "observedDate": "2026-12-09",
+      "summary": "可信云测速截图底部未完整露出年月日，仅可见 15:32:35，按压缩包同批暂记 2026-08-11，待人工复核原始记录。",
+      "status": "review-required",
+      "statusLabel": "待复核"
+    }
+  ]
+}

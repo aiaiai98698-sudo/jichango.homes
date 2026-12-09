@@ -1,0 +1,30 @@
+{
+  "version": "1.0",
+  "items": [
+    {
+      "id": "vless",
+      "name": "VLESS",
+      "summary": "Xray-core 主推的无状态轻量传输协议，常配合 TLS / Vision / Reality 使用，开销低且灵活性高。"
+    },
+    {
+      "id": "trojan",
+      "name": "Trojan",
+      "summary": "将代理流量伪装在标准 HTTPS TLS 握手之下的协议，主流内核与客户端广泛原生兼容。"
+    },
+    {
+      "id": "shadowsocks",
+      "name": "Shadowsocks",
+      "summary": "经典轻量加密代理协议（含 AEAD / 2022），几乎全部第三方客户端与测速后端均支持。"
+    },
+    {
+      "id": "hysteria2",
+      "name": "Hysteria 2",
+      "summary": "基于 QUIC (UDP) 协议的现代高速代理协议，适合长距离、高丢包弱网环境；若本地运营商限制 UDP 性能会受影响。"
+    },
+    {
+      "id": "anytls",
+      "name": "AnyTLS",
+      "summary": "针对 TLS 握手与连接复用的新型协议；在光速云 2026-08-19 70 节点测试图中可见 10 个电信专用 AnyTLS 节点。"
+    }
+  ]
+}

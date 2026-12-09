@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "items": [
+    {
+      "id": "fact-gsy-plans",
+      "subject": "光速云",
+      "statement": "共收录 7 档套餐，首页固定展示 4 档（极速版 25元/月 168GB、量子版 68元/月 568GB、轻量版 99元/年 69GB/月、147元/次 247GB 一次性总流量）。",
+      "status": "verified",
+      "statusLabel": "已核实档案",
+      "sourceId": "src-brand-list-v2",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "fact-roxi-url",
+      "subject": "Roxi",
+      "statement": "唯一指定注册入口为 [roxi123.us/leon](https://www.roxi123.us/leon)（邀请码 `leon`）；免费套餐限速 5Mbps、1 台设备及每日限额。",
+      "status": "verified",
+      "statusLabel": "已核实档案",
+      "sourceId": "src-brand-list-v2",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "fact-evidence-24",
+      "subject": "实测截图库",
+      "statement": "站内共归档 24 张真实测速与流媒体/AI 解锁截图（含 16 张 2026-08-11 批次、3 张 7 月补充截图、5 张 2026-08-19 光速云三网与 VLESS 截图），并忠实保留所有 0B 与异常低速节点样本。",
+      "status": "measured",
+      "statusLabel": "实测截图",
+      "sourceId": "src-speedtest-v2",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "fact-commercial-rule",
+      "subject": "商业推荐规范",
+      "statement": "15 家商业推荐顺序为合作展示排序，不等于客观速度、延迟或稳定性排名。",
+      "status": "editorial",
+      "statusLabel": "编辑原则",
+      "sourceId": "src-brand-list-v2",
+      "date": "2026-12-09"
+    }
+  ]
+}

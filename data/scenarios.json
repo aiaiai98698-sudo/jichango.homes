@@ -1,0 +1,107 @@
+{
+  "version": "1.0",
+  "items": [
+    {
+      "id": "daily",
+      "slug": "daily",
+      "name": "日常网络访问",
+      "networkNeeds": "低掉线率、日常网页/邮件、适中流量(60GB-150GB/月)",
+      "recommendedRegions": [
+        "hong-kong",
+        "japan",
+        "singapore"
+      ],
+      "recommendedRoutes": [
+        "iepl",
+        "bgp"
+      ],
+      "note": "优先考虑单月 60GB–150GB、支持常用客户端或易用专属端的稳健档位。"
+    },
+    {
+      "id": "ai-office",
+      "slug": "ai-office",
+      "name": "AI 办公（ChatGPT / Claude / Gemini）",
+      "networkNeeds": "低IP风控分、合规归属国出口、低TLS延迟",
+      "recommendedRegions": [
+        "singapore",
+        "japan",
+        "united-states",
+        "malaysia"
+      ],
+      "recommendedRoutes": [
+        "iepl",
+        "three-network"
+      ],
+      "note": "重点核实目标区域是否触发送中或仅限APP，不可因有香港节点就假定可用Gemini。"
+    },
+    {
+      "id": "video",
+      "slug": "video",
+      "name": "流媒体与 4K 视频（Netflix / YouTube / Disney+）",
+      "networkNeeds": "高并发吞吐、原生或低风控落地、充足月流量",
+      "recommendedRegions": [
+        "hong-kong",
+        "singapore",
+        "japan",
+        "taiwan",
+        "united-states"
+      ],
+      "recommendedRoutes": [
+        "iepl",
+        "iplc"
+      ],
+      "note": "4K 视频每小时约耗 7–15GB，须结合流量倍率评估真实额度。"
+    },
+    {
+      "id": "multi-device",
+      "slug": "multi-device",
+      "name": "多设备与家庭网络",
+      "networkNeeds": "3–5台以上或不限设备数、支持OpenWrt/桌面双端",
+      "recommendedRegions": [
+        "hong-kong",
+        "japan",
+        "singapore"
+      ],
+      "recommendedRoutes": [
+        "iepl",
+        "bgp"
+      ],
+      "note": "务必核对是否允许 Clash/OpenClash 订阅或仅限账号登录端。"
+    },
+    {
+      "id": "remote-work",
+      "slug": "remote-work",
+      "name": "远程办公与协同",
+      "networkNeeds": "低抖动、低丢包、稳定上行及主备双订阅容灾",
+      "recommendedRegions": [
+        "hong-kong",
+        "singapore",
+        "japan",
+        "germany",
+        "united-states"
+      ],
+      "recommendedRoutes": [
+        "iepl",
+        "iplc",
+        "bgp"
+      ],
+      "note": "生产级远程办公建议额外配置低价年付或一次性包作为备用线路。"
+    },
+    {
+      "id": "beginner",
+      "slug": "beginner",
+      "name": "新手零门槛入门",
+      "networkNeeds": "简化安装步骤、清晰教程、低试错预算",
+      "recommendedRegions": [
+        "hong-kong",
+        "japan",
+        "singapore"
+      ],
+      "recommendedRoutes": [
+        "iepl",
+        "bgp"
+      ],
+      "note": "可优先选择提供自研客户端或详尽图文引导的品牌，并先用月付或小额年付验证本地网络适配。"
+    }
+  ]
+}

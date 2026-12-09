@@ -1,0 +1,553 @@
+{
+  "version": "1.0",
+  "totalCount": 24,
+  "items": [
+    {
+      "id": "clash-verge-rev",
+      "slug": "clash-verge-rev",
+      "name": "Clash Verge Rev",
+      "aliases": [
+        "Clash Verge"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "core": "Mihomo",
+      "protocols": [
+        "VLESS",
+        "Trojan",
+        "Shadowsocks",
+        "Hysteria 2"
+      ],
+      "channel": "GitHub 开源项目",
+      "price": "免费开源",
+      "maintenanceStatus": "活跃维护",
+      "warning": null,
+      "summary": "支持 Mihomo 内核、订阅管理、规则分流与 TUN 模式，兼顾新手图形界面与进阶覆写脚本。"
+    },
+    {
+      "id": "v2rayn",
+      "slug": "v2rayn",
+      "name": "v2rayN",
+      "aliases": [],
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "core": "Xray / sing-box",
+      "protocols": [
+        "VLESS",
+        "Trojan",
+        "Shadowsocks",
+        "Hysteria 2"
+      ],
+      "channel": "GitHub 开源项目",
+      "price": "免费开源",
+      "maintenanceStatus": "活跃维护",
+      "warning": null,
+      "summary": "支持 Xray 与 sing-box 多核心切换，适合多协议节点管理与精细调试。"
+    },
+    {
+      "id": "flclash",
+      "slug": "flclash",
+      "name": "FlClash",
+      "aliases": [],
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "linux"
+      ],
+      "core": "Mihomo",
+      "protocols": [
+        "VLESS",
+        "Trojan",
+        "Shadowsocks",
+        "Hysteria 2"
+      ],
+      "channel": "GitHub 开源项目",
+      "price": "免费开源",
+      "maintenanceStatus": "活跃维护",
+      "warning": null,
+      "summary": "基于 Flutter 与 Mihomo 的跨平台规则分流客户端，界面简洁，桌面与安卓体验一致。"
+    },
+    {
+      "id": "clash-nyanpasu",
+      "slug": "clash-nyanpasu",
+      "name": "Clash Nyanpasu",
+      "aliases": [
+        "Nyanpasu"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "core": "Mihomo / 多内核",
+      "protocols": [
+        "VLESS",
+        "Trojan",
+        "Shadowsocks",
+        "Hysteria 2"
+      ],
+      "channel": "GitHub 开源项目",
+      "price": "免费开源",
+      "maintenanceStatus": "正常维护",
+      "warning": null,
+      "summary": "支持多内核管理、配置增强与现代化桌面交互。"
+    },
+    {
+      "id": "clash-meta-android",
+      "slug": "clash-meta-android",
+      "name": "Clash Meta for Android",
+      "aliases": [
+        "CMFA"
+      ],
+      "platforms": [
+        "android"
+      ],
+      "core": "Mihomo",
+      "protocols": [
+        "VLESS",
+        "Trojan",
+        "Shadowsocks",
+        "Hysteria 2"
+      ],
+      "channel": "GitHub 开源项目",
+      "price": "免费开源",
+      "maintenanceStatus": "活跃维护",
+      "warning": null,
+      "summary": "安卓平台经典的 Mihomo 系规则代理客户端，原生兼容 Clash YAML 订阅。"
+    },
+    {
+      "id": "mihomo-party",
+      "slug": "mihomo-party",
+      "name": "Mihomo Party",
+      "aliases": [],
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "core": "Mihomo",
+      "protocols": [
+        "VLESS",
+        "Trojan",
+        "Shadowsocks",
+        "Hysteria 2"
+      ],
+      "channel": "GitHub 开源项目",
+      "price": "免费开源",
+      "maintenanceStatus": "维护状态需单独关注",
+      "warning": "应关注官方仓库当前维护动态，不宜未经核实列为无条件首选。",
+      "summary": "主打简化配置的 Mihomo 桌面端，适合历史教程与配置迁移参考。"
+    },
+    {
+      "id": "clash-mi",
+      "slug": "clash-mi",
+      "name": "Clash Mi",
+      "aliases": [],
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios",
+        "linux"
+      ],
+      "core": "Mihomo",
+      "protocols": [
+        "VLESS",
+        "Trojan",
+        "Shadowsocks",
+        "Hysteria 2"
+      ],
+      "channel": "GitHub / App Store",
+      "price": "开源/商店规则以地区为准",
+      "maintenanceStatus": "正常维护",
+      "warning": null,
+      "summary": "跨五大主流端支持 Clash YAML 配置的轻量化 Mihomo 客户端。"
+    },
+    {
+      "id": "v2rayng",
+      "slug": "v2rayng",
+      "name": "v2rayNG",
+      "aliases": [],
+      "platforms": [
+        "android"
+      ],
+      "core": "Xray",
+      "protocols": [
+        "VLESS",
+        "Trojan",
+        "Shadowsocks",
+        "Hysteria 2"
+      ],
+      "channel": "GitHub 开源项目",
+      "price": "免费开源",
+      "maintenanceStatus": "活跃维护",
+      "warning": null,
+      "summary": "安卓平台最经典的 Xray 系协议客户端，支持单节点链接、二维码及多格式订阅导入。"
+    },
+    {
+      "id": "shadowrocket",
+      "slug": "shadowrocket",
+      "name": "Shadowrocket",
+      "aliases": [
+        "小火箭"
+      ],
+      "platforms": [
+        "ios"
+      ],
+      "core": "专有轻量核心",
+      "protocols": [
+        "VLESS",
+        "Trojan",
+        "Shadowsocks",
+        "Hysteria 2"
+      ],
+      "channel": "App Store",
+      "price": "付费应用（约 $2.99 美区）",
+      "maintenanceStatus": "持续更新",
+      "warning": "实际售价与上架地区以用户所属 App Store 为准，切勿从非官方渠道下载盗版安装包。",
+      "summary": "iOS 普及度最高的规则代理客户端，支持订阅管理、本地流量与请求日志查看。"
+    },
+    {
+      "id": "stash",
+      "slug": "stash",
+      "name": "Stash",
+      "aliases": [],
+      "platforms": [
+        "ios",
+        "macos"
+      ],
+      "core": "兼容 Clash 规则",
+      "protocols": [
+        "VLESS",
+        "Trojan",
+        "Shadowsocks",
+        "Hysteria 2"
+      ],
+      "channel": "App Store",
+      "price": "付费应用",
+      "maintenanceStatus": "持续更新",
+      "warning": "具体售价以 App Store 地区为准。",
+      "summary": "面向苹果生态提供 Clash 风格规则配置、策略组与配置覆写能力。"
+    },
+    {
+      "id": "quantumult-x",
+      "slug": "quantumult-x",
+      "name": "Quantumult X",
+      "aliases": [
+        "圈X"
+      ],
+      "platforms": [
+        "ios"
+      ],
+      "core": "专有规则核心",
+      "protocols": [
+        "VLESS",
+        "Trojan",
+        "Shadowsocks"
+      ],
+      "channel": "App Store",
+      "price": "付费应用",
+      "maintenanceStatus": "持续更新",
+      "warning": "具体售价以 App Store 地区为准。",
+      "summary": "擅长高阶规则分流、HTTP 请求重写、脚本注入与自定义 DNS。"
+    },
+    {
+      "id": "surge",
+      "slug": "surge",
+      "name": "Surge 5 / Surge Mac",
+      "aliases": [
+        "Surge"
+      ],
+      "platforms": [
+        "ios",
+        "macos"
+      ],
+      "core": "专有高阶核心",
+      "protocols": [
+        "Trojan",
+        "Shadowsocks",
+        "Hysteria 2"
+      ],
+      "channel": "App Store / 官网",
+      "price": "含应用内购买 / 授权制",
+      "maintenanceStatus": "持续更新",
+      "warning": "专业级授权费用较高，适合有抓包、流量分析与网络调试需求的高阶用户。",
+      "summary": "苹果平台高级网络代理与抓包调试工具。"
+    },
+    {
+      "id": "sing-box",
+      "slug": "sing-box",
+      "name": "sing-box (SFA/SFI/SFM)",
+      "aliases": [
+        "SFA",
+        "SFI",
+        "SFM"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios",
+        "linux"
+      ],
+      "core": "sing-box",
+      "protocols": [
+        "VLESS",
+        "Trojan",
+        "Shadowsocks",
+        "Hysteria 2",
+        "AnyTLS"
+      ],
+      "channel": "官方文档与 GitHub",
+      "price": "免费开源",
+      "maintenanceStatus": "活跃维护",
+      "warning": null,
+      "summary": "官方原生 sing-box 客户端系列，适合原生 JSON 配置用户。"
+    },
+    {
+      "id": "hiddify",
+      "slug": "hiddify",
+      "name": "Hiddify",
+      "aliases": [],
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios",
+        "linux"
+      ],
+      "core": "sing-box",
+      "protocols": [
+        "VLESS",
+        "Trojan",
+        "Shadowsocks",
+        "Hysteria 2"
+      ],
+      "channel": "GitHub 开源项目",
+      "price": "免费开源",
+      "maintenanceStatus": "活跃维护",
+      "warning": null,
+      "summary": "多协议、多订阅格式且带自动节点选择，适合跨平台新手快速上手。"
+    },
+    {
+      "id": "karing",
+      "slug": "karing",
+      "name": "Karing",
+      "aliases": [],
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios",
+        "linux"
+      ],
+      "core": "sing-box",
+      "protocols": [
+        "VLESS",
+        "Trojan",
+        "Shadowsocks",
+        "Hysteria 2"
+      ],
+      "channel": "GitHub / App Store",
+      "price": "免费",
+      "maintenanceStatus": "活跃维护",
+      "warning": null,
+      "summary": "基于 sing-box 的全平台客户端，兼容多种订阅格式与新手向配置。"
+    },
+    {
+      "id": "nekobox",
+      "slug": "nekobox",
+      "name": "NekoBox for Android",
+      "aliases": [
+        "NekoBox"
+      ],
+      "platforms": [
+        "android"
+      ],
+      "core": "sing-box",
+      "protocols": [
+        "VLESS",
+        "Trojan",
+        "Shadowsocks",
+        "Hysteria 2"
+      ],
+      "channel": "GitHub 官方发布页",
+      "price": "免费开源",
+      "maintenanceStatus": "维护资源有限",
+      "warning": "官方明确警告维护资源有限，且切勿使用 Google Play 商店中已被第三方控制的同名版本。",
+      "summary": "面向具备一定基础用户的 sing-box 安卓客户端，下载时须严格核对官方 GitHub 发布源。"
+    },
+    {
+      "id": "streisand",
+      "slug": "streisand",
+      "name": "Streisand",
+      "aliases": [],
+      "platforms": [
+        "ios"
+      ],
+      "core": "Xray / sing-box",
+      "protocols": [
+        "VLESS",
+        "Trojan",
+        "Shadowsocks",
+        "Hysteria 2"
+      ],
+      "channel": "App Store",
+      "price": "免费/商店规则为准",
+      "maintenanceStatus": "正常维护",
+      "warning": null,
+      "summary": "iOS 免费系多协议代理工具，支持 VLESS、VMess、Trojan 与 Hysteria 2。"
+    },
+    {
+      "id": "potatso",
+      "slug": "potatso",
+      "name": "Potatso",
+      "aliases": [],
+      "platforms": [
+        "ios"
+      ],
+      "core": "轻量核心",
+      "protocols": [
+        "Shadowsocks"
+      ],
+      "channel": "App Store",
+      "price": "基础免费/含增值项",
+      "maintenanceStatus": "正常维护",
+      "warning": null,
+      "summary": "iOS 老牌轻量化代理工具，侧重 Shadowsocks 等基础协议。"
+    },
+    {
+      "id": "oneclick",
+      "slug": "oneclick",
+      "name": "OneClick",
+      "aliases": [],
+      "platforms": [
+        "ios"
+      ],
+      "core": "轻量核心",
+      "protocols": [
+        "Trojan",
+        "Shadowsocks"
+      ],
+      "channel": "App Store",
+      "price": "商店规则为准",
+      "maintenanceStatus": "正常维护",
+      "warning": null,
+      "summary": "支持基础 VMess、Shadowsocks、Trojan 与通用订阅导入。"
+    },
+    {
+      "id": "v2raya",
+      "slug": "v2raya",
+      "name": "v2rayA",
+      "aliases": [],
+      "platforms": [
+        "linux",
+        "openwrt"
+      ],
+      "core": "Xray / v2ray-core",
+      "protocols": [
+        "VLESS",
+        "Trojan",
+        "Shadowsocks"
+      ],
+      "channel": "GitHub 开源项目",
+      "price": "免费开源",
+      "maintenanceStatus": "正常维护",
+      "warning": null,
+      "summary": "提供 Web 控制界面的透明代理客户端，适合无桌面环境的 Linux 服务器与路由设备。"
+    },
+    {
+      "id": "openclash",
+      "slug": "openclash",
+      "name": "OpenClash",
+      "aliases": [],
+      "platforms": [
+        "openwrt"
+      ],
+      "core": "Mihomo",
+      "protocols": [
+        "VLESS",
+        "Trojan",
+        "Shadowsocks",
+        "Hysteria 2"
+      ],
+      "channel": "GitHub 开源项目",
+      "price": "免费开源",
+      "maintenanceStatus": "活跃维护",
+      "warning": "安装前须确认 OpenWrt 固件架构及防火墙（iptables/nftables）依赖。",
+      "summary": "OpenWrt 生态应用最广的 Mihomo 透明代理插件，适合家庭多设备统一网关分流。"
+    },
+    {
+      "id": "passwall2",
+      "slug": "passwall2",
+      "name": "PassWall2",
+      "aliases": [
+        "PassWall"
+      ],
+      "platforms": [
+        "openwrt"
+      ],
+      "core": "Xray / sing-box",
+      "protocols": [
+        "VLESS",
+        "Trojan",
+        "Shadowsocks",
+        "Hysteria 2"
+      ],
+      "channel": "GitHub 开源项目",
+      "price": "免费开源",
+      "maintenanceStatus": "活跃维护",
+      "warning": "需匹配 OpenWrt 架构包管理器。",
+      "summary": "基于 Xray/sing-box 的轻量路由器代理插件，注重分流规则与多核心调度。"
+    },
+    {
+      "id": "nikki",
+      "slug": "nikki",
+      "name": "Nikki",
+      "aliases": [],
+      "platforms": [
+        "openwrt"
+      ],
+      "core": "Mihomo",
+      "protocols": [
+        "VLESS",
+        "Trojan",
+        "Shadowsocks",
+        "Hysteria 2"
+      ],
+      "channel": "GitHub 开源项目",
+      "price": "免费开源",
+      "maintenanceStatus": "活跃维护",
+      "warning": "官方明确要求 OpenWrt 24.10 及以上版本系统，旧版固件不兼容。",
+      "summary": "面向新版 OpenWrt 24.10+ 的现代 Mihomo 透明代理与策略管理插件。"
+    },
+    {
+      "id": "homeproxy",
+      "slug": "homeproxy",
+      "name": "HomeProxy",
+      "aliases": [],
+      "platforms": [
+        "openwrt"
+      ],
+      "core": "sing-box",
+      "protocols": [
+        "VLESS",
+        "Trojan",
+        "Shadowsocks",
+        "Hysteria 2"
+      ],
+      "channel": "GitHub 开源项目",
+      "price": "免费开源",
+      "maintenanceStatus": "活跃维护",
+      "warning": "依赖 sing-box 官方包与对应 OpenWrt 固件内核。",
+      "summary": "基于 sing-box 的精简 OpenWrt 路由代理管理界面。"
+    }
+  ]
+}

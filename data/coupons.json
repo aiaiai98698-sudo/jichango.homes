@@ -1,0 +1,375 @@
+{
+  "version": "1.0",
+  "items": [
+    {
+      "id": "coupon-guangsuyun-amm",
+      "brandId": "guangsuyun",
+      "brandName": "光速云",
+      "code": "AMM",
+      "kind": "discount_coupon",
+      "kindLabel": "新人优惠码",
+      "note": "具体折扣与适用套餐以官方结算页为准；轻量版及147永久套餐资料记载不打折；极速版及定制套餐资料记载半年9折/年付8折/两年75折/三年7折。",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "coupon-twilight-muguang5555",
+      "brandId": "twilight",
+      "brandName": "暮光加速",
+      "code": "muguang5555",
+      "kind": "discount_coupon",
+      "kindLabel": "优惠码",
+      "note": "具体折扣与适用范围以结账时显示为准",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "coupon-flycat-flycat888",
+      "brandId": "flycat",
+      "brandName": "飞猫云",
+      "code": "flycat888",
+      "kind": "discount_coupon",
+      "kindLabel": "优惠码",
+      "note": "具体折扣与适用范围以官方页面为准",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "coupon-breezenet-flat888",
+      "brandId": "breezenet",
+      "brandName": "微风网络",
+      "code": "flat888",
+      "kind": "discount_coupon",
+      "kindLabel": "优惠码",
+      "note": "历史摘要曾记录7元/月50GB旧套餐，现以详细表清风137元/年为准",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "coupon-dalaoyun-dly888",
+      "brandId": "dalaoyun",
+      "brandName": "大佬云",
+      "code": "dly888",
+      "kind": "discount_coupon",
+      "kindLabel": "优惠码",
+      "note": "资料记载季付及以上7折（适用条件待核实）",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "coupon-starland-nmw888",
+      "brandId": "starland",
+      "brandName": "星岛梦",
+      "code": "nmw888",
+      "kind": "discount_coupon",
+      "kindLabel": "优惠码",
+      "note": "具体折扣以官方说明为准",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "coupon-jilianyun-ji8888",
+      "brandId": "jilianyun",
+      "brandName": "极连云",
+      "code": "ji8888",
+      "kind": "discount_coupon",
+      "kindLabel": "优惠码",
+      "note": "具体折扣与适用范围待核实",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "coupon-sujie-sss1111",
+      "brandId": "sujie",
+      "brandName": "速界",
+      "code": "sss1111",
+      "kind": "discount_coupon",
+      "kindLabel": "优惠码",
+      "note": "具体折扣与适用范围待核实",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "coupon-invisible-yxr888",
+      "brandId": "invisible",
+      "brandName": "隐形人",
+      "code": "yxr888",
+      "kind": "discount_coupon",
+      "kindLabel": "候选优惠码",
+      "note": "旧摘要与详细表存在差异待核实",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "coupon-invisible-moon80",
+      "brandId": "invisible",
+      "brandName": "隐形人",
+      "code": "moon80",
+      "kind": "discount_coupon",
+      "kindLabel": "候选优惠码",
+      "note": "资料称8折，适用范围未标注",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "coupon-u1s1-akaka",
+      "brandId": "u1s1",
+      "brandName": "U1S1",
+      "code": "akaka",
+      "kind": "discount_coupon",
+      "kindLabel": "优惠码",
+      "note": "具体折扣待核实；旧文1000GB一次性包未入详细表暂不列为在售",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "coupon-weitu-weitu666",
+      "brandId": "weitu",
+      "brandName": "唯兔云",
+      "code": "weitu666",
+      "kind": "discount_coupon",
+      "kindLabel": "优惠码",
+      "note": "限量款与节假日档不可默认长期在售",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "coupon-guangnianti-gnt6666",
+      "brandId": "guangnianti",
+      "brandName": "光年梯",
+      "code": "gnt6666",
+      "kind": "discount_coupon",
+      "kindLabel": "优惠码",
+      "note": "具体折扣与适用范围待核实",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "coupon-kuaili-kl888",
+      "brandId": "kuaili",
+      "brandName": "快狸",
+      "code": "kl888",
+      "kind": "discount_coupon",
+      "kindLabel": "优惠码",
+      "note": "资料标注 8 折",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "coupon-kuaili-kuaili101",
+      "brandId": "kuaili",
+      "brandName": "快狸",
+      "code": "kuaili101",
+      "kind": "discount_coupon",
+      "kindLabel": "三年付优惠码",
+      "note": "资料标注三年付 6 折",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "coupon-ermaoyun-ermao5555",
+      "brandId": "ermaoyun",
+      "brandName": "二猫云",
+      "code": "ermao5555",
+      "kind": "discount_coupon",
+      "kindLabel": "优惠码",
+      "note": "具体折扣与适用范围待核实",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "coupon-roxi-leon",
+      "brandId": "roxi",
+      "brandName": "Roxi",
+      "code": "leon",
+      "kind": "invite_code",
+      "kindLabel": "注册邀请码",
+      "note": "邀请码 leon 仅作注册归因与官方活动邀请福利，不等同于折扣优惠码；具体福利以官方当前规则为准。",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "coupon-xiaoming-xm688",
+      "brandId": "xiaoming",
+      "brandName": "小明Cloud",
+      "code": "xm688",
+      "kind": "discount_coupon",
+      "kindLabel": "优惠码",
+      "note": "具体折扣待核实",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "coupon-worryfree-wuyou666",
+      "brandId": "worryfree",
+      "brandName": "无忧链接",
+      "code": "wuyou666",
+      "kind": "discount_coupon",
+      "kindLabel": "优惠码",
+      "note": "具体折扣与适用范围待核实",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "coupon-firefly-firefly",
+      "brandId": "firefly",
+      "brandName": "Firefly",
+      "code": "firefly",
+      "kind": "discount_coupon",
+      "kindLabel": "优惠码",
+      "note": "资料标注 8 折（年付版不适用）",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "coupon-yuzhouyun-yuzhou553",
+      "brandId": "yuzhouyun",
+      "brandName": "宇宙云",
+      "code": "YUZHOU553",
+      "kind": "discount_coupon",
+      "kindLabel": "历史优惠码",
+      "note": "历史资料称新用户8折，当前有效性未验证",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "coupon-lingmaonet-lmao888",
+      "brandId": "lingmaonet",
+      "brandName": "灵猫网络",
+      "code": "lmao888",
+      "kind": "discount_coupon",
+      "kindLabel": "候选优惠码",
+      "note": "历史摘要存在差异",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "coupon-lingmaonet-lingmao",
+      "brandId": "lingmaonet",
+      "brandName": "灵猫网络",
+      "code": "lingmao",
+      "kind": "discount_coupon",
+      "kindLabel": "候选优惠码",
+      "note": "资料称8折，年付小包不适用",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "coupon-yifanyun-1flyyun",
+      "brandId": "yifanyun",
+      "brandName": "一翻云",
+      "code": "1FLYYUN",
+      "kind": "discount_coupon",
+      "kindLabel": "优惠码",
+      "note": "资料记载 9 折",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "coupon-sogoyun-sogo10000",
+      "brandId": "sogoyun",
+      "brandName": "SOGO云",
+      "code": "SOGO10000",
+      "kind": "discount_coupon",
+      "kindLabel": "候选优惠码",
+      "note": "资料称9折，限制未标注",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "coupon-sogoyun-sss777",
+      "brandId": "sogoyun",
+      "brandName": "SOGO云",
+      "code": "sss777",
+      "kind": "discount_coupon",
+      "kindLabel": "候选优惠码",
+      "note": "候选备用代码",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "coupon-kexinyun-kkk333",
+      "brandId": "kexinyun",
+      "brandName": "可信云",
+      "code": "kkk333",
+      "kind": "discount_coupon",
+      "kindLabel": "优惠码",
+      "note": "具体折扣与适用范围待核实",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "coupon-shanyue-shanyue",
+      "brandId": "shanyue",
+      "brandName": "闪跃",
+      "code": "shanyue",
+      "kind": "discount_coupon",
+      "kindLabel": "优惠码",
+      "note": "资料标注8折（仅限闪动/飞跃/瞬移/跃迁，年付版不适用）",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "coupon-quanqiuyun-qq88",
+      "brandId": "quanqiuyun",
+      "brandName": "全球云",
+      "code": "qq88",
+      "kind": "discount_coupon",
+      "kindLabel": "候选优惠码",
+      "note": "资料称8折，限制未标注",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "coupon-quanqiuyun-qqy7777",
+      "brandId": "quanqiuyun",
+      "brandName": "全球云",
+      "code": "qqy7777",
+      "kind": "discount_coupon",
+      "kindLabel": "候选优惠码",
+      "note": "候选备用代码",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "coupon-shandianshu-sd88",
+      "brandId": "shandianshu",
+      "brandName": "闪电鼠",
+      "code": "sd88",
+      "kind": "discount_coupon",
+      "kindLabel": "优惠码",
+      "note": "资料记载季付及以上7折",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "coupon-yunjiexian-yjx888",
+      "brandId": "yunjiexian",
+      "brandName": "云界线",
+      "code": "yjx888",
+      "kind": "discount_coupon",
+      "kindLabel": "优惠码",
+      "note": "资料记载季付及以上7折；另有备用推广代码 HBaZ91c6 归档",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "coupon-liulianyun-ll88",
+      "brandId": "liulianyun",
+      "brandName": "榴莲云",
+      "code": "ll88",
+      "kind": "discount_coupon",
+      "kindLabel": "优惠码",
+      "note": "资料记载季付及以上7折",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "coupon-shenxing-xs0077",
+      "brandId": "shenxing",
+      "brandName": "神行加速",
+      "code": "xs0077",
+      "kind": "discount_coupon",
+      "kindLabel": "优惠码",
+      "note": "资料记载新用户7折",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "coupon-huanqiuti-hq66",
+      "brandId": "huanqiuti",
+      "brandName": "环球梯",
+      "code": "HQ66",
+      "kind": "discount_coupon",
+      "kindLabel": "优惠码",
+      "note": "资料记载季付及以上7折",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "coupon-tiziyun-tiziyun",
+      "brandId": "tiziyun",
+      "brandName": "梯子云",
+      "code": "tiziyun",
+      "kind": "discount_coupon",
+      "kindLabel": "优惠码",
+      "note": "具体折扣与适用范围待核实",
+      "verifiedDate": "2026-12-09"
+    },
+    {
+      "id": "coupon-bianyuan-th888",
+      "brandId": "bianyuan",
+      "brandName": "边缘节点",
+      "code": "TH888",
+      "kind": "discount_coupon",
+      "kindLabel": "历史优惠码",
+      "note": "历史档案标注8折，当前有效性未知",
+      "verifiedDate": "2026-12-09"
+    }
+  ]
+}

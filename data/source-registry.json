@@ -1,0 +1,70 @@
+{
+  "version": "1.0",
+  "auditDate": "2026-12-09",
+  "sources": [
+    {
+      "id": "src-brand-list-v2",
+      "file": "reference/raw/推广机场品牌清单.txt",
+      "type": "curated_archive",
+      "typeLabel": "整理档案",
+      "description": "34家机场品牌档案、231条含价格符号套餐记录、15家商业推荐及Roxi第34家品牌资料",
+      "recordCount": 34
+    },
+    {
+      "id": "src-gsy-main",
+      "file": "reference/raw/主推光速云品牌信息.txt",
+      "type": "vendor_dossier",
+      "typeLabel": "主推品牌档案",
+      "description": "光速云核心背景、4档重点套餐、线路、协议、优惠码AMM与推广链接",
+      "recordCount": 1
+    },
+    {
+      "id": "src-clients-db",
+      "file": "reference/raw/第三方代理客户端.txt",
+      "type": "client_reference",
+      "typeLabel": "客户端资料库",
+      "description": "Windows/Android/iOS/macOS/Linux/OpenWrt六大平台24款代理客户端与维护警示",
+      "recordCount": 24
+    },
+    {
+      "id": "src-chart-spec",
+      "file": "reference/raw/机场品牌图表样式.txt",
+      "type": "design_spec",
+      "typeLabel": "图表样式规范",
+      "description": "O-Scope深海网络观察报告视觉规范与系统状态语言规范",
+      "recordCount": 1
+    },
+    {
+      "id": "src-content-matrix",
+      "file": "reference/raw/内容矩阵.txt",
+      "type": "editorial_spec",
+      "typeLabel": "内容矩阵规范",
+      "description": "机场品牌库、内容大纲、SEO/GEO要求与内部链接矩阵规范",
+      "recordCount": 1
+    },
+    {
+      "id": "src-speedtest-v2",
+      "file": "reference/raw/speedtest-manifest.json",
+      "type": "measured_screenshots",
+      "typeLabel": "实测截图包",
+      "description": "2026-08-11 16家机场节点测速PNG原始清单及局限声明",
+      "recordCount": 16
+    },
+    {
+      "id": "src-speedtest-extra-3",
+      "file": "docs/public/evidence/",
+      "type": "measured_screenshots",
+      "typeLabel": "补充实测截图",
+      "description": "微风网络(2026-07-19)、无忧链接测速与解锁(2026-07-18)共3张补充实测截图",
+      "recordCount": 3
+    },
+    {
+      "id": "src-gsy-miaoko-5",
+      "file": "docs/public/evidence/",
+      "type": "measured_screenshots",
+      "typeLabel": "光速云三网与解锁截图",
+      "description": "2026-08-19归档光速云电信/移动/联通三网测速及VLESS/AnyTLS流媒体AI解锁5张实测截图",
+      "recordCount": 5
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "version": "1.0",
+  "totalCount": 22,
+  "items": [
+    {
+      "id": "hong-kong",
+      "slug": "hong-kong",
+      "name": "香港",
+      "nameEn": "Hong Kong",
+      "aliases": [
+        "HK",
+        "HKG",
+        "香港节点"
+      ],
+      "macroRegion": "东亚",
+      "coord": [
+        76,
+        48
+      ],
+      "summary": "华南近距离核心亚太枢纽，低基础往返延迟，常用于日常办公与流媒体。",
+      "isMacroStudy": false
+    },
+    {
+      "id": "taiwan",
+      "slug": "taiwan",
+      "name": "台湾",
+      "nameEn": "Taiwan",
+      "aliases": [
+        "TW",
+        "TPE",
+        "台湾节点"
+      ],
+      "macroRegion": "东亚",
+      "coord": [
+        79,
+        47
+      ],
+      "summary": "繁体中文内容、巴哈姆特动画疯及亚太备选落地枢纽，需留意IP归属识别差异。",
+      "isMacroStudy": false
+    },
+    {
+      "id": "japan",
+      "slug": "japan",
+      "name": "日本",
+      "nameEn": "Japan",
+      "aliases": [
+        "JP",
+        "TYO",
+        "NRT",
+        "日本节点"
+      ],
+      "macroRegion": "东亚",
+      "coord": [
+        83,
+        41
+      ],
+      "summary": "东亚大容量出口枢纽，兼具日常稳定访问、日区流媒体及多数AI服务可用性。",
+      "isMacroStudy": false
+    },
+    {
+      "id": "singapore",
+      "slug": "singapore",
+      "name": "新加坡",
+      "nameEn": "Singapore",
+      "aliases": [
+        "SG",
+        "SIN",
+        "新加坡节点"
+      ],
+      "macroRegion": "东南亚",
+      "coord": [
+        74,
+        57
+      ],
+      "summary": "东南亚核心互联中心，AI平台支持度相对较高，但部分机房IP可能触发YouTube送中。",
+      "isMacroStudy": false
+    },
+    {
+      "id": "united-states",
+      "slug": "united-states",
+      "name": "美国",
+      "nameEn": "United States",
+      "aliases": [
+        "US",
+        "LAX",
+        "SJC",
+        "美国节点"
+      ],
+      "macroRegion": "美洲",
+      "coord": [
+        22,
+        41
+      ],
+      "summary": "北美本土与AI核心服务落地区，跨太平洋基础延迟较高，适合合规AI与美区服务。",
+      "isMacroStudy": false
+    },
+    {
+      "id": "south-korea",
+      "slug": "south-korea",
+      "name": "韩国",
+      "nameEn": "South Korea",
+      "aliases": [
+        "KR",
+        "ICN",
+        "韩国节点"
+      ],
+      "macroRegion": "东亚",
+      "coord": [
+        80,
+        41
+      ],
+      "summary": "中国北方联通/电信邻近节点，常用于韩区业务与东亚补充路由。",
+      "isMacroStudy": false
+    },
+    {
+      "id": "malaysia",
+      "slug": "malaysia",
+      "name": "马来西亚",
+      "nameEn": "Malaysia",
+      "aliases": [
+        "MY",
+        "KUL",
+        "马来西亚节点"
+      ],
+      "macroRegion": "东南亚",
+      "coord": [
+        73,
+        56
+      ],
+      "summary": "东南亚备选低风控节点，在光速云2026-08-19实测中可支持部分AI与流媒体。",
+      "isMacroStudy": false
+    },
+    {
+      "id": "thailand",
+      "slug": "thailand",
+      "name": "泰国",
+      "nameEn": "Thailand",
+      "aliases": [
+        "TH",
+        "BKK"
+      ],
+      "macroRegion": "东南亚",
+      "coord": [
+        73,
+        52
+      ],
+      "summary": "中南半岛区域节点，主要服务东南亚本土访问与跨区测试需求。",
+      "isMacroStudy": false
+    },
+    {
+      "id": "vietnam",
+      "slug": "vietnam",
+      "name": "越南",
+      "nameEn": "Vietnam",
+      "aliases": [
+        "VN",
+        "SGN"
+      ],
+      "macroRegion": "东南亚",
+      "coord": [
+        75,
+        52
+      ],
+      "summary": "概念研究地区：东南亚跨境业务参考节点，现行34品牌多数未单列覆盖。",
+      "isMacroStudy": false
+    },
+    {
+      "id": "philippines",
+      "slug": "philippines",
+      "name": "菲律宾",
+      "nameEn": "Philippines",
+      "aliases": [
+        "PH",
+        "MNL"
+      ],
+      "macroRegion": "东南亚",
+      "coord": [
+        79,
+        52
+      ],
+      "summary": "概念研究地区：海缆多经香港/新加坡中转，独立直连少见。",
+      "isMacroStudy": false
+    },
+    {
+      "id": "india",
+      "slug": "india",
+      "name": "印度",
+      "nameEn": "India",
+      "aliases": [
+        "IN",
+        "BOM"
+      ],
+      "macroRegion": "南亚",
+      "coord": [
+        66,
+        49
+      ],
+      "summary": "概念研究地区：南亚低价订阅生态区参考，对国内访问延迟通常偏高。",
+      "isMacroStudy": false
+    },
+    {
+      "id": "united-kingdom",
+      "slug": "united-kingdom",
+      "name": "英国",
+      "nameEn": "United Kingdom",
+      "aliases": [
+        "UK",
+        "GB",
+        "LHR"
+      ],
+      "macroRegion": "欧洲",
+      "coord": [
+        47,
+        31
+      ],
+      "summary": "欧洲西端金融与英区流媒体(BBC/Netflix UK)常用落地。",
+      "isMacroStudy": false
+    },
+    {
+      "id": "germany",
+      "slug": "germany",
+      "name": "德国",
+      "nameEn": "Germany",
+      "aliases": [
+        "DE",
+        "FRA"
+      ],
+      "macroRegion": "欧洲",
+      "coord": [
+        51,
+        32
+      ],
+      "summary": "中欧法兰克福核心互联节点，欧陆数据与研发工具常用出口。",
+      "isMacroStudy": false
+    },
+    {
+      "id": "france",
+      "slug": "france",
+      "name": "法国",
+      "nameEn": "France",
+      "aliases": [
+        "FR",
+        "PAR"
+      ],
+      "macroRegion": "欧洲",
+      "coord": [
+        48,
+        34
+      ],
+      "summary": "西欧区域覆盖节点，部分高覆盖品牌用于欧洲服务访问。",
+      "isMacroStudy": false
+    },
+    {
+      "id": "netherlands",
+      "slug": "netherlands",
+      "name": "荷兰",
+      "nameEn": "Netherlands",
+      "aliases": [
+        "NL",
+        "AMS"
+      ],
+      "macroRegion": "欧洲",
+      "coord": [
+        49,
+        31
+      ],
+      "summary": "概念研究地区：阿姆斯特丹AMS-IX欧洲交换中心背景知识研究。",
+      "isMacroStudy": false
+    },
+    {
+      "id": "turkey",
+      "slug": "turkey",
+      "name": "土耳其",
+      "nameEn": "Turkey",
+      "aliases": [
+        "TR",
+        "IST"
+      ],
+      "macroRegion": "欧亚交界",
+      "coord": [
+        56,
+        40
+      ],
+      "summary": "跨区流媒体与局部低风控IP常见测试区域。",
+      "isMacroStudy": false
+    },
+    {
+      "id": "brazil",
+      "slug": "brazil",
+      "name": "巴西",
+      "nameEn": "Brazil",
+      "aliases": [
+        "BR",
+        "GRU"
+      ],
+      "macroRegion": "南美",
+      "coord": [
+        34,
+        65
+      ],
+      "summary": "南美洲代表性节点，跨半球绕行延迟极高，仅供特定南美业务需求。",
+      "isMacroStudy": false
+    },
+    {
+      "id": "argentina",
+      "slug": "argentina",
+      "name": "阿根廷",
+      "nameEn": "Argentina",
+      "aliases": [
+        "AR",
+        "EZE"
+      ],
+      "macroRegion": "南美",
+      "coord": [
+        32,
+        73
+      ],
+      "summary": "概念研究地区：南美特定应用区域定价参考，现行档案暂无已核实覆盖记录。",
+      "isMacroStudy": false
+    },
+    {
+      "id": "southeast-asia",
+      "slug": "southeast-asia",
+      "name": "东南亚节点研究",
+      "nameEn": "Southeast Asia Study",
+      "aliases": [
+        "SEA"
+      ],
+      "macroRegion": "区域综述",
+      "coord": [
+        74,
+        54
+      ],
+      "summary": "新加坡、马来西亚、泰国、越南与菲律宾的区域拓扑与延迟特征对比。",
+      "isMacroStudy": true
+    },
+    {
+      "id": "europe",
+      "slug": "europe",
+      "name": "欧洲节点研究",
+      "nameEn": "Europe Study",
+      "aliases": [
+        "EU"
+      ],
+      "macroRegion": "区域综述",
+      "coord": [
+        50,
+        32
+      ],
+      "summary": "英、德、法、荷及土耳其节点的亚欧路由特征与使用取舍。",
+      "isMacroStudy": true
+    },
+    {
+      "id": "americas",
+      "slug": "americas",
+      "name": "美洲节点研究",
+      "nameEn": "Americas Study",
+      "aliases": [
+        "Americas"
+      ],
+      "macroRegion": "区域综述",
+      "coord": [
+        28,
+        49
+      ],
+      "summary": "北美美西/美东与南美巴西、阿根廷的跨洋延迟边界与AI服务差异。",
+      "isMacroStudy": true
+    },
+    {
+      "id": "asia-comparison",
+      "slug": "asia-comparison",
+      "name": "亚洲核心节点比较",
+      "nameEn": "Asia Core Nodes",
+      "aliases": [
+        "APAC"
+      ],
+      "macroRegion": "区域综述",
+      "coord": [
+        78,
+        46
+      ],
+      "summary": "香港、台湾、日本、新加坡与韩国五大高频亚洲出口横向对比。",
+      "isMacroStudy": true
+    }
+  ]
+}

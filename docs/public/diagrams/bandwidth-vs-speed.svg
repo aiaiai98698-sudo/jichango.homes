@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="400" viewBox="0 0 840 400" fill="none">
+  <rect width="840" height="400" rx="16" fill="#FFFFFF" stroke="#CCD9D3" stroke-width="1.5"/>
+  <rect x="0" y="0" width="840" height="62" rx="16" fill="#152E30"/>
+  <rect x="0" y="44" width="840" height="18" fill="#152E30"/>
+  <circle cx="32" cy="31" r="8" fill="#B08A42"/>
+  <text x="52" y="37" fill="#F8F9F6" font-family="system-ui,-apple-system,PingFang SC,sans-serif" font-size="18" font-weight="700">标称端口带宽 (Gbps) 与单用户下载速度 (MB/s) 差异</text>
+  <text x="810" y="36" text-anchor="end" fill="#CCD9D3" font-family="system-ui,-apple-system,sans-serif" font-size="12">O-Route 概念示意</text>
+  
+    <rect x="52" y="110" width="220" height="190" rx="12" fill="#164C4A"/>
+    <text x="162" y="150" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700">节点标称端口 2.5Gbps</text>
+    <text x="162" y="186" text-anchor="middle" fill="#EDE6D5" font-size="22" font-weight="800">= 312.5 MB/s</text>
+    <text x="162" y="218" text-anchor="middle" fill="#E8EFEB" font-size="12">理论物理比特换算上限</text>
+    <text x="162" y="242" text-anchor="middle" fill="#E8EFEB" font-size="12">多用户共享并发池</text>
+    <line x1="272" y1="205" x2="340" y2="205" stroke="#B08A42" stroke-width="3"/>
+    <rect x="340" y="110" width="448" height="190" rx="12" fill="#F8F9F6" stroke="#B08A42" stroke-width="1.5"/>
+    <text x="368" y="148" fill="#173A38" font-size="15" font-weight="700">实际单用户吞吐衰减因素：</text>
+    <text x="368" y="180" fill="#173A38" font-size="13">• 本地宽带签约上/下行峰值及路由器处理性能</text>
+    <text x="368" y="208" fill="#173A38" font-size="13">• 单线程 vs 多线程并发连接（详见 2026-08-19 测试对比）</text>
+    <text x="368" y="236" fill="#173A38" font-size="13">• 协议加解密开销（TLS / Reality / Shadowsocks）</text>
+    <text x="368" y="264" fill="#647C75" font-size="12">结论：标称 2.5Gbps / 500M / 1000M 不等于实际测速均值</text>
+    
+  <line x1="28" y1="354" x2="812" y2="354" stroke="#E8EFEB" stroke-width="1"/>
+  <text x="28" y="378" fill="#647C75" font-family="system-ui,-apple-system,PingFang SC,sans-serif" font-size="12">注：本图为技术原理概念示意，不代表任何特定品牌真实网络拓扑或实时路径。</text>
+  <text x="812" y="378" text-anchor="end" fill="#647C75" font-family="system-ui,-apple-system,sans-serif" font-size="12" font-weight="600">[jichango.homes]</text>
+</svg>

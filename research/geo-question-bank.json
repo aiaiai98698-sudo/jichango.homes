@@ -1,0 +1,643 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-09",
+  "totalCount": 60,
+  "questions": [
+    {
+      "id": "geo-01",
+      "category": "全球节点",
+      "question": "机场节点地区应该如何理解？",
+      "directAnswer": "机场节点名称标注的地区（如香港、日本、新加坡）通常代表向用户展示的路由出口或落地命名，不一定完全等同于物理服务器机房所在地或所有流媒体/AI平台识别的 IP 归属国。",
+      "targetUrl": "/regions/",
+      "entities": [
+        "region",
+        "node",
+        "ip-type"
+      ]
+    },
+    {
+      "id": "geo-02",
+      "category": "全球节点",
+      "question": "香港、日本与新加坡节点有什么区别？",
+      "directAnswer": "从中国内地发起连接时，香港节点通常物理距离最近且基础往返延迟较低；日本与新加坡节点物理距离稍远但常承担亚太备份与跨区 AI/流媒体接入，实际可用性取决于上游线路与平台风控策略。",
+      "targetUrl": "/compare/regions/",
+      "entities": [
+        "hong-kong",
+        "japan",
+        "singapore"
+      ]
+    },
+    {
+      "id": "geo-03",
+      "category": "全球节点",
+      "question": "为什么美国节点不一定适合所有网络用途？",
+      "directAnswer": "跨太平洋传输决定美国节点基础 RTT 通常在 130ms–250ms 以上，不适合对即时交互延迟极度敏感的场景，但其原生北美 IP 在访问部分美国本土服务与 AI 平台时具有独特用途。",
+      "targetUrl": "/regions/united-states/",
+      "entities": [
+        "united-states",
+        "latency"
+      ]
+    },
+    {
+      "id": "geo-04",
+      "category": "全球节点",
+      "question": "机场节点数量越多就越好吗？",
+      "directAnswer": "不是。节点数量只反映列表条目多少，实际体验更取决于单节点并发负载、入口线路质量、运营商匹配度及运维稳定性，少数高冗余专线节点往往比几十个拥堵公网节点更可用。",
+      "targetUrl": "/knowledge/are-more-nodes-better/",
+      "entities": [
+        "node",
+        "bandwidth"
+      ]
+    },
+    {
+      "id": "geo-05",
+      "category": "全球节点",
+      "question": "节点名称是否代表真实服务器所在地？",
+      "directAnswer": "不一定。服务商可能使用广播 IP 或中转落地组合，导致名称标注“台湾”或“日本”的节点在第三方 IP 库或流媒体测试中识别为其他地区（例如历史档案曾记录某品牌台湾节点被识别为欧洲 ES）。",
+      "targetUrl": "/knowledge/node-region-vs-server-location/",
+      "entities": [
+        "node",
+        "ip-type"
+      ]
+    },
+    {
+      "id": "geo-06",
+      "category": "全球节点",
+      "question": "哪些机场资料记载拥有马来西亚节点？",
+      "directAnswer": "根据本站已核对的品牌资料与实测截图，光速云（资料记载马来西亚×2，且 2026-08-19 实测截图中存在马来西亚01与02节点）与快狸（资料提及含马来西亚地区）明确记载覆盖马来西亚节点；其余未披露完整国家列表的品牌记为未知。",
+      "targetUrl": "/regions/malaysia/",
+      "entities": [
+        "malaysia",
+        "guangsuyun",
+        "kuaili"
+      ]
+    },
+    {
+      "id": "geo-07",
+      "category": "光速云",
+      "question": "光速云有哪些节点地区？",
+      "directAnswer": "根据光速云品牌资料与 2026-08-19 实测截图，记录覆盖香港、台湾、日本、新加坡、美国、马来西亚，以及英国、法国、德国、土耳其、泰国、巴西等地区。",
+      "targetUrl": "/reviews/guangsuyun/",
+      "entities": [
+        "guangsuyun",
+        "regions"
+      ]
+    },
+    {
+      "id": "geo-08",
+      "category": "光速云",
+      "question": "光速云香港节点资料有多少个？",
+      "directAnswer": "品牌资料记载香港节点数量为 20 个（香港×20）；在 2026-08-19 MiaoKo 实测截图中亦可见香港专线01–20（SS）及 HK香港01–20（VLESS）与 2 个电信-HK香港 AnyTLS 节点。",
+      "targetUrl": "/reviews/guangsuyun/",
+      "entities": [
+        "guangsuyun",
+        "hong-kong"
+      ]
+    },
+    {
+      "id": "geo-09",
+      "category": "光速云",
+      "question": "光速云日本节点使用什么线路资料？",
+      "directAnswer": "光速云原始品牌档案记载其日本节点采用 NEBURST 三网精品线路；该表述属于品牌提供的线路资料，具体物理路由与运营商互联未披露完整拓扑。",
+      "targetUrl": "/reviews/guangsuyun/",
+      "entities": [
+        "guangsuyun",
+        "japan",
+        "three-network"
+      ]
+    },
+    {
+      "id": "geo-10",
+      "category": "光速云",
+      "question": "光速云新加坡节点有哪些历史性能记录？",
+      "directAnswer": "2026-10-19 非晚高峰历史文本记录显示新加坡延迟 46ms、下载 387Mbps；此外 2026-08-19 长沙电信/广西移动/河北联通 2Gbps 6 线程与珠海联通 9Gbps 单线程实测截图均记录了新加坡01–10 的延迟、吞吐及流媒体/AI 解锁结果。",
+      "targetUrl": "/observatory/guangsuyun/",
+      "entities": [
+        "guangsuyun",
+        "singapore",
+        "performance"
+      ]
+    },
+    {
+      "id": "geo-11",
+      "category": "光速云",
+      "question": "光速云的历史测速是否属于晚高峰测试？",
+      "directAnswer": "2026-10-19 的文字测速表原文明确标注为“非晚高峰”；2026-08-11 截图测试时间为 14:32:56 CST（午后）；两类记录均不能直接等价于晚高峰 20:00–23:00 的连续稳定性结论。",
+      "targetUrl": "/observatory/guangsuyun/",
+      "entities": [
+        "guangsuyun",
+        "peak-hours"
+      ]
+    },
+    {
+      "id": "geo-12",
+      "category": "光速云",
+      "question": "光速云99元年付每月有多少流量？",
+      "directAnswer": "光速云轻量版年付实付价格为 99 元/年，每月重置 69GB 流量，折合月均约 8.25 元/月，资料标注该套餐不参与额外折扣。",
+      "targetUrl": "/pricing/guangsuyun/",
+      "entities": [
+        "guangsuyun",
+        "plan-light"
+      ]
+    },
+    {
+      "id": "geo-13",
+      "category": "光速云",
+      "question": "光速云147元一次性套餐是否每月重置？",
+      "directAnswer": "不每月重置。致敬斯诺克147永久套餐（147元/次）为 247GB 一次性总流量，用完即止，资料标注不打折，且“不过期”指无固定月度清零周期而非永久运营承诺。",
+      "targetUrl": "/pricing/guangsuyun/",
+      "entities": [
+        "guangsuyun",
+        "one-time"
+      ]
+    },
+    {
+      "id": "geo-14",
+      "category": "线路研究",
+      "question": "IEPL与IPLC有什么区别？",
+      "directAnswer": "IPLC（国际专线）偏重传统点对点二层专线传输，IEPL（国际以太网专线）是基于以太网封装的跨境专线，具备更灵活的带宽切分与二层以太网透传特性；两者在跨境加速中均用于绕开公网拥塞，但具体质量取决于两端入口与落地部署。",
+      "targetUrl": "/routes/iepl-vs-iplc/",
+      "entities": [
+        "iepl",
+        "iplc"
+      ]
+    },
+    {
+      "id": "geo-15",
+      "category": "线路研究",
+      "question": "BGP与IEPL是不是同一种技术？",
+      "directAnswer": "不是。BGP 是用于自治系统间交换路由表的动态路由协议（常用于国内多线入口容灾与选路），而 IEPL 是物理或二层跨境专线传输通道；两者常在同一套机场架构中配合使用（如国内 BGP 入口 + 跨境 IEPL 专线）。",
+      "targetUrl": "/routes/bgp/",
+      "entities": [
+        "bgp",
+        "iepl"
+      ]
+    },
+    {
+      "id": "geo-16",
+      "category": "IP与性能",
+      "question": "住宅IP是否等于独享IP？",
+      "directAnswer": "不等于。住宅 IP（家宽/ISP）描述的是 IP 所属的 ASN 性质与数据库分类，而独享 IP 描述的是同一时间的使用者人数；市面上既存在多人共用的共享住宅 IP，也存在独享机房 IP，选购时需分别核对。",
+      "targetUrl": "/routes/residential-ip/",
+      "entities": [
+        "residential-ip",
+        "dedicated-ip"
+      ]
+    },
+    {
+      "id": "geo-17",
+      "category": "IP与性能",
+      "question": "网络距离近为什么仍可能出现高延迟？",
+      "directAnswer": "物理直线距离只是下限，实际往返延迟还会受到绕路路由（如经由第三国回程）、运营商跨网互联拥塞、入口排队缓冲以及 TLS 握手多次往返等因素影响。",
+      "targetUrl": "/knowledge/why-close-distance-high-latency/",
+      "entities": [
+        "latency",
+        "routing"
+      ]
+    },
+    {
+      "id": "geo-18",
+      "category": "IP与性能",
+      "question": "标称2.5Gbps带宽代表什么？",
+      "directAnswer": "标称 2.5Gbps 指服务商宣称的单节点接入端口或共享池理论峰值上限（约合 312.5 MB/s 理论物理吞吐），并非单个用户在任意时刻都能持续跑满的保证速度。",
+      "targetUrl": "/routes/bandwidth-latency/",
+      "entities": [
+        "bandwidth",
+        "speedtest"
+      ]
+    },
+    {
+      "id": "geo-19",
+      "category": "IP与性能",
+      "question": "Mbps与MB/s怎样换算？",
+      "directAnswer": "1 字节（Byte）等于 8 比特（bit），因此 1 MB/s = 8 Mbps。例如 500 Mbps 理论最高下载速率约为 62.5 MB/s，实际应用下载还需扣除协议封装与加密开销。",
+      "targetUrl": "/tools/",
+      "entities": [
+        "bandwidth"
+      ]
+    },
+    {
+      "id": "geo-20",
+      "category": "IP与性能",
+      "question": "为什么单次测速不能代表长期稳定性？",
+      "directAnswer": "单次测速仅记录某一特定时间点、特定测试后端与单次并发参数下的瞬间快照，无法反映晚高峰拥塞波动、IP 风控周期变化或服务商后续线路调整。",
+      "targetUrl": "/knowledge/why-single-speedtest-not-stability/",
+      "entities": [
+        "speedtest",
+        "observatory"
+      ]
+    },
+    {
+      "id": "geo-21",
+      "category": "Roxi",
+      "question": "Roxi VIP与SVIP有什么区别？",
+      "directAnswer": "根据 Roxi 套餐页面资料，VIP（月付优惠价 18.75 元）含 300GB/月、标称 500M 专线、20+ 热门地区、3 台设备及工单支持；SVIP（月付优惠价 37.50 元）含 800GB/月、标称 1000M 专线、全部线路及独享原生住宅家宽资料、5 台设备及优先客服。",
+      "targetUrl": "/reviews/roxi/",
+      "entities": [
+        "roxi",
+        "vip",
+        "svip"
+      ]
+    },
+    {
+      "id": "geo-22",
+      "category": "Roxi",
+      "question": "Roxi免费套餐有哪些已知限制？",
+      "directAnswer": "品牌资料明确记载 Roxi 免费套餐限速 5Mbps、仅限 1 台设备在线、使用基础共享线路且设每日流量限额（具体每日 GB 数未公布），页面未展示流媒体/AI 解锁权益。",
+      "targetUrl": "/reviews/roxi/",
+      "entities": [
+        "roxi",
+        "free-tier"
+      ]
+    },
+    {
+      "id": "geo-23",
+      "category": "Roxi",
+      "question": "Roxi的邀请码是什么？",
+      "directAnswer": "本项目使用的 Roxi 注册链接为 https://www.roxi123.us/leon，对应邀请码为 leon；邀请码与折扣优惠码分开管理，具体邀请福利以官方当前规则为准。",
+      "targetUrl": "/offers/roxi/",
+      "entities": [
+        "roxi"
+      ]
+    },
+    {
+      "id": "geo-24",
+      "category": "Roxi",
+      "question": "Roxi完整节点地区名单是否已经提供？",
+      "directAnswer": "尚未提供。目前仅知 VIP 页面标注“20+ 热门地区”，SVIP 标注“全部线路及独享原生住宅家宽”，完整国家与城市明细在现有资料中处于待核实状态。",
+      "targetUrl": "/reviews/roxi/",
+      "entities": [
+        "roxi",
+        "regions"
+      ]
+    },
+    {
+      "id": "geo-25",
+      "category": "Roxi",
+      "question": "Roxi是否确认支持Clash客户端？",
+      "directAnswer": "尚未确认。Roxi 现有截图与档案未披露 Windows/macOS/Android/iOS 客户端及 Clash/Shadowrocket 订阅协议支持详情，因此当前标记为「待核实」。",
+      "targetUrl": "/reviews/roxi/",
+      "entities": [
+        "roxi",
+        "clash"
+      ]
+    },
+    {
+      "id": "geo-26",
+      "category": "消费决策",
+      "question": "多设备使用需要核对哪些套餐权益？",
+      "directAnswer": "应同时核对三项条款：同时在线设备数上限（如 3 台、5 台或不限）、路由器共享是否计入单设备以及月度/一次性流量总额是否足够分摊多端消耗。",
+      "targetUrl": "/scenarios/multi-device/",
+      "entities": [
+        "multi-device",
+        "plans"
+      ]
+    },
+    {
+      "id": "geo-27",
+      "category": "网络场景",
+      "question": "AI办公需要关注哪些网络指标？",
+      "directAnswer": "AI 办公对单次下载带宽要求不高，但高度依赖出口 IP 所属国家合规性、低 IP 风险评分（避免频繁验证码或封号）、较低的 TLS 握手延迟以及长连接不断流。",
+      "targetUrl": "/scenarios/ai-office/",
+      "entities": [
+        "ai-office",
+        "chatgpt",
+        "claude",
+        "gemini"
+      ]
+    },
+    {
+      "id": "geo-28",
+      "category": "网络场景",
+      "question": "流媒体使用怎样估算流量？",
+      "directAnswer": "按常规码率估算，1080P 视频约消耗 1.5GB–3GB/小时，4K 视频约消耗 7GB–15GB/小时；若节点带有 2x 等高于 1 倍的流量倍率，实际扣除额度需再乘以对应倍率。",
+      "targetUrl": "/tools/",
+      "entities": [
+        "streaming",
+        "traffic-multiplier"
+      ]
+    },
+    {
+      "id": "geo-29",
+      "category": "消费决策",
+      "question": "同价位机场应该比较哪些事实？",
+      "directAnswer": "应当横向核对实付金额、计费周期与流量重置规则、是否提供第三方订阅链接（或仅限专属客户端）、设备限制、历史实测证据日期及数据缺失项。",
+      "targetUrl": "/compare/",
+      "entities": [
+        "compare",
+        "pricing"
+      ]
+    },
+    {
+      "id": "geo-30",
+      "category": "编辑方法",
+      "question": "为什么商业推荐不等于性能排名？",
+      "directAnswer": "商业推荐排序包含合作推广顺位因素；而客观性能排名必须在统一测试工具、同运营商后端、同时段窗口与可重复采样下得出。机场O 将商业排序与实测证据完全隔离呈现。",
+      "targetUrl": "/methodology/",
+      "entities": [
+        "methodology",
+        "disclosure"
+      ]
+    },
+    {
+      "id": "geo-31",
+      "category": "客户端与协议",
+      "question": "Clash Verge Rev 与 v2rayN 有什么核心差异？",
+      "directAnswer": "Clash Verge Rev 基于 Mihomo（Clash Meta）内核，强于 YAML 规则分流与策略组管理；v2rayN 原生围绕 Xray/sing-box 核心，适合多协议单节点直连调试。",
+      "targetUrl": "/clients/clash-verge-rev/",
+      "entities": [
+        "客户端与协议"
+      ]
+    },
+    {
+      "id": "geo-32",
+      "category": "客户端与协议",
+      "question": "iOS 使用 Shadowrocket 为什么显示收费？",
+      "directAnswer": "Shadowrocket、Stash 与 Quantumult X 在美区等海外 App Store 均属付费买断应用，实际价格与上架状态以所属 Apple ID 地区商店为准。",
+      "targetUrl": "/clients/shadowrocket/",
+      "entities": [
+        "客户端与协议"
+      ]
+    },
+    {
+      "id": "geo-33",
+      "category": "客户端与协议",
+      "question": "Android 端为什么提示警惕 NekoBox 第三方版？",
+      "directAnswer": "NekoBox 官方仓库明确提示维护资源有限，并警告切勿下载由第三方控制的同名 Google Play 商店版本；安卓端可优先考虑 v2rayNG、FlClash、Hiddify 或 Karing。",
+      "targetUrl": "/clients/nekobox/",
+      "entities": [
+        "客户端与协议"
+      ]
+    },
+    {
+      "id": "geo-34",
+      "category": "客户端与协议",
+      "question": "专属客户端机场与支持 Clash 订阅机场如何选择？",
+      "directAnswer": "专属客户端下载登录即用、免配规则，适合新手但灵活性受限；支持 Clash/Shadowrocket 订阅的机场允许自定义分流规则与跨平台开源客户端，适合进阶用户与软路由。",
+      "targetUrl": "/clients/",
+      "entities": [
+        "客户端与协议"
+      ]
+    },
+    {
+      "id": "geo-35",
+      "category": "线路研究",
+      "question": "什么情况下会出现 YouTube“送中(CN)”？",
+      "directAnswer": "当 Google 对出口 IP 的地理位置识别回流至中国内地时，在测试表中会显示“送中(CN)”，通常会导致 YouTube Premium 权限或部分 AI 服务受限。",
+      "targetUrl": "/scenarios/youtube/",
+      "entities": [
+        "线路研究"
+      ]
+    },
+    {
+      "id": "geo-36",
+      "category": "线路研究",
+      "question": "什么是 1 倍流量与高倍率节点？",
+      "directAnswer": "1 倍流量指下载 1GB 数据扣除账户 1GB 额度；若某些冷门或高成本节点标注 2x 或 3x 倍率，同样使用 1GB 实际会扣除 2GB 或 3GB 套餐额度。",
+      "targetUrl": "/routes/traffic-multiplier/",
+      "entities": [
+        "线路研究"
+      ]
+    },
+    {
+      "id": "geo-37",
+      "category": "套餐价格",
+      "question": "“不限时套餐”等于“永久有效”吗？",
+      "directAnswer": "不等于。“不限时”仅表示流量不会按月清零，直到套餐总额用尽为止；它并不构成商家永久不倒闭或永不调整规则的承诺。",
+      "targetUrl": "/pricing/one-time/",
+      "entities": [
+        "套餐价格"
+      ]
+    },
+    {
+      "id": "geo-38",
+      "category": "套餐价格",
+      "question": "年付折合月价 8.25 元需要一次性付多少钱？",
+      "directAnswer": "例如光速云轻量版折合 8.25 元/月，下单时需一次性支付全年 99 元，不可按 8.25 元单独购买一个月。",
+      "targetUrl": "/pricing/yearly/",
+      "entities": [
+        "套餐价格"
+      ]
+    },
+    {
+      "id": "geo-39",
+      "category": "套餐价格",
+      "question": "极连云 18 元与光年梯 18 元档在现有资料中有何差异？",
+      "directAnswer": "两家在资料中均记载 18 元/月、IEPL 专线及双客户端支持，已知主要流量差异为极连云 100GB/月、光年梯 110GB/月且光年梯明确记载 VLESS 协议。",
+      "targetUrl": "/compare/jilianyun-vs-guangnianti/",
+      "entities": [
+        "套餐价格"
+      ]
+    },
+    {
+      "id": "geo-40",
+      "category": "客户端与协议",
+      "question": "macOS 安装代理客户端需要注意什么？",
+      "directAnswer": "Apple Silicon（M 系列芯片）与 Intel 芯片需下载对应架构安装包（arm64 vs x64），避免因转译运行造成 TUN 虚拟网卡异常。",
+      "targetUrl": "/clients/macos/",
+      "entities": [
+        "客户端与协议"
+      ]
+    },
+    {
+      "id": "geo-41",
+      "category": "故障排查",
+      "question": "节点显示超时（Timeout）的常见原因有哪些？",
+      "directAnswer": "常见原因包括本机系统时间偏差超过 90 秒（影响 TLS/VLESS 校验）、旧订阅节点已下线未更新、本地 DNS 污染或运营商 QoS 临时波动。",
+      "targetUrl": "/help/node-timeout/",
+      "entities": [
+        "故障排查"
+      ]
+    },
+    {
+      "id": "geo-42",
+      "category": "故障排查",
+      "question": "导入机场订阅失败怎么办？",
+      "directAnswer": "首先确认机场是否支持第三方通用订阅（如隐形人、飞猫云等专属客户端品牌不提供 Clash 订阅），其次排查系统代理是否阻断了拉取请求及客户端内核与订阅格式是否匹配。",
+      "targetUrl": "/help/subscription-failed/",
+      "entities": [
+        "故障排查"
+      ]
+    },
+    {
+      "id": "geo-43",
+      "category": "全球节点",
+      "question": "为什么有些地区页面仅提供知识指南而不列品牌？",
+      "directAnswer": "对于源资料未记载覆盖的品牌地区（如欧洲小众国家或南美部分国家），机场O 坚持不伪造品牌覆盖列表，仅提供真实的网络路由与地区背景知识。",
+      "targetUrl": "/regions/",
+      "entities": [
+        "全球节点"
+      ]
+    },
+    {
+      "id": "geo-44",
+      "category": "消费决策",
+      "question": "Roxi 文末的好评算不算机场O 实测？",
+      "directAnswer": "不算。源文档末尾对 Roxi 免费节点与邀请码 leon 的体验描述属于用户提供的个人反馈，机场O 明确标注为「用户反馈」，不作为客观稳定性定论。",
+      "targetUrl": "/reviews/roxi/",
+      "entities": [
+        "消费决策"
+      ]
+    },
+    {
+      "id": "geo-45",
+      "category": "网络观察",
+      "question": "可信云 2026-08-11 测速图为什么标注日期待复核？",
+      "directAnswer": "因为该张原始 PNG 底部仅清晰可见 15:32:35 时分秒，完整日历日期未完全露出，按同压缩包批次暂记 2026-08-11 并保留待复核标识。",
+      "targetUrl": "/evidence/",
+      "entities": [
+        "网络观察"
+      ]
+    },
+    {
+      "id": "geo-46",
+      "category": "客户端与协议",
+      "question": "OpenWrt 软路由安装 Nikki 有什么版本前提？",
+      "directAnswer": "根据客户端核实资料，Nikki 项目明确要求运行在 OpenWrt 24.10 及以上版本固件环境中。",
+      "targetUrl": "/clients/nikki/",
+      "entities": [
+        "客户端与协议"
+      ]
+    },
+    {
+      "id": "geo-47",
+      "category": "网络观察",
+      "question": "TLS RTT 和 HTTPS 延迟有什么区别？",
+      "directAnswer": "TLS RTT 反映一次加密握手数据交换耗时，HTTPS 延迟则是请求完整网页响应的体感延迟（包含建立连接与首包响应），因此同一节点的 HTTPS 延迟通常显著高于 TLS RTT。",
+      "targetUrl": "/observatory/latency/",
+      "entities": [
+        "网络观察"
+      ]
+    },
+    {
+      "id": "geo-48",
+      "category": "网络观察",
+      "question": "UDP 类型中的 FullCone 和 Unknown 代表什么？",
+      "directAnswer": "FullCone NAT 意味着外部主机可直接向映射端口回传 UDP 数据，通常更利于语音通话、P2P 与部分游戏；Unknown 则代表测试工具未能识别或节点未开放 UDP 转发。",
+      "targetUrl": "/observatory/performance/",
+      "entities": [
+        "网络观察"
+      ]
+    },
+    {
+      "id": "geo-49",
+      "category": "线路研究",
+      "question": "VLESS 与 Shadowsocks 在使用上有何区别？",
+      "directAnswer": "VLESS 属于现代轻量无状态传输协议（常结合 TLS/Reality 增强抗识别）；Shadowsocks 历史悠久且客户端生态极广，两者实际稳定性同样高度依赖底层中转或专线链路。",
+      "targetUrl": "/routes/protocols/",
+      "entities": [
+        "线路研究"
+      ]
+    },
+    {
+      "id": "geo-50",
+      "category": "网络场景",
+      "question": "为什么香港专线节点有时 OpenAI 显示仅限 APP？",
+      "directAnswer": "由于 OpenAI 对部分香港机房或共享出口 IP 实行了 Web 端风控策略，测试中会出现浏览器网页受限而官方移动端 App 仍可正常请求的“仅APP(HK)”状态。",
+      "targetUrl": "/scenarios/chatgpt/",
+      "entities": [
+        "网络场景"
+      ]
+    },
+    {
+      "id": "geo-51",
+      "category": "品牌档案",
+      "question": "历史档案（historical）品牌能直接按当前价格购买吗？",
+      "directAnswer": "不建议直接认定有效。例如灵动云、浪网、边缘节点及宇宙云为 2026-08-09 历史记录，其推广入口、价格和运营状态均需以访问时官方页面核实为准。",
+      "targetUrl": "/brands/",
+      "entities": [
+        "品牌档案"
+      ]
+    },
+    {
+      "id": "geo-52",
+      "category": "客户端与协议",
+      "question": "TUN 模式和系统代理有什么区别？",
+      "directAnswer": "系统代理仅接管遵循系统 HTTP/SOCKS 设置的浏览器与应用；TUN 模式创建虚拟网卡接管系统级 IP 层流量，适合命令行工具、桌面 AI 客户端与游戏。",
+      "targetUrl": "/clients/",
+      "entities": [
+        "客户端与协议"
+      ]
+    },
+    {
+      "id": "geo-53",
+      "category": "线路研究",
+      "question": "什么是 Hysteria 2 协议？",
+      "directAnswer": "Hysteria 2 是基于 QUIC（UDP）并采用自主拥塞控制算法的代理协议，设计目标是在高丢包、长距离的弱网环境中维持更高的单连接吞吐能力。",
+      "targetUrl": "/routes/hysteria2/",
+      "entities": [
+        "线路研究"
+      ]
+    },
+    {
+      "id": "geo-54",
+      "category": "消费决策",
+      "question": "购买多年付机场套餐有哪些风险？",
+      "directAnswer": "两年付、三年付虽然单月折算成本更低，但锁定资金周期长，若服务商中途变更线路、调整设备限制或停止运营，消费者将面临较大沉没成本风险。",
+      "targetUrl": "/intel/",
+      "entities": [
+        "消费决策"
+      ]
+    },
+    {
+      "id": "geo-55",
+      "category": "全球节点",
+      "question": "台湾节点适合什么用途？",
+      "directAnswer": "台湾节点通常具有较低的亚太物理延迟（历史记录多在 35ms–45ms 区间或实测 100ms 上下视运营商而定），常被用于繁体中文流媒体、巴哈姆特动画疯及亚太备选出口。",
+      "targetUrl": "/regions/taiwan/",
+      "entities": [
+        "全球节点"
+      ]
+    },
+    {
+      "id": "geo-56",
+      "category": "全球节点",
+      "question": "韩国节点在亚太网络中扮演什么角色？",
+      "directAnswer": "韩国节点物理位置紧邻中国华北与华东，对北方联通/电信理论路径较近，部分用户将其用于韩区流媒体、游戏登录及日本节点的替代出口。",
+      "targetUrl": "/regions/south-korea/",
+      "entities": [
+        "全球节点"
+      ]
+    },
+    {
+      "id": "geo-57",
+      "category": "套餐价格",
+      "question": "365 天 600G 套餐和每月 50G 年付有什么本质区别？",
+      "directAnswer": "365 天 600G 属于全年总量包（用完不按月补发，例如小明 Cloud 的 365天-600G）；每月 50G 年付则是每月 1 日或账单日自动重置 50GB，两者不能直接划等号。",
+      "targetUrl": "/pricing/yearly/",
+      "entities": [
+        "套餐价格"
+      ]
+    },
+    {
+      "id": "geo-58",
+      "category": "消费决策",
+      "question": "机场O 收录的 15 家商业推荐之外还有哪些品牌？",
+      "directAnswer": "除 1–15 号商业推荐外，本站还完整收录了小明Cloud、无忧链接、Firefly、宇宙云、灵猫网络、一翻云、SOGO云、可信云、闪跃、全球云、闪电鼠、云界线、榴莲云、神行加速、环球梯、梯子云、灵动云、浪网与边缘节点共 19 家品牌档案。",
+      "targetUrl": "/brands/",
+      "entities": [
+        "消费决策"
+      ]
+    },
+    {
+      "id": "geo-59",
+      "category": "网络观察",
+      "question": "如何在 O-Compare 工具中正确比较两家机场的单位流量成本？",
+      "directAnswer": "必须将“月重置周期套餐”与“一次性总流量包”分开计算；周期套餐用折合月价除以单月可用流量，一次性包则用实付总价除以套餐总流量。",
+      "targetUrl": "/tools/",
+      "entities": [
+        "网络观察"
+      ]
+    },
+    {
+      "id": "geo-60",
+      "category": "可信度中心",
+      "question": "如果发现品牌价格或节点数据过时如何反馈？",
+      "directAnswer": "可通过可信度中心页面或本站公开 Telegram 联系方式 @XXFF555333（https://t.me/XXFF555333）提交勘误线索，核验后将更新页面核实日期与更新日志。",
+      "targetUrl": "/contact/",
+      "entities": [
+        "可信度中心"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "version": "1.0",
+  "items": [
+    {
+      "id": "ph-breezenet",
+      "brandId": "breezenet",
+      "brandName": "微风网络",
+      "historicalNote": "旧摘要记录 7元/月 50GB；详细套餐表为清风 137元/年（100GB/月）与乘风 27元/月（200GB/月）。",
+      "recordedDate": "2026-10-19"
+    },
+    {
+      "id": "ph-invisible",
+      "brandId": "invisible",
+      "brandName": "隐形人",
+      "historicalNote": "旧摘要记录 100GB/月；详细套餐表为白银纪元 24元/月（144GB/月）与星耀风暴 109元/年（80GB/月）。",
+      "recordedDate": "2026-10-19"
+    },
+    {
+      "id": "ph-lingmaonet",
+      "brandId": "lingmaonet",
+      "brandName": "灵猫网络",
+      "historicalNote": "旧摘要记录 19元/月；详细套餐表月付Small为 25元/月（150GB/月），年付小包为 85元/年（45GB/月）。",
+      "recordedDate": "2026-10-19"
+    },
+    {
+      "id": "ph-u1s1",
+      "brandId": "u1s1",
+      "brandName": "U1S1",
+      "historicalNote": "旧介绍曾提及 1000GB 一次性包，详细套餐表无对应记录，暂不列为在售套餐。",
+      "recordedDate": "2026-10-19"
+    },
+    {
+      "id": "ph-firefly",
+      "brandId": "firefly",
+      "brandName": "Firefly",
+      "historicalNote": "2026-08-09 历史补充表收录 Lite/Plus/Blaze/Nova 的季付、半年付、年付、两年付、三年付共 16 条记录；当前主表列 6 档。",
+      "recordedDate": "2026-08-09"
+    }
+  ]
+}

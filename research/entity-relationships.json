@@ -1,0 +1,65 @@
+{
+  "version": "1.0",
+  "relationships": [
+    {
+      "subject": "品牌",
+      "predicate": "提供",
+      "object": "套餐",
+      "example": "光速云 -> 提供 -> 7档套餐"
+    },
+    {
+      "subject": "品牌",
+      "predicate": "资料记载覆盖",
+      "object": "地区",
+      "example": "光速云 -> 资料记载覆盖 -> 香港×20/日本×10/新加坡×10/美国×10/台湾×5/马来西亚×2"
+    },
+    {
+      "subject": "套餐",
+      "predicate": "具有",
+      "object": "地区及设备权益",
+      "example": "Roxi SVIP -> 具有 -> 5台同时在线及全部线路资料"
+    },
+    {
+      "subject": "品牌",
+      "predicate": "资料记载采用",
+      "object": "线路",
+      "example": "光速云 -> 资料记载采用 -> IEPL/IPLC/企业级内网专线"
+    },
+    {
+      "subject": "客户端",
+      "predicate": "使用",
+      "object": "网络内核",
+      "example": "Clash Verge Rev -> 使用 -> Mihomo"
+    },
+    {
+      "subject": "网络内核",
+      "predicate": "支持",
+      "object": "协议",
+      "example": "Mihomo -> 支持 -> VLESS/Trojan/Shadowsocks/Hysteria 2"
+    },
+    {
+      "subject": "品牌",
+      "predicate": "资料记载兼容",
+      "object": "客户端",
+      "example": "光速云 -> 资料记载兼容 -> 自研客户端 + Clash + Shadowrocket"
+    },
+    {
+      "subject": "历史性能",
+      "predicate": "关联",
+      "object": "测试环境",
+      "example": "2026-08-19 光速云测速 -> 关联 -> 长沙电信@2Gbps / 广西移动@2Gbps / 河北联通@2Gbps"
+    },
+    {
+      "subject": "平台可用性",
+      "predicate": "受限于",
+      "object": "地区及平台条件",
+      "example": "ChatGPT/Gemini -> 受限于 -> 出口IP地区与风控策略"
+    },
+    {
+      "subject": "事实记录",
+      "predicate": "引用",
+      "object": "来源证据",
+      "example": "24张实测WebP -> 引用 -> data/evidence.json SHA-256归档"
+    }
+  ]
+}
